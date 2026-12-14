@@ -18,7 +18,7 @@ import requests
 # CONFIGURACIÓN
 # ==============================================================================
 API_BASE_URL = "https://api.football-data.org/v4"
-DIAS_ADELANTE = 3
+DIAS_ADELANTE = 7
 PRIOR_PARTIDOS = 3
 MAX_GOLES_POISSON = 12
 UMBRAL_EV_MINIMO = 1.05  # +5% EV mínimo
