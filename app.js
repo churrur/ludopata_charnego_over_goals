@@ -1,0 +1,452 @@
+(() => {
+  "use strict";
+
+  const RUTA_DATOS = "./data/partidos_hoy.json";
+
+  const ETIQUETAS_MERCADO = {
+    over_1_5: "Over 1.5",
+    over_2_5: "Over 2.5",
+    over_3_5: "Over 3.5",
+  };
+
+  const ETIQUETAS_NIVEL = {
+    fuego: "🔥 Fuego",
+    chicha: "⚡ Chicha",
+    trampa: "💣 Trampa",
+    cerrojo: "🧱 Cerrojo",
+  };
+
+  const estado = {
+    partidos: [],
+    actualizadoUtc: null,
+    errorCarga: false,
+    mercado: "over_2_5",
+    fecha: "todos",
+    liga: "todas",
+    orden: "prob",
+    cuotasUsuario: {},
+    deferredPrompt: null,
+  };
+
+  const dom = {
+    ultimaActualizacion: document.getElementById("ultima-actualizacion"),
+    resumenTotal: document.getElementById("resumen-total"),
+    resumenFuego: document.getElementById("resumen-fuego"),
+    filtroLiga: document.getElementById("filtro-liga"),
+    ordenPartidos: document.getElementById("orden-partidos"),
+    contadorVisibles: document.getElementById("contador-visibles"),
+    grid: document.getElementById("partidos-grid"),
+    estadoVacio: document.getElementById("estado-vacio"),
+    vacioTitulo: document.getElementById("vacio-titulo"),
+    vacioTexto: document.getElementById("vacio-texto"),
+    btnResetFiltros: document.getElementById("btn-reset-filtros"),
+    btnInstalar: document.getElementById("btn-instalar"),
+  };
+
+  function claveDiaLocal(fecha) {
+    const anio = fecha.getFullYear();
+    const mes = String(fecha.getMonth() + 1).padStart(2, "0");
+    const dia = String(fecha.getDate()).padStart(2, "0");
+    return `${anio}-${mes}-${dia}`;
+  }
+
+  function esHoyLocal(fechaUtcStr) {
+    if (!fechaUtcStr) return false;
+    const fechaPartido = new Date(fechaUtcStr);
+    if (Number.isNaN(fechaPartido.getTime())) return false;
+    return claveDiaLocal(fechaPartido) === claveDiaLocal(new Date());
+  }
+
+  function formatearFechaLocal(fechaUtcStr) {
+    if (!fechaUtcStr) return "Sin fecha";
+    const dt = new Date(fechaUtcStr);
+    if (Number.isNaN(dt.getTime())) return "Fecha chunga";
+    return dt.toLocaleString("es-ES", {
+      day: "2-digit",
+      month: "2-digit",
+      hour: "2-digit",
+      minute: "2-digit",
+    });
+  }
+
+  function formatearHoraTarjeta(fechaUtcStr) {
+    if (!fechaUtcStr) return "Hora por ver";
+    const dt = new Date(fechaUtcStr);
+    if (Number.isNaN(dt.getTime())) return "Hora por ver";
+    const prefijo = esHoyLocal(fechaUtcStr)
+      ? "Hoy"
+      : dt.toLocaleDateString("es-ES", { weekday: "short", day: "2-digit", month: "2-digit" });
+    const hora = dt.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" });
+    return `${prefijo} · ${hora}`;
+  }
+
+  function escaparHtml(texto) {
+    return String(texto)
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replaceAll('"', "&quot;")
+      .replaceAll("'", "&#39;");
+  }
+
+  function calcularMensajeEV(prob, rawCuota) {
+    if (!rawCuota || String(rawCuota).trim() === "") {
+      return {
+        clase: "ev-resultado--neutro",
+        texto: "Mete la cuota de tu casa para ver si hay chollo o sablazo.",
+      };
+    }
+
+    const cuota = Number.parseFloat(String(rawCuota).replace(",", "."));
+    if (!Number.isFinite(cuota) || cuota < 1.01) {
+      return {
+        clase: "ev-resultado--neutro",
+        texto: "Cuota rara, tronco. Pon algo tipo 1.85 (mínimo 1.01).",
+      };
+    }
+
+    const ev = (prob * cuota - 1) * 100;
+    const signo = ev >= 0 ? "+" : "";
+    const evFmt = `${signo}${ev.toFixed(1)}% EV`;
+
+    if (ev >= 5) {
+      return {
+        clase: "ev-resultado--positivo",
+        texto: `${evFmt} · ¡Chivatazo gordo! Cuota con chicha (+5% o más), dale antes de que baje.`,
+      };
+    }
+    if (ev >= 0) {
+      return {
+        clase: "ev-resultado--positivo",
+        texto: `${evFmt} · Hay algo de valor positivo, entra con cabeza si te cuadra.`,
+      };
+    }
+    return {
+      clase: "ev-resultado--negativo",
+      texto: `${evFmt} · Estafa del chiringuito, aquí palmas pasta a la larga.`,
+    };
+  }
+
+  function obtenerMercadoPartido(partido) {
+    const mercados = partido.mercados || {};
+    const m = mercados[estado.mercado] || mercados.over_2_5;
+    if (!m) {
+      return { prob: 0.5, prob_pct: 50, cuota_justa: 2.0, cuota_value: 2.1 };
+    }
+    const prob = typeof m.prob === "number" ? m.prob : m.prob_pct / 100;
+    return { ...m, prob };
+  }
+
+  function poblarSelectorLigas() {
+    const seleccionPrevia = estado.liga;
+    const mapaLigas = new Map();
+
+    for (const p of estado.partidos) {
+      if (p.liga && p.liga.codigo) {
+        mapaLigas.set(p.liga.codigo, p.liga.nombre || p.liga.codigo);
+      }
+    }
+
+    dom.filtroLiga.innerHTML = '<option value="todas">Todas las ligas</option>';
+    for (const [codigo, nombre] of [...mapaLigas.entries()].sort((a, b) => a[1].localeCompare(b[1], "es"))) {
+      const opt = document.createElement("option");
+      opt.value = codigo;
+      opt.textContent = `${nombre} (${codigo})`;
+      dom.filtroLiga.appendChild(opt);
+    }
+
+    if ([...dom.filtroLiga.options].some((o) => o.value === seleccionPrevia)) {
+      dom.filtroLiga.value = seleccionPrevia;
+    } else {
+      estado.liga = "todas";
+      dom.filtroLiga.value = "todas";
+    }
+  }
+
+  function actualizarCabeceraResumen() {
+    if (estado.errorCarga) {
+      dom.ultimaActualizacion.textContent = "Sin datos todavía";
+      dom.resumenTotal.textContent = "0 partidos";
+      dom.resumenFuego.textContent = "0 🔥";
+      return;
+    }
+
+    dom.ultimaActualizacion.textContent = estado.actualizadoUtc
+      ? formatearFechaLocal(estado.actualizadoUtc)
+      : "Pendiente";
+
+    const total = estado.partidos.length;
+    const totalFuego = estado.partidos.filter((p) => p.nivel === "fuego").length;
+    dom.resumenTotal.textContent = `${total} ${total === 1 ? "partido" : "partidos"}`;
+    dom.resumenFuego.textContent = `${totalFuego} 🔥`;
+  }
+
+  function obtenerPartidosFiltradosYOrdenados() {
+    const filtrados = estado.partidos.filter((p) => {
+      if (estado.liga !== "todas" && p.liga?.codigo !== estado.liga) {
+        return false;
+      }
+      if (estado.fecha === "hoy" && !esHoyLocal(p.fecha_utc)) {
+        return false;
+      }
+      if (estado.fecha === "proximos" && esHoyLocal(p.fecha_utc)) {
+        return false;
+      }
+      return true;
+    });
+
+    filtrados.sort((a, b) => {
+      if (estado.orden === "xg") {
+        return (b.xg?.total || 0) - (a.xg?.total || 0);
+      }
+      if (estado.orden === "hora") {
+        return new Date(a.fecha_utc).getTime() - new Date(b.fecha_utc).getTime();
+      }
+      const ma = obtenerMercadoPartido(a);
+      const mb = obtenerMercadoPartido(b);
+      if (mb.prob_pct !== ma.prob_pct) {
+        return mb.prob_pct - ma.prob_pct;
+      }
+      return (b.xg?.total || 0) - (a.xg?.total || 0);
+    });
+
+    return filtrados;
+  }
+
+  function renderizar() {
+    const lista = obtenerPartidosFiltradosYOrdenados();
+    const etiquetaMercado = ETIQUETAS_MERCADO[estado.mercado] || "Over 2.5";
+
+    if (estado.errorCarga) {
+      dom.grid.innerHTML = "";
+      dom.contadorVisibles.textContent = "No se ha podido leer el parte diario.";
+      dom.vacioTitulo.textContent = "Todavía no ha pasao el Chivato";
+      dom.vacioTexto.textContent =
+        "No encuentro data/partidos_hoy.json o aún no se ha ejecutado la primera actualización en GitHub Actions.";
+      dom.btnResetFiltros.hidden = true;
+      dom.estadoVacio.hidden = false;
+      return;
+    }
+
+    if (estado.partidos.length === 0) {
+      dom.grid.innerHTML = "";
+      dom.contadorVisibles.textContent = "0 partidos en los próximos días.";
+      dom.vacioTitulo.textContent = "Persiana echada por hoy";
+      dom.vacioTexto.textContent =
+        "Ni un mísero partido en las ligas buenas para los próximos 3 días. Guarda la paga, mañana vuelve el lío.";
+      dom.btnResetFiltros.hidden = true;
+      dom.estadoVacio.hidden = false;
+      return;
+    }
+
+    if (lista.length === 0) {
+      dom.grid.innerHTML = "";
+      dom.contadorVisibles.textContent = "0 partidos con estos filtros.";
+      dom.vacioTitulo.textContent = "Aquí no asoma ni el tato";
+      dom.vacioTexto.textContent =
+        "Con esa mezcla de liga y fecha no queda ni un partido vivo. Quita filtros y vuelve al meollo.";
+      dom.btnResetFiltros.hidden = false;
+      dom.estadoVacio.hidden = false;
+      return;
+    }
+
+    dom.estadoVacio.hidden = true;
+    dom.contadorVisibles.textContent = `Mostrando ${lista.length} ${
+      lista.length === 1 ? "partido" : "partidos"
+    } · Mercado activo: ${etiquetaMercado}`;
+
+    const fragmentos = lista.map((p) => {
+      const m = obtenerMercadoPartido(p);
+      const nivel = p.nivel || "trampa";
+      const nivelTexto = ETIQUETAS_NIVEL[nivel] || "💣 Trampa";
+      const cuotaGuardada = estado.cuotasUsuario[p.id] ?? "";
+      const evInfo = calcularMensajeEV(m.prob, cuotaGuardada);
+
+      return `
+        <article class="match-card match-card--${escaparHtml(nivel)}" data-match-id="${escaparHtml(p.id)}">
+          <div class="card-header">
+            <div class="liga-hora">
+              <span class="liga-chip">${escaparHtml(p.liga?.nombre || p.liga?.codigo || "Liga")}</span>
+              <span class="hora-local">${escaparHtml(formatearHoraTarjeta(p.fecha_utc))}</span>
+            </div>
+            <span class="nivel-badge nivel-badge--${escaparHtml(nivel)}">${escaparHtml(nivelTexto)}</span>
+          </div>
+
+          <div class="equipos-bloque">
+            <div class="equipos-nombres">
+              <div class="equipo-linea">
+                <span class="equipo-rol">LOC</span>
+                <span>${escaparHtml(p.local)}</span>
+              </div>
+              <div class="equipo-linea">
+                <span class="equipo-rol">VIS</span>
+                <span>${escaparHtml(p.visitante)}</span>
+              </div>
+            </div>
+            <div class="xg-caja" title="Goles esperados según Poisson">
+              <span class="xg-total">${Number(p.xg?.total || 0).toFixed(2)} xG</span>
+              <span class="xg-detalle">${Number(p.xg?.local || 0).toFixed(2)} - ${Number(p.xg?.visitante || 0).toFixed(2)}</span>
+            </div>
+          </div>
+
+          <div class="metricas-grid">
+            <div class="metrica-box">
+              <span class="metrica-label">Prob. ${escaparHtml(etiquetaMercado)}</span>
+              <span class="metrica-valor metrica-valor--prob">${Number(m.prob_pct).toFixed(1)}%</span>
+            </div>
+            <div class="metrica-box">
+              <span class="metrica-label">Cuota justa</span>
+              <span class="metrica-valor">${Number(m.cuota_justa).toFixed(2)}</span>
+            </div>
+            <div class="metrica-box">
+              <span class="metrica-label">Mín. +5% EV</span>
+              <span class="metrica-valor metrica-valor--value">${Number(m.cuota_value).toFixed(2)}</span>
+            </div>
+          </div>
+
+          <p class="veredicto-texto">“${escaparHtml(p.veredicto || "Sin parte todavía.")}”</p>
+
+          <div class="calc-value">
+            <div class="calc-fila">
+              <label class="calc-label" for="cuota-${escaparHtml(p.id)}">Cuota de tu casa</label>
+              <input
+                id="cuota-${escaparHtml(p.id)}"
+                class="calc-input"
+                type="number"
+                step="0.01"
+                min="1.01"
+                inputmode="decimal"
+                placeholder="1.85"
+                value="${escaparHtml(cuotaGuardada)}"
+                data-match-id="${escaparHtml(p.id)}"
+                aria-label="Cuota de tu casa para ${escaparHtml(p.local)} contra ${escaparHtml(p.visitante)}"
+              />
+            </div>
+            <div class="ev-resultado ${evInfo.clase}" data-ev-box="${escaparHtml(p.id)}">
+              ${escaparHtml(evInfo.texto)}
+            </div>
+          </div>
+        </article>
+      `;
+    });
+
+    dom.grid.innerHTML = fragmentos.join("");
+  }
+
+  function enlazarEventos() {
+    document.querySelectorAll("[data-mercado]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        estado.mercado = btn.dataset.mercado;
+        document.querySelectorAll("[data-mercado]").forEach((b) => {
+          const activo = b === btn;
+          b.classList.toggle("is-active", activo);
+          b.setAttribute("aria-pressed", String(activo));
+        });
+        renderizar();
+      });
+    });
+
+    document.querySelectorAll("[data-fecha]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        estado.fecha = btn.dataset.fecha;
+        document.querySelectorAll("[data-fecha]").forEach((b) => {
+          const activo = b === btn;
+          b.classList.toggle("is-active", activo);
+          b.setAttribute("aria-pressed", String(activo));
+        });
+        renderizar();
+      });
+    });
+
+    dom.filtroLiga.addEventListener("change", (e) => {
+      estado.liga = e.target.value;
+      renderizar();
+    });
+
+    dom.ordenPartidos.addEventListener("change", (e) => {
+      estado.orden = e.target.value;
+      renderizar();
+    });
+
+    dom.btnResetFiltros.addEventListener("click", () => {
+      estado.liga = "todas";
+      estado.fecha = "todos";
+      dom.filtroLiga.value = "todas";
+      document.querySelectorAll("[data-fecha]").forEach((b) => {
+        const activo = b.dataset.fecha === "todos";
+        b.classList.toggle("is-active", activo);
+        b.setAttribute("aria-pressed", String(activo));
+      });
+      renderizar();
+    });
+
+    // Delegación de eventos para la calculadora de value en vivo
+    dom.grid.addEventListener("input", (e) => {
+      const input = e.target.closest(".calc-input");
+      if (!input) return;
+
+      const matchId = input.dataset.matchId;
+      estado.cuotasUsuario[matchId] = input.value;
+
+      const partido = estado.partidos.find((p) => String(p.id) === String(matchId));
+      if (!partido) return;
+
+      const m = obtenerMercadoPartido(partido);
+      const evInfo = calcularMensajeEV(m.prob, input.value);
+      const box = dom.grid.querySelector(`[data-ev-box="${CSS.escape(matchId)}"]`);
+      if (box) {
+        box.className = `ev-resultado ${evInfo.clase}`;
+        box.textContent = evInfo.texto;
+      }
+    });
+
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      estado.deferredPrompt = e;
+      dom.btnInstalar.hidden = false;
+    });
+
+    dom.btnInstalar.addEventListener("click", async () => {
+      if (!estado.deferredPrompt) return;
+      estado.deferredPrompt.prompt();
+      await estado.deferredPrompt.userChoice;
+      estado.deferredPrompt = null;
+      dom.btnInstalar.hidden = true;
+    });
+  }
+
+  async function cargarDatos() {
+    try {
+      const resp = await fetch(RUTA_DATOS, { cache: "no-store" });
+      if (!resp.ok) {
+        throw new Error(`HTTP ${resp.status}`);
+      }
+      const data = await resp.json();
+      estado.errorCarga = false;
+      estado.actualizadoUtc = data.actualizado_utc || null;
+      estado.partidos = Array.isArray(data.partidos) ? data.partidos : [];
+      poblarSelectorLigas();
+    } catch (err) {
+      console.error("Error cargando partidos_hoy.json:", err);
+      estado.errorCarga = true;
+      estado.partidos = [];
+    }
+
+    actualizarCabeceraResumen();
+    renderizar();
+  }
+
+  function registrarServiceWorker() {
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch((err) => {
+          console.warn("No se pudo registrar el Service Worker:", err);
+        });
+      });
+    }
+  }
+
+  enlazarEventos();
+  registrarServiceWorker();
+  cargarDatos();
+})();

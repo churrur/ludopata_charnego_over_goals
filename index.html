@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0d10" />
+  <meta name="description" content="El Chivato del Over: radar nocturno de partidos con goles esperados (Poisson) y calculadora de value EV." />
+  <title>El Chivato del Over — Radar de Chicharros</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand">
+          <img src="./icon.svg" alt="Logo El Chivato del Over" class="brand-logo" width="48" height="48" />
+          <div>
+            <p class="eyebrow">RADAR DE BARRIO · POISSON PURO</p>
+            <h1>El Chivato del Over</h1>
+          </div>
+        </div>
+        <button id="btn-instalar" class="btn-install" type="button" hidden>
+          + Instalar App
+        </button>
+      </div>
+
+      <p class="hero-sub">
+        Cero vendehúmos de Telegram: mates de Poisson, suavizado bayesiano y la verdad pa saber si tu casa te está tangando con la cuota.
+      </p>
+
+      <div class="status-strip" aria-live="polite">
+        <div class="stat-pill">
+          <span class="stat-label">Último chivatazo</span>
+          <strong id="ultima-actualizacion" class="stat-value">Cargando parte...</strong>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-label">En el radar</span>
+          <strong id="resumen-total" class="stat-value">—</strong>
+        </div>
+        <div class="stat-pill stat-pill--fuego">
+          <span class="stat-label">Partidos Fuego</span>
+          <strong id="resumen-fuego" class="stat-value">—</strong>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel-filtros" aria-label="Filtros y mercado">
+        <div class="control-grupo">
+          <span class="control-label">Mercado</span>
+          <div class="segmented" role="group" aria-label="Seleccionar mercado Over">
+            <button type="button" class="seg-btn" data-mercado="over_1_5">Over 1.5</button>
+            <button type="button" class="seg-btn is-active" data-mercado="over_2_5" aria-pressed="true">Over 2.5</button>
+            <button type="button" class="seg-btn" data-mercado="over_3_5">Over 3.5</button>
+          </div>
+        </div>
+
+        <div class="control-grupo">
+          <span class="control-label">Cuándo</span>
+          <div class="segmented" role="group" aria-label="Filtrar por fecha">
+            <button type="button" class="seg-btn is-active" data-fecha="todos" aria-pressed="true">Todos</button>
+            <button type="button" class="seg-btn" data-fecha="hoy">Hoy</button>
+            <button type="button" class="seg-btn" data-fecha="proximos">Próximos días</button>
+          </div>
+        </div>
+
+        <div class="control-fila-selects">
+          <label class="select-wrap">
+            <span class="control-label">Liga</span>
+            <select id="filtro-liga">
+              <option value="todas">Todas las ligas</option>
+            </select>
+          </label>
+
+          <label class="select-wrap">
+            <span class="control-label">Ordenar por</span>
+            <select id="orden-partidos">
+              <option value="prob">Probabilidad (mayor)</option>
+              <option value="xg">Goles esperados (xG)</option>
+              <option value="hora">Hora del partido</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <section class="resultados-meta" aria-live="polite">
+        <p id="contador-visibles">Buscando partidos en la calle...</p>
+      </section>
+
+      <section id="partidos-grid" class="partidos-grid" aria-label="Lista de partidos analizados"></section>
+
+      <section id="estado-vacio" class="estado-vacio" hidden>
+        <div class="vacio-icono" aria-hidden="true">🚬</div>
+        <h2 id="vacio-titulo">El bar está cerrado por hoy</h2>
+        <p id="vacio-texto">
+          No ha salido ni un mísero partido con chicha en el radar.
+        </p>
+        <button id="btn-reset-filtros" class="btn-reset" type="button" hidden>
+          Limpiar filtros y ver todo
+        </button>
+      </section>
+    </main>
+
+    <footer class="footer-colegueo">
+      <p>
+        <strong>⚠️ Consejo de colegueo (+18):</strong> Esto son probabilidades matemáticas, no un chivatazo del árbitro. Si la cuota es una estafa (-EV), pasa de largo. Nunca te juegues la pasta del alquiler, del Rodalies ni de las birras del finde. Si ves que se te va de las manos, echa el freno de mano.
+      </p>
+    </footer>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

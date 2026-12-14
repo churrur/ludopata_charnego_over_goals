@@ -1,0 +1,43 @@
+name: Actualizar partidos Over
+
+on:
+  schedule:
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  analizar-partidos:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Ejecutar análisis Poisson de partidos
+        env:
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+        run: python scripts/analizar_overs.py
+
+      - name: Hacer commit y push si hay cambios en partidos_hoy.json
+        run: |
+          if git diff --quiet data/partidos_hoy.json && [ -z "$(git status --porcelain data/partidos_hoy.json)" ]; then
+            echo "Sin cambios en data/partidos_hoy.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/partidos_hoy.json
+          git commit -m "🤖 Actualización diaria de partidos"
+          git push origin main

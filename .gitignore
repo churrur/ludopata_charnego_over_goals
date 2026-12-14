@@ -1,0 +1,19 @@
+# Entorno y secretos
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
