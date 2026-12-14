@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-14T20:26:55Z",
+  "actualizado_utc": "2026-12-14T20:56:43Z",
   "configuracion": {
     "dias_adelante": 3,
     "prior_partidos": 3,
@@ -18,126 +18,11 @@
     }
   },
   "resumen": {
-    "total_partidos": 3,
-    "total_fuego": 1,
-    "total_chicha": 1,
+    "total_partidos": 0,
+    "total_fuego": 0,
+    "total_chicha": 0,
     "total_trampa": 0,
-    "total_cerrojo": 1
+    "total_cerrojo": 0
   },
-  "partidos": [
-    {
-      "id": 50101,
-      "liga": {
-        "codigo": "BL1",
-        "nombre": "Bundesliga"
-      },
-      "fecha_utc": "2026-12-14T20:30:00Z",
-      "estado": "TIMED",
-      "local": "Bayern München",
-      "visitante": "Borussia Dortmund",
-      "xg": {
-        "local": 2.25,
-        "visitante": 1.38,
-        "total": 3.63
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8772,
-          "prob_pct": 87.7,
-          "cuota_justa": 1.14,
-          "cuota_value": 1.2
-        },
-        "over_2_5": {
-          "prob": 0.7025,
-          "prob_pct": 70.3,
-          "cuota_justa": 1.42,
-          "cuota_value": 1.49
-        },
-        "over_3_5": {
-          "prob": 0.4911,
-          "prob_pct": 49.1,
-          "cuota_justa": 2.04,
-          "cuota_value": 2.14
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
-    },
-    {
-      "id": 50102,
-      "liga": {
-        "codigo": "PD",
-        "nombre": "LaLiga EA Sports"
-      },
-      "fecha_utc": "2026-12-15T20:00:00Z",
-      "estado": "TIMED",
-      "local": "FC Barcelona",
-      "visitante": "Villarreal CF",
-      "xg": {
-        "local": 1.92,
-        "visitante": 1.04,
-        "total": 2.96
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7948,
-          "prob_pct": 79.5,
-          "cuota_justa": 1.26,
-          "cuota_value": 1.32
-        },
-        "over_2_5": {
-          "prob": 0.5678,
-          "prob_pct": 56.8,
-          "cuota_justa": 1.76,
-          "cuota_value": 1.85
-        },
-        "over_3_5": {
-          "prob": 0.3438,
-          "prob_pct": 34.4,
-          "cuota_justa": 2.91,
-          "cuota_value": 3.05
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
-    },
-    {
-      "id": 50103,
-      "liga": {
-        "codigo": "SA",
-        "nombre": "Serie A"
-      },
-      "fecha_utc": "2026-12-16T19:45:00Z",
-      "estado": "TIMED",
-      "local": "Torino FC",
-      "visitante": "Genoa CFC",
-      "xg": {
-        "local": 1.08,
-        "visitante": 0.88,
-        "total": 1.96
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.5831,
-          "prob_pct": 58.3,
-          "cuota_justa": 1.72,
-          "cuota_value": 1.8
-        },
-        "over_2_5": {
-          "prob": 0.3125,
-          "prob_pct": 31.2,
-          "cuota_justa": 3.2,
-          "cuota_value": 3.36
-        },
-        "over_3_5": {
-          "prob": 0.1357,
-          "prob_pct": 13.6,
-          "cuota_justa": 7.37,
-          "cuota_value": 7.74
-        }
-      },
-      "nivel": "cerrojo",
-      "veredicto": "Más aburrido que esperar el Rodalies"
-    }
-  ]
+  "partidos": []
 }
