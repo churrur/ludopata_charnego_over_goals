@@ -1,7 +1,7 @@
 {
-  "actualizado_utc": "2026-12-14T20:56:43Z",
+  "actualizado_utc": "2026-12-14T21:06:21Z",
   "configuracion": {
-    "dias_adelante": 3,
+    "dias_adelante": 7,
     "prior_partidos": 3,
     "max_goles_poisson": 12,
     "ev_minimo_pct": 5.0,
@@ -18,11 +18,2558 @@
     }
   },
   "resumen": {
-    "total_partidos": 0,
-    "total_fuego": 0,
-    "total_chicha": 0,
-    "total_trampa": 0,
-    "total_cerrojo": 0
+    "total_partidos": 67,
+    "total_fuego": 31,
+    "total_chicha": 12,
+    "total_trampa": 6,
+    "total_cerrojo": 18
   },
-  "partidos": []
+  "partidos": [
+    {
+      "id": 564793,
+      "liga": {
+        "codigo": "PD",
+        "nombre": "LaLiga EA Sports"
+      },
+      "fecha_utc": "2026-12-19T20:00:00Z",
+      "estado": "TIMED",
+      "local": "Barça",
+      "visitante": "Real Sociedad",
+      "xg": {
+        "local": 4.21,
+        "visitante": 1.64,
+        "total": 5.85
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.9799,
+          "prob_pct": 98.0,
+          "cuota_justa": 1.02,
+          "cuota_value": 1.07
+        },
+        "over_2_5": {
+          "prob": 0.9307,
+          "prob_pct": 93.1,
+          "cuota_justa": 1.07,
+          "cuota_value": 1.13
+        },
+        "over_3_5": {
+          "prob": 0.8347,
+          "prob_pct": 83.5,
+          "cuota_justa": 1.2,
+          "cuota_value": 1.26
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
+    },
+    {
+      "id": 567383,
+      "liga": {
+        "codigo": "PPL",
+        "nombre": "Primeira Liga"
+      },
+      "fecha_utc": "2026-12-21T18:45:00Z",
+      "estado": "TIMED",
+      "local": "Rio Ave",
+      "visitante": "SL Benfica",
+      "xg": {
+        "local": 0.9,
+        "visitante": 4.52,
+        "total": 5.41
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.9706,
+          "prob_pct": 97.1,
+          "cuota_justa": 1.03,
+          "cuota_value": 1.08
+        },
+        "over_2_5": {
+          "prob": 0.9054,
+          "prob_pct": 90.5,
+          "cuota_justa": 1.1,
+          "cuota_value": 1.16
+        },
+        "over_3_5": {
+          "prob": 0.7876,
+          "prob_pct": 78.8,
+          "cuota_justa": 1.27,
+          "cuota_value": 1.33
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+    },
+    {
+      "id": 558792,
+      "liga": {
+        "codigo": "DED",
+        "nombre": "Eredivisie"
+      },
+      "fecha_utc": "2026-12-20T13:30:00Z",
+      "estado": "TIMED",
+      "local": "Cambuur",
+      "visitante": "Groningen",
+      "xg": {
+        "local": 2.21,
+        "visitante": 2.98,
+        "total": 5.19
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.9655,
+          "prob_pct": 96.6,
+          "cuota_justa": 1.04,
+          "cuota_value": 1.09
+        },
+        "over_2_5": {
+          "prob": 0.8905,
+          "prob_pct": 89.1,
+          "cuota_justa": 1.12,
+          "cuota_value": 1.18
+        },
+        "over_3_5": {
+          "prob": 0.7607,
+          "prob_pct": 76.1,
+          "cuota_justa": 1.31,
+          "cuota_value": 1.38
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
+    },
+    {
+      "id": 560701,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-21T20:00:00Z",
+      "estado": "TIMED",
+      "local": "Chelsea",
+      "visitante": "Aston Villa",
+      "xg": {
+        "local": 2.31,
+        "visitante": 2.41,
+        "total": 4.72
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.9489,
+          "prob_pct": 94.9,
+          "cuota_justa": 1.05,
+          "cuota_value": 1.11
+        },
+        "over_2_5": {
+          "prob": 0.8494,
+          "prob_pct": 84.9,
+          "cuota_justa": 1.18,
+          "cuota_value": 1.24
+        },
+        "over_3_5": {
+          "prob": 0.693,
+          "prob_pct": 69.3,
+          "cuota_justa": 1.44,
+          "cuota_value": 1.52
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
+    },
+    {
+      "id": 558794,
+      "liga": {
+        "codigo": "DED",
+        "nombre": "Eredivisie"
+      },
+      "fecha_utc": "2026-12-18T19:00:00Z",
+      "estado": "TIMED",
+      "local": "Telstar",
+      "visitante": "Willem II",
+      "xg": {
+        "local": 2.8,
+        "visitante": 1.58,
+        "total": 4.38
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.9327,
+          "prob_pct": 93.3,
+          "cuota_justa": 1.07,
+          "cuota_value": 1.13
+        },
+        "over_2_5": {
+          "prob": 0.8128,
+          "prob_pct": 81.3,
+          "cuota_justa": 1.23,
+          "cuota_value": 1.29
+        },
+        "over_3_5": {
+          "prob": 0.6375,
+          "prob_pct": 63.7,
+          "cuota_justa": 1.57,
+          "cuota_value": 1.65
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+    },
+    {
+      "id": 558799,
+      "liga": {
+        "codigo": "DED",
+        "nombre": "Eredivisie"
+      },
+      "fecha_utc": "2026-12-19T20:00:00Z",
+      "estado": "TIMED",
+      "local": "Utrecht",
+      "visitante": "Heerenveen",
+      "xg": {
+        "local": 1.51,
+        "visitante": 2.75,
+        "total": 4.26
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.9257,
+          "prob_pct": 92.6,
+          "cuota_justa": 1.08,
+          "cuota_value": 1.13
+        },
+        "over_2_5": {
+          "prob": 0.7976,
+          "prob_pct": 79.8,
+          "cuota_justa": 1.25,
+          "cuota_value": 1.32
+        },
+        "over_3_5": {
+          "prob": 0.6156,
+          "prob_pct": 61.6,
+          "cuota_justa": 1.62,
+          "cuota_value": 1.71
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
+    },
+    {
+      "id": 565895,
+      "liga": {
+        "codigo": "BL1",
+        "nombre": "Bundesliga"
+      },
+      "fecha_utc": "2026-12-19T14:30:00Z",
+      "estado": "TIMED",
+      "local": "Elversberg",
+      "visitante": "HSV",
+      "xg": {
+        "local": 3.01,
+        "visitante": 1.23,
+        "total": 4.24
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.9243,
+          "prob_pct": 92.4,
+          "cuota_justa": 1.08,
+          "cuota_value": 1.14
+        },
+        "over_2_5": {
+          "prob": 0.7946,
+          "prob_pct": 79.5,
+          "cuota_justa": 1.26,
+          "cuota_value": 1.32
+        },
+        "over_3_5": {
+          "prob": 0.6114,
+          "prob_pct": 61.1,
+          "cuota_justa": 1.64,
+          "cuota_value": 1.72
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+    },
+    {
+      "id": 565896,
+      "liga": {
+        "codigo": "BL1",
+        "nombre": "Bundesliga"
+      },
+      "fecha_utc": "2026-12-19T14:30:00Z",
+      "estado": "TIMED",
+      "local": "Leverkusen",
+      "visitante": "Frankfurt",
+      "xg": {
+        "local": 2.89,
+        "visitante": 1.31,
+        "total": 4.19
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.9216,
+          "prob_pct": 92.2,
+          "cuota_justa": 1.09,
+          "cuota_value": 1.14
+        },
+        "over_2_5": {
+          "prob": 0.7888,
+          "prob_pct": 78.9,
+          "cuota_justa": 1.27,
+          "cuota_value": 1.33
+        },
+        "over_3_5": {
+          "prob": 0.6033,
+          "prob_pct": 60.3,
+          "cuota_justa": 1.66,
+          "cuota_value": 1.74
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
+    },
+    {
+      "id": 558486,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-18T19:45:00Z",
+      "estado": "TIMED",
+      "local": "Lecce",
+      "visitante": "Inter",
+      "xg": {
+        "local": 1.25,
+        "visitante": 2.94,
+        "total": 4.19
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.9211,
+          "prob_pct": 92.1,
+          "cuota_justa": 1.09,
+          "cuota_value": 1.14
+        },
+        "over_2_5": {
+          "prob": 0.7879,
+          "prob_pct": 78.8,
+          "cuota_justa": 1.27,
+          "cuota_value": 1.33
+        },
+        "over_3_5": {
+          "prob": 0.602,
+          "prob_pct": 60.2,
+          "cuota_justa": 1.66,
+          "cuota_value": 1.74
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
+    },
+    {
+      "id": 565894,
+      "liga": {
+        "codigo": "BL1",
+        "nombre": "Bundesliga"
+      },
+      "fecha_utc": "2026-12-18T19:30:00Z",
+      "estado": "TIMED",
+      "local": "Bayern",
+      "visitante": "Bremen",
+      "xg": {
+        "local": 3.06,
+        "visitante": 0.99,
+        "total": 4.05
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.9117,
+          "prob_pct": 91.2,
+          "cuota_justa": 1.1,
+          "cuota_value": 1.15
+        },
+        "over_2_5": {
+          "prob": 0.7686,
+          "prob_pct": 76.9,
+          "cuota_justa": 1.3,
+          "cuota_value": 1.37
+        },
+        "over_3_5": {
+          "prob": 0.5755,
+          "prob_pct": 57.6,
+          "cuota_justa": 1.74,
+          "cuota_value": 1.82
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
+    },
+    {
+      "id": 558796,
+      "liga": {
+        "codigo": "DED",
+        "nombre": "Eredivisie"
+      },
+      "fecha_utc": "2026-12-20T15:45:00Z",
+      "estado": "TIMED",
+      "local": "Go Ahead",
+      "visitante": "Ajax",
+      "xg": {
+        "local": 1.54,
+        "visitante": 2.33,
+        "total": 3.88
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8988,
+          "prob_pct": 89.9,
+          "cuota_justa": 1.11,
+          "cuota_value": 1.17
+        },
+        "over_2_5": {
+          "prob": 0.743,
+          "prob_pct": 74.3,
+          "cuota_justa": 1.35,
+          "cuota_value": 1.41
+        },
+        "over_3_5": {
+          "prob": 0.5418,
+          "prob_pct": 54.2,
+          "cuota_justa": 1.85,
+          "cuota_value": 1.94
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
+    },
+    {
+      "id": 562022,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-19T12:30:00Z",
+      "estado": "SCHEDULED",
+      "local": "Birmingham",
+      "visitante": "West Ham",
+      "xg": {
+        "local": 2.09,
+        "visitante": 1.63,
+        "total": 3.71
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.885,
+          "prob_pct": 88.5,
+          "cuota_justa": 1.13,
+          "cuota_value": 1.19
+        },
+        "over_2_5": {
+          "prob": 0.7169,
+          "prob_pct": 71.7,
+          "cuota_justa": 1.39,
+          "cuota_value": 1.46
+        },
+        "over_3_5": {
+          "prob": 0.5087,
+          "prob_pct": 50.9,
+          "cuota_justa": 1.97,
+          "cuota_value": 2.06
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+    },
+    {
+      "id": 560693,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-20T14:00:00Z",
+      "estado": "TIMED",
+      "local": "Brighton Hove",
+      "visitante": "Ipswich Town",
+      "xg": {
+        "local": 3.0,
+        "visitante": 0.68,
+        "total": 3.68
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8817,
+          "prob_pct": 88.2,
+          "cuota_justa": 1.13,
+          "cuota_value": 1.19
+        },
+        "over_2_5": {
+          "prob": 0.7108,
+          "prob_pct": 71.1,
+          "cuota_justa": 1.41,
+          "cuota_value": 1.48
+        },
+        "over_3_5": {
+          "prob": 0.5012,
+          "prob_pct": 50.1,
+          "cuota_justa": 2.0,
+          "cuota_value": 2.09
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+    },
+    {
+      "id": 558800,
+      "liga": {
+        "codigo": "DED",
+        "nombre": "Eredivisie"
+      },
+      "fecha_utc": "2026-12-19T15:30:00Z",
+      "estado": "TIMED",
+      "local": "Excelsior",
+      "visitante": "AZ",
+      "xg": {
+        "local": 0.89,
+        "visitante": 2.77,
+        "total": 3.66
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8797,
+          "prob_pct": 88.0,
+          "cuota_justa": 1.14,
+          "cuota_value": 1.19
+        },
+        "over_2_5": {
+          "prob": 0.707,
+          "prob_pct": 70.7,
+          "cuota_justa": 1.41,
+          "cuota_value": 1.49
+        },
+        "over_3_5": {
+          "prob": 0.4966,
+          "prob_pct": 49.7,
+          "cuota_justa": 2.01,
+          "cuota_value": 2.11
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+    },
+    {
+      "id": 565897,
+      "liga": {
+        "codigo": "BL1",
+        "nombre": "Bundesliga"
+      },
+      "fecha_utc": "2026-12-20T14:30:00Z",
+      "estado": "TIMED",
+      "local": "Freiburg",
+      "visitante": "Stuttgart",
+      "xg": {
+        "local": 2.37,
+        "visitante": 1.23,
+        "total": 3.61
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8749,
+          "prob_pct": 87.5,
+          "cuota_justa": 1.14,
+          "cuota_value": 1.2
+        },
+        "over_2_5": {
+          "prob": 0.6984,
+          "prob_pct": 69.8,
+          "cuota_justa": 1.43,
+          "cuota_value": 1.5
+        },
+        "over_3_5": {
+          "prob": 0.4861,
+          "prob_pct": 48.6,
+          "cuota_justa": 2.06,
+          "cuota_value": 2.16
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
+    },
+    {
+      "id": 564797,
+      "liga": {
+        "codigo": "PD",
+        "nombre": "LaLiga EA Sports"
+      },
+      "fecha_utc": "2026-12-19T13:00:00Z",
+      "estado": "TIMED",
+      "local": "Sevilla FC",
+      "visitante": "Santander",
+      "xg": {
+        "local": 2.48,
+        "visitante": 1.1,
+        "total": 3.58
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8721,
+          "prob_pct": 87.2,
+          "cuota_justa": 1.15,
+          "cuota_value": 1.2
+        },
+        "over_2_5": {
+          "prob": 0.6934,
+          "prob_pct": 69.3,
+          "cuota_justa": 1.44,
+          "cuota_value": 1.51
+        },
+        "over_3_5": {
+          "prob": 0.4801,
+          "prob_pct": 48.0,
+          "cuota_justa": 2.08,
+          "cuota_value": 2.19
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+    },
+    {
+      "id": 567386,
+      "liga": {
+        "codigo": "PPL",
+        "nombre": "Primeira Liga"
+      },
+      "fecha_utc": "2026-12-20T18:00:00Z",
+      "estado": "TIMED",
+      "local": "Amadora",
+      "visitante": "Marítimo",
+      "xg": {
+        "local": 2.05,
+        "visitante": 1.45,
+        "total": 3.5
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8637,
+          "prob_pct": 86.4,
+          "cuota_justa": 1.16,
+          "cuota_value": 1.22
+        },
+        "over_2_5": {
+          "prob": 0.6785,
+          "prob_pct": 67.9,
+          "cuota_justa": 1.47,
+          "cuota_value": 1.55
+        },
+        "over_3_5": {
+          "prob": 0.4626,
+          "prob_pct": 46.3,
+          "cuota_justa": 2.16,
+          "cuota_value": 2.27
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+    },
+    {
+      "id": 558482,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-18T17:30:00Z",
+      "estado": "TIMED",
+      "local": "Frosinone",
+      "visitante": "Lazio",
+      "xg": {
+        "local": 1.52,
+        "visitante": 1.97,
+        "total": 3.49
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8633,
+          "prob_pct": 86.3,
+          "cuota_justa": 1.16,
+          "cuota_value": 1.22
+        },
+        "over_2_5": {
+          "prob": 0.6777,
+          "prob_pct": 67.8,
+          "cuota_justa": 1.48,
+          "cuota_value": 1.55
+        },
+        "over_3_5": {
+          "prob": 0.4617,
+          "prob_pct": 46.2,
+          "cuota_justa": 2.17,
+          "cuota_value": 2.27
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+    },
+    {
+      "id": 558479,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-19T17:00:00Z",
+      "estado": "TIMED",
+      "local": "Milan",
+      "visitante": "Como 1907",
+      "xg": {
+        "local": 2.08,
+        "visitante": 1.37,
+        "total": 3.45
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.859,
+          "prob_pct": 85.9,
+          "cuota_justa": 1.16,
+          "cuota_value": 1.22
+        },
+        "over_2_5": {
+          "prob": 0.6703,
+          "prob_pct": 67.0,
+          "cuota_justa": 1.49,
+          "cuota_value": 1.57
+        },
+        "over_3_5": {
+          "prob": 0.4531,
+          "prob_pct": 45.3,
+          "cuota_justa": 2.21,
+          "cuota_value": 2.32
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+    },
+    {
+      "id": 558795,
+      "liga": {
+        "codigo": "DED",
+        "nombre": "Eredivisie"
+      },
+      "fecha_utc": "2026-12-20T19:00:00Z",
+      "estado": "TIMED",
+      "local": "PSV",
+      "visitante": "Zwolle",
+      "xg": {
+        "local": 2.59,
+        "visitante": 0.8,
+        "total": 3.39
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8521,
+          "prob_pct": 85.2,
+          "cuota_justa": 1.17,
+          "cuota_value": 1.23
+        },
+        "over_2_5": {
+          "prob": 0.6584,
+          "prob_pct": 65.8,
+          "cuota_justa": 1.52,
+          "cuota_value": 1.59
+        },
+        "over_3_5": {
+          "prob": 0.4396,
+          "prob_pct": 44.0,
+          "cuota_justa": 2.27,
+          "cuota_value": 2.39
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
+    },
+    {
+      "id": 558793,
+      "liga": {
+        "codigo": "DED",
+        "nombre": "Eredivisie"
+      },
+      "fecha_utc": "2026-12-19T17:45:00Z",
+      "estado": "TIMED",
+      "local": "Sittard",
+      "visitante": "Sparta",
+      "xg": {
+        "local": 1.63,
+        "visitante": 1.75,
+        "total": 3.38
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8511,
+          "prob_pct": 85.1,
+          "cuota_justa": 1.17,
+          "cuota_value": 1.23
+        },
+        "over_2_5": {
+          "prob": 0.6568,
+          "prob_pct": 65.7,
+          "cuota_justa": 1.52,
+          "cuota_value": 1.6
+        },
+        "over_3_5": {
+          "prob": 0.4378,
+          "prob_pct": 43.8,
+          "cuota_justa": 2.28,
+          "cuota_value": 2.4
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
+    },
+    {
+      "id": 558481,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-19T19:45:00Z",
+      "estado": "TIMED",
+      "local": "Roma",
+      "visitante": "Juventus",
+      "xg": {
+        "local": 2.48,
+        "visitante": 0.8,
+        "total": 3.28
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8393,
+          "prob_pct": 83.9,
+          "cuota_justa": 1.19,
+          "cuota_value": 1.25
+        },
+        "over_2_5": {
+          "prob": 0.6371,
+          "prob_pct": 63.7,
+          "cuota_justa": 1.57,
+          "cuota_value": 1.65
+        },
+        "over_3_5": {
+          "prob": 0.4158,
+          "prob_pct": 41.6,
+          "cuota_justa": 2.4,
+          "cuota_value": 2.53
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
+    },
+    {
+      "id": 558483,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-20T19:45:00Z",
+      "estado": "TIMED",
+      "local": "Atalanta",
+      "visitante": "Napoli",
+      "xg": {
+        "local": 1.62,
+        "visitante": 1.66,
+        "total": 3.28
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.839,
+          "prob_pct": 83.9,
+          "cuota_justa": 1.19,
+          "cuota_value": 1.25
+        },
+        "over_2_5": {
+          "prob": 0.6367,
+          "prob_pct": 63.7,
+          "cuota_justa": 1.57,
+          "cuota_value": 1.65
+        },
+        "over_3_5": {
+          "prob": 0.4154,
+          "prob_pct": 41.5,
+          "cuota_justa": 2.41,
+          "cuota_value": 2.53
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
+    },
+    {
+      "id": 558797,
+      "liga": {
+        "codigo": "DED",
+        "nombre": "Eredivisie"
+      },
+      "fecha_utc": "2026-12-20T13:30:00Z",
+      "estado": "TIMED",
+      "local": "Feyenoord",
+      "visitante": "Twente",
+      "xg": {
+        "local": 1.38,
+        "visitante": 1.87,
+        "total": 3.25
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.835,
+          "prob_pct": 83.5,
+          "cuota_justa": 1.2,
+          "cuota_value": 1.26
+        },
+        "over_2_5": {
+          "prob": 0.6301,
+          "prob_pct": 63.0,
+          "cuota_justa": 1.59,
+          "cuota_value": 1.67
+        },
+        "over_3_5": {
+          "prob": 0.4082,
+          "prob_pct": 40.8,
+          "cuota_justa": 2.45,
+          "cuota_value": 2.57
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+    },
+    {
+      "id": 562020,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-19T15:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "Southampton",
+      "visitante": "Blackburn",
+      "xg": {
+        "local": 2.44,
+        "visitante": 0.8,
+        "total": 3.24
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.834,
+          "prob_pct": 83.4,
+          "cuota_justa": 1.2,
+          "cuota_value": 1.26
+        },
+        "over_2_5": {
+          "prob": 0.6285,
+          "prob_pct": 62.9,
+          "cuota_justa": 1.59,
+          "cuota_value": 1.67
+        },
+        "over_3_5": {
+          "prob": 0.4065,
+          "prob_pct": 40.7,
+          "cuota_justa": 2.46,
+          "cuota_value": 2.58
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
+    },
+    {
+      "id": 560699,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-20T16:30:00Z",
+      "estado": "TIMED",
+      "local": "Arsenal",
+      "visitante": "Man United",
+      "xg": {
+        "local": 2.5,
+        "visitante": 0.62,
+        "total": 3.12
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8183,
+          "prob_pct": 81.8,
+          "cuota_justa": 1.22,
+          "cuota_value": 1.28
+        },
+        "over_2_5": {
+          "prob": 0.6034,
+          "prob_pct": 60.3,
+          "cuota_justa": 1.66,
+          "cuota_value": 1.74
+        },
+        "over_3_5": {
+          "prob": 0.3799,
+          "prob_pct": 38.0,
+          "cuota_justa": 2.63,
+          "cuota_value": 2.76
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+    },
+    {
+      "id": 558485,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-20T17:00:00Z",
+      "estado": "TIMED",
+      "local": "Genoa",
+      "visitante": "Udinese",
+      "xg": {
+        "local": 1.71,
+        "visitante": 1.4,
+        "total": 3.11
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8162,
+          "prob_pct": 81.6,
+          "cuota_justa": 1.23,
+          "cuota_value": 1.29
+        },
+        "over_2_5": {
+          "prob": 0.6002,
+          "prob_pct": 60.0,
+          "cuota_justa": 1.67,
+          "cuota_value": 1.75
+        },
+        "over_3_5": {
+          "prob": 0.3766,
+          "prob_pct": 37.7,
+          "cuota_justa": 2.66,
+          "cuota_value": 2.79
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+    },
+    {
+      "id": 562014,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-19T12:30:00Z",
+      "estado": "SCHEDULED",
+      "local": "Bristol City",
+      "visitante": "Cardiff",
+      "xg": {
+        "local": 1.55,
+        "visitante": 1.49,
+        "total": 3.04
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8071,
+          "prob_pct": 80.7,
+          "cuota_justa": 1.24,
+          "cuota_value": 1.3
+        },
+        "over_2_5": {
+          "prob": 0.5862,
+          "prob_pct": 58.6,
+          "cuota_justa": 1.71,
+          "cuota_value": 1.79
+        },
+        "over_3_5": {
+          "prob": 0.3622,
+          "prob_pct": 36.2,
+          "cuota_justa": 2.76,
+          "cuota_value": 2.9
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
+    },
+    {
+      "id": 562018,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-19T15:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "Derby County",
+      "visitante": "Lincoln City",
+      "xg": {
+        "local": 2.04,
+        "visitante": 0.97,
+        "total": 3.01
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8023,
+          "prob_pct": 80.2,
+          "cuota_justa": 1.25,
+          "cuota_value": 1.31
+        },
+        "over_2_5": {
+          "prob": 0.5789,
+          "prob_pct": 57.9,
+          "cuota_justa": 1.73,
+          "cuota_value": 1.81
+        },
+        "over_3_5": {
+          "prob": 0.3549,
+          "prob_pct": 35.5,
+          "cuota_justa": 2.82,
+          "cuota_value": 2.96
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
+    },
+    {
+      "id": 567390,
+      "liga": {
+        "codigo": "PPL",
+        "nombre": "Primeira Liga"
+      },
+      "fecha_utc": "2026-12-20T15:30:00Z",
+      "estado": "TIMED",
+      "local": "CD Nacional",
+      "visitante": "Moreirense",
+      "xg": {
+        "local": 1.4,
+        "visitante": 1.6,
+        "total": 2.99
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7998,
+          "prob_pct": 80.0,
+          "cuota_justa": 1.25,
+          "cuota_value": 1.31
+        },
+        "over_2_5": {
+          "prob": 0.5753,
+          "prob_pct": 57.5,
+          "cuota_justa": 1.74,
+          "cuota_value": 1.83
+        },
+        "over_3_5": {
+          "prob": 0.3512,
+          "prob_pct": 35.1,
+          "cuota_justa": 2.85,
+          "cuota_value": 2.99
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
+    },
+    {
+      "id": 560696,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-19T15:00:00Z",
+      "estado": "TIMED",
+      "local": "Man City",
+      "visitante": "Hull City",
+      "xg": {
+        "local": 1.61,
+        "visitante": 1.37,
+        "total": 2.97
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.797,
+          "prob_pct": 79.7,
+          "cuota_justa": 1.25,
+          "cuota_value": 1.32
+        },
+        "over_2_5": {
+          "prob": 0.5711,
+          "prob_pct": 57.1,
+          "cuota_justa": 1.75,
+          "cuota_value": 1.84
+        },
+        "over_3_5": {
+          "prob": 0.3471,
+          "prob_pct": 34.7,
+          "cuota_justa": 2.88,
+          "cuota_value": 3.03
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+    },
+    {
+      "id": 558487,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-20T14:00:00Z",
+      "estado": "TIMED",
+      "local": "Torino",
+      "visitante": "Cagliari",
+      "xg": {
+        "local": 1.59,
+        "visitante": 1.37,
+        "total": 2.97
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7958,
+          "prob_pct": 79.6,
+          "cuota_justa": 1.26,
+          "cuota_value": 1.32
+        },
+        "over_2_5": {
+          "prob": 0.5693,
+          "prob_pct": 56.9,
+          "cuota_justa": 1.76,
+          "cuota_value": 1.84
+        },
+        "over_3_5": {
+          "prob": 0.3453,
+          "prob_pct": 34.5,
+          "cuota_justa": 2.9,
+          "cuota_value": 3.04
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
+    },
+    {
+      "id": 558480,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-19T14:00:00Z",
+      "estado": "TIMED",
+      "local": "Sassuolo",
+      "visitante": "Parma",
+      "xg": {
+        "local": 1.61,
+        "visitante": 1.34,
+        "total": 2.95
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7927,
+          "prob_pct": 79.3,
+          "cuota_justa": 1.26,
+          "cuota_value": 1.32
+        },
+        "over_2_5": {
+          "prob": 0.5646,
+          "prob_pct": 56.5,
+          "cuota_justa": 1.77,
+          "cuota_value": 1.86
+        },
+        "over_3_5": {
+          "prob": 0.3407,
+          "prob_pct": 34.1,
+          "cuota_justa": 2.94,
+          "cuota_value": 3.08
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
+    },
+    {
+      "id": 558488,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-20T14:00:00Z",
+      "estado": "TIMED",
+      "local": "Venezia FC",
+      "visitante": "Monza",
+      "xg": {
+        "local": 1.63,
+        "visitante": 1.29,
+        "total": 2.92
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7885,
+          "prob_pct": 78.9,
+          "cuota_justa": 1.27,
+          "cuota_value": 1.33
+        },
+        "over_2_5": {
+          "prob": 0.5586,
+          "prob_pct": 55.9,
+          "cuota_justa": 1.79,
+          "cuota_value": 1.88
+        },
+        "over_3_5": {
+          "prob": 0.3348,
+          "prob_pct": 33.5,
+          "cuota_justa": 2.99,
+          "cuota_value": 3.14
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
+    },
+    {
+      "id": 564796,
+      "liga": {
+        "codigo": "PD",
+        "nombre": "LaLiga EA Sports"
+      },
+      "fecha_utc": "2026-12-20T20:00:00Z",
+      "estado": "TIMED",
+      "local": "Deportivo",
+      "visitante": "Real Madrid",
+      "xg": {
+        "local": 0.89,
+        "visitante": 2.01,
+        "total": 2.9
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7852,
+          "prob_pct": 78.5,
+          "cuota_justa": 1.27,
+          "cuota_value": 1.34
+        },
+        "over_2_5": {
+          "prob": 0.5537,
+          "prob_pct": 55.4,
+          "cuota_justa": 1.81,
+          "cuota_value": 1.9
+        },
+        "over_3_5": {
+          "prob": 0.3301,
+          "prob_pct": 33.0,
+          "cuota_justa": 3.03,
+          "cuota_value": 3.18
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
+    },
+    {
+      "id": 562023,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-19T12:30:00Z",
+      "estado": "SCHEDULED",
+      "local": "Swansea",
+      "visitante": "Preston NE",
+      "xg": {
+        "local": 1.65,
+        "visitante": 1.24,
+        "total": 2.89
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7837,
+          "prob_pct": 78.4,
+          "cuota_justa": 1.28,
+          "cuota_value": 1.34
+        },
+        "over_2_5": {
+          "prob": 0.5515,
+          "prob_pct": 55.2,
+          "cuota_justa": 1.81,
+          "cuota_value": 1.9
+        },
+        "over_3_5": {
+          "prob": 0.3279,
+          "prob_pct": 32.8,
+          "cuota_justa": 3.05,
+          "cuota_value": 3.2
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
+    },
+    {
+      "id": 565899,
+      "liga": {
+        "codigo": "BL1",
+        "nombre": "Bundesliga"
+      },
+      "fecha_utc": "2026-12-19T14:30:00Z",
+      "estado": "TIMED",
+      "local": "Mainz",
+      "visitante": "1. FC Köln",
+      "xg": {
+        "local": 1.5,
+        "visitante": 1.37,
+        "total": 2.87
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7807,
+          "prob_pct": 78.1,
+          "cuota_justa": 1.28,
+          "cuota_value": 1.34
+        },
+        "over_2_5": {
+          "prob": 0.5472,
+          "prob_pct": 54.7,
+          "cuota_justa": 1.83,
+          "cuota_value": 1.92
+        },
+        "over_3_5": {
+          "prob": 0.3238,
+          "prob_pct": 32.4,
+          "cuota_justa": 3.09,
+          "cuota_value": 3.24
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
+    },
+    {
+      "id": 558484,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-20T11:30:00Z",
+      "estado": "TIMED",
+      "local": "Fiorentina",
+      "visitante": "Bologna",
+      "xg": {
+        "local": 1.06,
+        "visitante": 1.81,
+        "total": 2.87
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7808,
+          "prob_pct": 78.1,
+          "cuota_justa": 1.28,
+          "cuota_value": 1.34
+        },
+        "over_2_5": {
+          "prob": 0.5474,
+          "prob_pct": 54.7,
+          "cuota_justa": 1.83,
+          "cuota_value": 1.92
+        },
+        "over_3_5": {
+          "prob": 0.3239,
+          "prob_pct": 32.4,
+          "cuota_justa": 3.09,
+          "cuota_value": 3.24
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
+    },
+    {
+      "id": 565898,
+      "liga": {
+        "codigo": "BL1",
+        "nombre": "Bundesliga"
+      },
+      "fecha_utc": "2026-12-19T17:30:00Z",
+      "estado": "TIMED",
+      "local": "RB Leipzig",
+      "visitante": "Dortmund",
+      "xg": {
+        "local": 1.84,
+        "visitante": 0.99,
+        "total": 2.83
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7733,
+          "prob_pct": 77.3,
+          "cuota_justa": 1.29,
+          "cuota_value": 1.36
+        },
+        "over_2_5": {
+          "prob": 0.5366,
+          "prob_pct": 53.7,
+          "cuota_justa": 1.86,
+          "cuota_value": 1.96
+        },
+        "over_3_5": {
+          "prob": 0.3138,
+          "prob_pct": 31.4,
+          "cuota_justa": 3.19,
+          "cuota_value": 3.35
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
+    },
+    {
+      "id": 567387,
+      "liga": {
+        "codigo": "PPL",
+        "nombre": "Primeira Liga"
+      },
+      "fecha_utc": "2026-12-21T20:45:00Z",
+      "estado": "TIMED",
+      "local": "Famalicão",
+      "visitante": "Porto",
+      "xg": {
+        "local": 0.82,
+        "visitante": 1.97,
+        "total": 2.79
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7677,
+          "prob_pct": 76.8,
+          "cuota_justa": 1.3,
+          "cuota_value": 1.37
+        },
+        "over_2_5": {
+          "prob": 0.5288,
+          "prob_pct": 52.9,
+          "cuota_justa": 1.89,
+          "cuota_value": 1.99
+        },
+        "over_3_5": {
+          "prob": 0.3064,
+          "prob_pct": 30.6,
+          "cuota_justa": 3.26,
+          "cuota_value": 3.43
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
+    },
+    {
+      "id": 564788,
+      "liga": {
+        "codigo": "PD",
+        "nombre": "LaLiga EA Sports"
+      },
+      "fecha_utc": "2026-12-21T20:00:00Z",
+      "estado": "TIMED",
+      "local": "Athletic",
+      "visitante": "Real Betis",
+      "xg": {
+        "local": 1.53,
+        "visitante": 1.26,
+        "total": 2.79
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7672,
+          "prob_pct": 76.7,
+          "cuota_justa": 1.3,
+          "cuota_value": 1.37
+        },
+        "over_2_5": {
+          "prob": 0.5282,
+          "prob_pct": 52.8,
+          "cuota_justa": 1.89,
+          "cuota_value": 1.99
+        },
+        "over_3_5": {
+          "prob": 0.3059,
+          "prob_pct": 30.6,
+          "cuota_justa": 3.27,
+          "cuota_value": 3.43
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
+    },
+    {
+      "id": 565900,
+      "liga": {
+        "codigo": "BL1",
+        "nombre": "Bundesliga"
+      },
+      "fecha_utc": "2026-12-20T16:30:00Z",
+      "estado": "TIMED",
+      "local": "Union Berlin",
+      "visitante": "Hoffenheim",
+      "xg": {
+        "local": 1.31,
+        "visitante": 1.47,
+        "total": 2.78
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7652,
+          "prob_pct": 76.5,
+          "cuota_justa": 1.31,
+          "cuota_value": 1.37
+        },
+        "over_2_5": {
+          "prob": 0.5253,
+          "prob_pct": 52.5,
+          "cuota_justa": 1.9,
+          "cuota_value": 2.0
+        },
+        "over_3_5": {
+          "prob": 0.3032,
+          "prob_pct": 30.3,
+          "cuota_justa": 3.3,
+          "cuota_value": 3.46
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
+    },
+    {
+      "id": 564795,
+      "liga": {
+        "codigo": "PD",
+        "nombre": "LaLiga EA Sports"
+      },
+      "fecha_utc": "2026-12-20T13:00:00Z",
+      "estado": "TIMED",
+      "local": "Rayo Vallecano",
+      "visitante": "Málaga",
+      "xg": {
+        "local": 1.85,
+        "visitante": 0.88,
+        "total": 2.72
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7552,
+          "prob_pct": 75.5,
+          "cuota_justa": 1.32,
+          "cuota_value": 1.39
+        },
+        "over_2_5": {
+          "prob": 0.5115,
+          "prob_pct": 51.2,
+          "cuota_justa": 1.95,
+          "cuota_value": 2.05
+        },
+        "over_3_5": {
+          "prob": 0.2906,
+          "prob_pct": 29.1,
+          "cuota_justa": 3.44,
+          "cuota_value": 3.61
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
+    },
+    {
+      "id": 564790,
+      "liga": {
+        "codigo": "PD",
+        "nombre": "LaLiga EA Sports"
+      },
+      "fecha_utc": "2026-12-20T17:30:00Z",
+      "estado": "TIMED",
+      "local": "Alavés",
+      "visitante": "Elche",
+      "xg": {
+        "local": 1.47,
+        "visitante": 1.17,
+        "total": 2.65
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7412,
+          "prob_pct": 74.1,
+          "cuota_justa": 1.35,
+          "cuota_value": 1.42
+        },
+        "over_2_5": {
+          "prob": 0.4928,
+          "prob_pct": 49.3,
+          "cuota_justa": 2.03,
+          "cuota_value": 2.13
+        },
+        "over_3_5": {
+          "prob": 0.2738,
+          "prob_pct": 27.4,
+          "cuota_justa": 3.65,
+          "cuota_value": 3.83
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
+    },
+    {
+      "id": 562021,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-18T20:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "West Brom",
+      "visitante": "Sheffield Utd",
+      "xg": {
+        "local": 1.63,
+        "visitante": 1.01,
+        "total": 2.64
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7399,
+          "prob_pct": 74.0,
+          "cuota_justa": 1.35,
+          "cuota_value": 1.42
+        },
+        "over_2_5": {
+          "prob": 0.4911,
+          "prob_pct": 49.1,
+          "cuota_justa": 2.04,
+          "cuota_value": 2.14
+        },
+        "over_3_5": {
+          "prob": 0.2723,
+          "prob_pct": 27.2,
+          "cuota_justa": 3.67,
+          "cuota_value": 3.86
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
+    },
+    {
+      "id": 560695,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-19T12:30:00Z",
+      "estado": "TIMED",
+      "local": "Brentford",
+      "visitante": "Newcastle",
+      "xg": {
+        "local": 1.65,
+        "visitante": 0.94,
+        "total": 2.59
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7311,
+          "prob_pct": 73.1,
+          "cuota_justa": 1.37,
+          "cuota_value": 1.44
+        },
+        "over_2_5": {
+          "prob": 0.4796,
+          "prob_pct": 48.0,
+          "cuota_justa": 2.09,
+          "cuota_value": 2.19
+        },
+        "over_3_5": {
+          "prob": 0.2623,
+          "prob_pct": 26.2,
+          "cuota_justa": 3.81,
+          "cuota_value": 4.0
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
+    },
+    {
+      "id": 558798,
+      "liga": {
+        "codigo": "DED",
+        "nombre": "Eredivisie"
+      },
+      "fecha_utc": "2026-12-20T11:15:00Z",
+      "estado": "TIMED",
+      "local": "NEC",
+      "visitante": "Den Haag",
+      "xg": {
+        "local": 1.44,
+        "visitante": 1.05,
+        "total": 2.5
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.712,
+          "prob_pct": 71.2,
+          "cuota_justa": 1.4,
+          "cuota_value": 1.47
+        },
+        "over_2_5": {
+          "prob": 0.4554,
+          "prob_pct": 45.5,
+          "cuota_justa": 2.2,
+          "cuota_value": 2.31
+        },
+        "over_3_5": {
+          "prob": 0.2417,
+          "prob_pct": 24.2,
+          "cuota_justa": 4.14,
+          "cuota_value": 4.34
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
+    },
+    {
+      "id": 564794,
+      "liga": {
+        "codigo": "PD",
+        "nombre": "LaLiga EA Sports"
+      },
+      "fecha_utc": "2026-12-20T15:15:00Z",
+      "estado": "TIMED",
+      "local": "Celta",
+      "visitante": "Atleti",
+      "xg": {
+        "local": 0.96,
+        "visitante": 1.45,
+        "total": 2.41
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.6939,
+          "prob_pct": 69.4,
+          "cuota_justa": 1.44,
+          "cuota_value": 1.51
+        },
+        "over_2_5": {
+          "prob": 0.4331,
+          "prob_pct": 43.3,
+          "cuota_justa": 2.31,
+          "cuota_value": 2.42
+        },
+        "over_3_5": {
+          "prob": 0.2235,
+          "prob_pct": 22.4,
+          "cuota_justa": 4.47,
+          "cuota_value": 4.7
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
+    },
+    {
+      "id": 565901,
+      "liga": {
+        "codigo": "BL1",
+        "nombre": "Bundesliga"
+      },
+      "fecha_utc": "2026-12-19T14:30:00Z",
+      "estado": "TIMED",
+      "local": "Augsburg",
+      "visitante": "SC Paderborn",
+      "xg": {
+        "local": 1.76,
+        "visitante": 0.6,
+        "total": 2.36
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.6821,
+          "prob_pct": 68.2,
+          "cuota_justa": 1.47,
+          "cuota_value": 1.54
+        },
+        "over_2_5": {
+          "prob": 0.4191,
+          "prob_pct": 41.9,
+          "cuota_justa": 2.39,
+          "cuota_value": 2.51
+        },
+        "over_3_5": {
+          "prob": 0.2124,
+          "prob_pct": 21.2,
+          "cuota_justa": 4.71,
+          "cuota_value": 4.94
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
+    },
+    {
+      "id": 560697,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-20T14:00:00Z",
+      "estado": "TIMED",
+      "local": "Sunderland",
+      "visitante": "Crystal Palace",
+      "xg": {
+        "local": 1.2,
+        "visitante": 1.09,
+        "total": 2.29
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.6668,
+          "prob_pct": 66.7,
+          "cuota_justa": 1.5,
+          "cuota_value": 1.57
+        },
+        "over_2_5": {
+          "prob": 0.4013,
+          "prob_pct": 40.1,
+          "cuota_justa": 2.49,
+          "cuota_value": 2.62
+        },
+        "over_3_5": {
+          "prob": 0.1986,
+          "prob_pct": 19.9,
+          "cuota_justa": 5.04,
+          "cuota_value": 5.29
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Más aburrido que esperar el Rodalies"
+    },
+    {
+      "id": 562024,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-19T12:30:00Z",
+      "estado": "SCHEDULED",
+      "local": "Watford",
+      "visitante": "Bolton",
+      "xg": {
+        "local": 0.94,
+        "visitante": 1.31,
+        "total": 2.24
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.6559,
+          "prob_pct": 65.6,
+          "cuota_justa": 1.52,
+          "cuota_value": 1.6
+        },
+        "over_2_5": {
+          "prob": 0.3889,
+          "prob_pct": 38.9,
+          "cuota_justa": 2.57,
+          "cuota_value": 2.7
+        },
+        "over_3_5": {
+          "prob": 0.1893,
+          "prob_pct": 18.9,
+          "cuota_justa": 5.28,
+          "cuota_value": 5.55
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Cerrojo de hormigón armado: aquí no mete gol ni el tato"
+    },
+    {
+      "id": 567388,
+      "liga": {
+        "codigo": "PPL",
+        "nombre": "Primeira Liga"
+      },
+      "fecha_utc": "2026-12-19T18:00:00Z",
+      "estado": "TIMED",
+      "local": "Alverca",
+      "visitante": "Gil Vicente",
+      "xg": {
+        "local": 1.16,
+        "visitante": 1.07,
+        "total": 2.24
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.6541,
+          "prob_pct": 65.4,
+          "cuota_justa": 1.53,
+          "cuota_value": 1.61
+        },
+        "over_2_5": {
+          "prob": 0.3869,
+          "prob_pct": 38.7,
+          "cuota_justa": 2.58,
+          "cuota_value": 2.71
+        },
+        "over_3_5": {
+          "prob": 0.1878,
+          "prob_pct": 18.8,
+          "cuota_justa": 5.33,
+          "cuota_value": 5.59
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Cerrojo de hormigón armado: aquí no mete gol ni el tato"
+    },
+    {
+      "id": 564791,
+      "liga": {
+        "codigo": "PD",
+        "nombre": "LaLiga EA Sports"
+      },
+      "fecha_utc": "2026-12-19T15:15:00Z",
+      "estado": "TIMED",
+      "local": "Valencia",
+      "visitante": "Espanyol",
+      "xg": {
+        "local": 0.63,
+        "visitante": 1.59,
+        "total": 2.22
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.6495,
+          "prob_pct": 64.9,
+          "cuota_justa": 1.54,
+          "cuota_value": 1.62
+        },
+        "over_2_5": {
+          "prob": 0.3818,
+          "prob_pct": 38.2,
+          "cuota_justa": 2.62,
+          "cuota_value": 2.75
+        },
+        "over_3_5": {
+          "prob": 0.184,
+          "prob_pct": 18.4,
+          "cuota_justa": 5.44,
+          "cuota_value": 5.71
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Tostón de domingo resacoso, guarda los pavos pa otra jarana"
+    },
+    {
+      "id": 560698,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-19T15:00:00Z",
+      "estado": "TIMED",
+      "local": "Bournemouth",
+      "visitante": "Coventry City",
+      "xg": {
+        "local": 1.65,
+        "visitante": 0.55,
+        "total": 2.2
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.6461,
+          "prob_pct": 64.6,
+          "cuota_justa": 1.55,
+          "cuota_value": 1.63
+        },
+        "over_2_5": {
+          "prob": 0.378,
+          "prob_pct": 37.8,
+          "cuota_justa": 2.65,
+          "cuota_value": 2.78
+        },
+        "over_3_5": {
+          "prob": 0.1812,
+          "prob_pct": 18.1,
+          "cuota_justa": 5.52,
+          "cuota_value": 5.8
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Cerrojo de hormigón armado: aquí no mete gol ni el tato"
+    },
+    {
+      "id": 562016,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-19T12:30:00Z",
+      "estado": "SCHEDULED",
+      "local": "Millwall",
+      "visitante": "Charlton",
+      "xg": {
+        "local": 1.55,
+        "visitante": 0.65,
+        "total": 2.2
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.6453,
+          "prob_pct": 64.5,
+          "cuota_justa": 1.55,
+          "cuota_value": 1.63
+        },
+        "over_2_5": {
+          "prob": 0.3771,
+          "prob_pct": 37.7,
+          "cuota_justa": 2.65,
+          "cuota_value": 2.78
+        },
+        "over_3_5": {
+          "prob": 0.1805,
+          "prob_pct": 18.1,
+          "cuota_justa": 5.54,
+          "cuota_value": 5.82
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Tostón de domingo resacoso, guarda los pavos pa otra jarana"
+    },
+    {
+      "id": 567389,
+      "liga": {
+        "codigo": "PPL",
+        "nombre": "Primeira Liga"
+      },
+      "fecha_utc": "2026-12-20T20:30:00Z",
+      "estado": "TIMED",
+      "local": "Santa Clara",
+      "visitante": "Vitória SC",
+      "xg": {
+        "local": 1.49,
+        "visitante": 0.7,
+        "total": 2.19
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.6435,
+          "prob_pct": 64.3,
+          "cuota_justa": 1.55,
+          "cuota_value": 1.63
+        },
+        "over_2_5": {
+          "prob": 0.3751,
+          "prob_pct": 37.5,
+          "cuota_justa": 2.67,
+          "cuota_value": 2.8
+        },
+        "over_3_5": {
+          "prob": 0.1791,
+          "prob_pct": 17.9,
+          "cuota_justa": 5.58,
+          "cuota_value": 5.86
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Tostón de domingo resacoso, guarda los pavos pa otra jarana"
+    },
+    {
+      "id": 562015,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-19T15:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "Norwich",
+      "visitante": "Wolverhampton",
+      "xg": {
+        "local": 0.97,
+        "visitante": 1.21,
+        "total": 2.18
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.6397,
+          "prob_pct": 64.0,
+          "cuota_justa": 1.56,
+          "cuota_value": 1.64
+        },
+        "over_2_5": {
+          "prob": 0.371,
+          "prob_pct": 37.1,
+          "cuota_justa": 2.7,
+          "cuota_value": 2.83
+        },
+        "over_3_5": {
+          "prob": 0.1761,
+          "prob_pct": 17.6,
+          "cuota_justa": 5.68,
+          "cuota_value": 5.96
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Cerrojo de hormigón armado: aquí no mete gol ni el tato"
+    },
+    {
+      "id": 562017,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-19T15:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "Burnley",
+      "visitante": "Stoke",
+      "xg": {
+        "local": 0.96,
+        "visitante": 1.09,
+        "total": 2.05
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.6082,
+          "prob_pct": 60.8,
+          "cuota_justa": 1.64,
+          "cuota_value": 1.73
+        },
+        "over_2_5": {
+          "prob": 0.3377,
+          "prob_pct": 33.8,
+          "cuota_justa": 2.96,
+          "cuota_value": 3.11
+        },
+        "over_3_5": {
+          "prob": 0.1526,
+          "prob_pct": 15.3,
+          "cuota_justa": 6.55,
+          "cuota_value": 6.88
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Más aburrido que esperar el Rodalies"
+    },
+    {
+      "id": 562019,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-19T15:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "Wrexham",
+      "visitante": "QPR",
+      "xg": {
+        "local": 1.49,
+        "visitante": 0.51,
+        "total": 2.0
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.5941,
+          "prob_pct": 59.4,
+          "cuota_justa": 1.68,
+          "cuota_value": 1.77
+        },
+        "over_2_5": {
+          "prob": 0.3235,
+          "prob_pct": 32.3,
+          "cuota_justa": 3.09,
+          "cuota_value": 3.25
+        },
+        "over_3_5": {
+          "prob": 0.143,
+          "prob_pct": 14.3,
+          "cuota_justa": 6.99,
+          "cuota_value": 7.34
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Tostón de domingo resacoso, guarda los pavos pa otra jarana"
+    },
+    {
+      "id": 564792,
+      "liga": {
+        "codigo": "PD",
+        "nombre": "LaLiga EA Sports"
+      },
+      "fecha_utc": "2026-12-19T17:30:00Z",
+      "estado": "TIMED",
+      "local": "Osasuna",
+      "visitante": "Villarreal",
+      "xg": {
+        "local": 1.1,
+        "visitante": 0.83,
+        "total": 1.93
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.5753,
+          "prob_pct": 57.5,
+          "cuota_justa": 1.74,
+          "cuota_value": 1.83
+        },
+        "over_2_5": {
+          "prob": 0.305,
+          "prob_pct": 30.5,
+          "cuota_justa": 3.28,
+          "cuota_value": 3.44
+        },
+        "over_3_5": {
+          "prob": 0.1309,
+          "prob_pct": 13.1,
+          "cuota_justa": 7.64,
+          "cuota_value": 8.02
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Más aburrido que esperar el Rodalies"
+    },
+    {
+      "id": 560692,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-19T15:00:00Z",
+      "estado": "TIMED",
+      "local": "Leeds United",
+      "visitante": "Fulham",
+      "xg": {
+        "local": 1.24,
+        "visitante": 0.61,
+        "total": 1.84
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.5493,
+          "prob_pct": 54.9,
+          "cuota_justa": 1.82,
+          "cuota_value": 1.91
+        },
+        "over_2_5": {
+          "prob": 0.2805,
+          "prob_pct": 28.0,
+          "cuota_justa": 3.57,
+          "cuota_value": 3.74
+        },
+        "over_3_5": {
+          "prob": 0.1154,
+          "prob_pct": 11.5,
+          "cuota_justa": 8.66,
+          "cuota_value": 9.1
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Cerrojo de hormigón armado: aquí no mete gol ni el tato"
+    },
+    {
+      "id": 567391,
+      "liga": {
+        "codigo": "PPL",
+        "nombre": "Primeira Liga"
+      },
+      "fecha_utc": "2026-12-19T20:30:00Z",
+      "estado": "TIMED",
+      "local": "Arouca",
+      "visitante": "Casa Pia",
+      "xg": {
+        "local": 1.19,
+        "visitante": 0.64,
+        "total": 1.83
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.5455,
+          "prob_pct": 54.6,
+          "cuota_justa": 1.83,
+          "cuota_value": 1.92
+        },
+        "over_2_5": {
+          "prob": 0.2769,
+          "prob_pct": 27.7,
+          "cuota_justa": 3.61,
+          "cuota_value": 3.79
+        },
+        "over_3_5": {
+          "prob": 0.1133,
+          "prob_pct": 11.3,
+          "cuota_justa": 8.83,
+          "cuota_value": 9.27
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Cerrojo de hormigón armado: aquí no mete gol ni el tato"
+    },
+    {
+      "id": 560694,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-20T14:00:00Z",
+      "estado": "TIMED",
+      "local": "Nottingham",
+      "visitante": "Everton",
+      "xg": {
+        "local": 1.1,
+        "visitante": 0.69,
+        "total": 1.79
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.5354,
+          "prob_pct": 53.5,
+          "cuota_justa": 1.87,
+          "cuota_value": 1.96
+        },
+        "over_2_5": {
+          "prob": 0.2678,
+          "prob_pct": 26.8,
+          "cuota_justa": 3.73,
+          "cuota_value": 3.92
+        },
+        "over_3_5": {
+          "prob": 0.1077,
+          "prob_pct": 10.8,
+          "cuota_justa": 9.28,
+          "cuota_value": 9.75
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Más aburrido que esperar el Rodalies"
+    },
+    {
+      "id": 565893,
+      "liga": {
+        "codigo": "BL1",
+        "nombre": "Bundesliga"
+      },
+      "fecha_utc": "2026-12-20T18:30:00Z",
+      "estado": "TIMED",
+      "local": "Schalke",
+      "visitante": "M'gladbach",
+      "xg": {
+        "local": 0.91,
+        "visitante": 0.86,
+        "total": 1.76
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.5266,
+          "prob_pct": 52.7,
+          "cuota_justa": 1.9,
+          "cuota_value": 1.99
+        },
+        "over_2_5": {
+          "prob": 0.26,
+          "prob_pct": 26.0,
+          "cuota_justa": 3.85,
+          "cuota_value": 4.04
+        },
+        "over_3_5": {
+          "prob": 0.1031,
+          "prob_pct": 10.3,
+          "cuota_justa": 9.7,
+          "cuota_value": 10.18
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Más aburrido que esperar el Rodalies"
+    },
+    {
+      "id": 564789,
+      "liga": {
+        "codigo": "PD",
+        "nombre": "LaLiga EA Sports"
+      },
+      "fecha_utc": "2026-12-20T17:30:00Z",
+      "estado": "TIMED",
+      "local": "Getafe",
+      "visitante": "Levante",
+      "xg": {
+        "local": 1.04,
+        "visitante": 0.68,
+        "total": 1.72
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.5139,
+          "prob_pct": 51.4,
+          "cuota_justa": 1.95,
+          "cuota_value": 2.04
+        },
+        "over_2_5": {
+          "prob": 0.2489,
+          "prob_pct": 24.9,
+          "cuota_justa": 4.02,
+          "cuota_value": 4.22
+        },
+        "over_3_5": {
+          "prob": 0.0967,
+          "prob_pct": 9.7,
+          "cuota_justa": 10.34,
+          "cuota_value": 10.86
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Más aburrido que esperar el Rodalies"
+    },
+    {
+      "id": 560700,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-19T17:30:00Z",
+      "estado": "TIMED",
+      "local": "Liverpool",
+      "visitante": "Tottenham",
+      "xg": {
+        "local": 0.92,
+        "visitante": 0.76,
+        "total": 1.68
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.501,
+          "prob_pct": 50.1,
+          "cuota_justa": 2.0,
+          "cuota_value": 2.1
+        },
+        "over_2_5": {
+          "prob": 0.2379,
+          "prob_pct": 23.8,
+          "cuota_justa": 4.2,
+          "cuota_value": 4.41
+        },
+        "over_3_5": {
+          "prob": 0.0905,
+          "prob_pct": 9.0,
+          "cuota_justa": 11.06,
+          "cuota_value": 11.61
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Más aburrido que esperar el Rodalies"
+    },
+    {
+      "id": 562013,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-19T15:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "Middlesbrough",
+      "visitante": "Portsmouth",
+      "xg": {
+        "local": 1.11,
+        "visitante": 0.55,
+        "total": 1.66
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.4947,
+          "prob_pct": 49.5,
+          "cuota_justa": 2.02,
+          "cuota_value": 2.12
+        },
+        "over_2_5": {
+          "prob": 0.2326,
+          "prob_pct": 23.3,
+          "cuota_justa": 4.3,
+          "cuota_value": 4.51
+        },
+        "over_3_5": {
+          "prob": 0.0875,
+          "prob_pct": 8.7,
+          "cuota_justa": 11.43,
+          "cuota_value": 12.0
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Tostón de domingo resacoso, guarda los pavos pa otra jarana"
+    }
+  ]
 }
