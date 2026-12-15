@@ -91,13 +91,15 @@
     return `${prefijo} · ${hora}`;
   }
 
-  function escaparHtml(texto) {
-    return String(texto)
-      .replaceAll("&", "&")
-      .replaceAll("<", "<")
-      .replaceAll(">", ">")
-      .replaceAll('"', """)
-      .replaceAll("'", "'");
+function escaparHtml(texto) {
+    const mapa = {
+      "&": "\u0026amp;",
+      "<": "\u0026lt;",
+      ">": "\u0026gt;",
+      '"': "\u0026quot;",
+      "'": "\u0026#39;",
+    };
+    return String(texto).replace(/[&<>"']/g, (c) => mapa[c]);
   }
 
   function obtenerSueloMercado(claveMercado = estado.mercado) {
