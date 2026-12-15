@@ -23,6 +23,15 @@ PRIOR_PARTIDOS = 3
 MAX_GOLES_POISSON = 12
 UMBRAL_EV_MINIMO = 1.05  # +5% EV mínimo
 
+# Regla anti-chiquicuotas: suelos mínimos obligatorios por mercado
+CUOTAS_MINIMAS: dict[str, float] = {
+    "over_1_5": 1.40,
+    "over_2_5": 1.70,
+    "over_3_5": 2.20,
+}
+# Si cuota_justa < cuota_minima * 0.88 se marca como chiquicuota (difícil que la casa pague el mínimo)
+FACTOR_CHIQUICUOTA = 0.88
+
 # Pausa estricta para respetar el límite gratuito de 10 peticiones/minuto
 PAUSA_ENTRE_LLAMADAS_SEG = 6.5
 PAUSA_RATE_LIMIT_429_SEG = 65.0
@@ -56,7 +65,7 @@ def crear_sesion(api_key: str) -> requests.Session:
         {
             "X-Auth-Token": api_key,
             "Accept": "application/json",
-            "User-Agent": "ElChivatoDelOver/1.0",
+            "User-Agent": "ElChivatoDelOver/1.1",
         }
     )
     return sesion
@@ -222,7 +231,7 @@ def calcular_mercados_over(
     lambda_local: float,
     lambda_visitante: float,
     max_goles: int = MAX_GOLES_POISSON,
-) -> dict[str, dict[str, float]]:
+) -> dict[str, dict[str, Any]]:
     """Suma marcadores exactos hasta max_goles para Over 1.5, 2.5 y 3.5."""
     probs_l = [poisson_pmf(i, lambda_local) for i in range(max_goles + 1)]
     probs_v = [poisson_pmf(j, lambda_visitante) for j in range(max_goles + 1)]
@@ -242,19 +251,29 @@ def calcular_mercados_over(
             if total >= 4:
                 prob_35 += p_marcador
 
-    def formatear_mercado(prob: float) -> dict[str, float]:
+    def formatear_mercado(prob: float, clave: str) -> dict[str, Any]:
         prob_segura = max(min(prob, 0.9999), 1e-4)
+        cuota_justa = round(1.0 / prob_segura, 2)
+        cuota_value = round(UMBRAL_EV_MINIMO / prob_segura, 2)
+        cuota_minima = CUOTAS_MINIMAS[clave]
+        cuota_objetivo = round(max(cuota_value, cuota_minima), 2)
+        es_chiquicuota = cuota_justa < round(cuota_minima * FACTOR_CHIQUICUOTA, 2)
+
         return {
             "prob": round(prob_segura, 4),
             "prob_pct": round(prob_segura * 100.0, 1),
-            "cuota_justa": round(1.0 / prob_segura, 2),
-            "cuota_value": round(UMBRAL_EV_MINIMO / prob_segura, 2),
+            "cuota_justa": cuota_justa,
+            "cuota_value": cuota_value,
+            "cuota_minima": cuota_minima,
+            "cuota_objetivo": cuota_objetivo,
+            "capada_por_minimo": cuota_value < cuota_minima,
+            "es_chiquicuota": es_chiquicuota,
         }
 
     return {
-        "over_1_5": formatear_mercado(prob_15),
-        "over_2_5": formatear_mercado(prob_25),
-        "over_3_5": formatear_mercado(prob_35),
+        "over_1_5": formatear_mercado(prob_15, "over_1_5"),
+        "over_2_5": formatear_mercado(prob_25, "over_2_5"),
+        "over_3_5": formatear_mercado(prob_35, "over_3_5"),
     }
 
 
@@ -347,11 +366,14 @@ def construir_payload(partidos_analizados: list[dict[str, Any]]) -> dict[str, An
 
     return {
         "actualizado_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "cuotas_minimas": CUOTAS_MINIMAS,
         "configuracion": {
             "dias_adelante": DIAS_ADELANTE,
             "prior_partidos": PRIOR_PARTIDOS,
             "max_goles_poisson": MAX_GOLES_POISSON,
             "ev_minimo_pct": round((UMBRAL_EV_MINIMO - 1.0) * 100, 1),
+            "cuotas_minimas": CUOTAS_MINIMAS,
+            "factor_chiquicuota": FACTOR_CHIQUICUOTA,
             "ligas": LIGAS_VALIDAS,
         },
         "resumen": {
