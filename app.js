@@ -2,6 +2,13 @@
   "use strict";
 
   const RUTA_DATOS = "./data/partidos_hoy.json";
+  const FACTOR_CHIQUICUOTA_DEFAULT = 0.88;
+
+  const CUOTAS_MINIMAS_DEFAULT = {
+    over_1_5: 1.4,
+    over_2_5: 1.7,
+    over_3_5: 2.2,
+  };
 
   const ETIQUETAS_MERCADO = {
     over_1_5: "Over 1.5",
@@ -24,6 +31,8 @@
     fecha: "todos",
     liga: "todas",
     orden: "prob",
+    ocultarChiquicuotas: true,
+    cuotasMinimas: { ...CUOTAS_MINIMAS_DEFAULT },
     cuotasUsuario: {},
     deferredPrompt: null,
   };
@@ -34,6 +43,8 @@
     resumenFuego: document.getElementById("resumen-fuego"),
     filtroLiga: document.getElementById("filtro-liga"),
     ordenPartidos: document.getElementById("orden-partidos"),
+    toggleChiquicuotas: document.getElementById("toggle-chiquicuotas"),
+    textoSueloMercado: document.getElementById("texto-suelo-mercado"),
     contadorVisibles: document.getElementById("contador-visibles"),
     grid: document.getElementById("partidos-grid"),
     estadoVacio: document.getElementById("estado-vacio"),
@@ -82,18 +93,26 @@
 
   function escaparHtml(texto) {
     return String(texto)
-      .replaceAll("&", "&amp;")
-      .replaceAll("<", "&lt;")
-      .replaceAll(">", "&gt;")
-      .replaceAll('"', "&quot;")
-      .replaceAll("'", "&#39;");
+      .replaceAll("&", "&")
+      .replaceAll("<", "<")
+      .replaceAll(">", ">")
+      .replaceAll('"', """)
+      .replaceAll("'", "'");
   }
 
-  function calcularMensajeEV(prob, rawCuota) {
+  function obtenerSueloMercado(claveMercado = estado.mercado) {
+    return (
+      estado.cuotasMinimas[claveMercado] ??
+      CUOTAS_MINIMAS_DEFAULT[claveMercado] ??
+      1.7
+    );
+  }
+
+  function calcularMensajeEV(prob, rawCuota, cuotaMinima) {
     if (!rawCuota || String(rawCuota).trim() === "") {
       return {
         clase: "ev-resultado--neutro",
-        texto: "Mete la cuota de tu casa para ver si hay chollo o sablazo.",
+        texto: `Mete la cuota de tu casa (mín. ${cuotaMinima.toFixed(2)}) pa ver si hay chollo o sablazo.`,
       };
     }
 
@@ -102,6 +121,13 @@
       return {
         clase: "ev-resultado--neutro",
         texto: "Cuota rara, tronco. Pon algo tipo 1.85 (mínimo 1.01).",
+      };
+    }
+
+    if (cuota < cuotaMinima) {
+      return {
+        clase: "ev-resultado--chiquicuota",
+        texto: `🚫 Chiquicuota mierdera (< ${cuotaMinima.toFixed(2)}): pa ganar calderilla ni te molestes, bro.`,
       };
     }
 
@@ -118,7 +144,7 @@
     if (ev >= 0) {
       return {
         clase: "ev-resultado--positivo",
-        texto: `${evFmt} · Hay algo de valor positivo, entra con cabeza si te cuadra.`,
+        texto: `${evFmt} · Hay algo de valor positivo y pasa tu mínimo, entra con cabeza si te cuadra.`,
       };
     }
     return {
@@ -128,13 +154,55 @@
   }
 
   function obtenerMercadoPartido(partido) {
+    const clave = estado.mercado;
     const mercados = partido.mercados || {};
-    const m = mercados[estado.mercado] || mercados.over_2_5;
+    const m = mercados[clave] || mercados.over_2_5;
+    const cuotaMinimaBase = obtenerSueloMercado(clave);
+
     if (!m) {
-      return { prob: 0.5, prob_pct: 50, cuota_justa: 2.0, cuota_value: 2.1 };
+      return {
+        prob: 0.5,
+        prob_pct: 50,
+        cuota_justa: 2.0,
+        cuota_value: 2.1,
+        cuota_minima: cuotaMinimaBase,
+        cuota_objetivo: Math.max(2.1, cuotaMinimaBase),
+        capada_por_minimo: 2.1 < cuotaMinimaBase,
+        es_chiquicuota: false,
+      };
     }
+
     const prob = typeof m.prob === "number" ? m.prob : m.prob_pct / 100;
-    return { ...m, prob };
+    const cuotaJusta = Number(m.cuota_justa ?? (1 / Math.max(prob, 0.0001)));
+    const cuotaValue = Number(m.cuota_value ?? (1.05 / Math.max(prob, 0.0001)));
+    const cuotaMinima = Number(m.cuota_minima ?? cuotaMinimaBase);
+    const cuotaObjetivo = Number(m.cuota_objetivo ?? Math.max(cuotaValue, cuotaMinima));
+    const capadaPorMinimo =
+      typeof m.capada_por_minimo === "boolean"
+        ? m.capada_por_minimo
+        : cuotaValue < cuotaMinima;
+    const esChiquicuota =
+      typeof m.es_chiquicuota === "boolean"
+        ? m.es_chiquicuota
+        : cuotaJusta < Number((cuotaMinima * FACTOR_CHIQUICUOTA_DEFAULT).toFixed(2));
+
+    return {
+      ...m,
+      prob,
+      cuota_justa: cuotaJusta,
+      cuota_value: cuotaValue,
+      cuota_minima: cuotaMinima,
+      cuota_objetivo: cuotaObjetivo,
+      capada_por_minimo: capadaPorMinimo,
+      es_chiquicuota: esChiquicuota,
+    };
+  }
+
+  function actualizarTextoSuelo() {
+    if (!dom.textoSueloMercado) return;
+    const etiqueta = ETIQUETAS_MERCADO[estado.mercado] || "Over 2.5";
+    const suelo = obtenerSueloMercado(estado.mercado);
+    dom.textoSueloMercado.textContent = `Suelo ${etiqueta}: mínimo ${suelo.toFixed(2)}`;
   }
 
   function poblarSelectorLigas() {
@@ -182,6 +250,8 @@
   }
 
   function obtenerPartidosFiltradosYOrdenados() {
+    let ocultadosPorChiquicuota = 0;
+
     const filtrados = estado.partidos.filter((p) => {
       if (estado.liga !== "todas" && p.liga?.codigo !== estado.liga) {
         return false;
@@ -191,6 +261,13 @@
       }
       if (estado.fecha === "proximos" && esHoyLocal(p.fecha_utc)) {
         return false;
+      }
+      if (estado.ocultarChiquicuotas) {
+        const m = obtenerMercadoPartido(p);
+        if (m.es_chiquicuota) {
+          ocultadosPorChiquicuota += 1;
+          return false;
+        }
       }
       return true;
     });
@@ -210,11 +287,13 @@
       return (b.xg?.total || 0) - (a.xg?.total || 0);
     });
 
-    return filtrados;
+    return { lista: filtrados, ocultadosPorChiquicuota };
   }
 
   function renderizar() {
-    const lista = obtenerPartidosFiltradosYOrdenados();
+    actualizarTextoSuelo();
+
+    const { lista, ocultadosPorChiquicuota } = obtenerPartidosFiltradosYOrdenados();
     const etiquetaMercado = ETIQUETAS_MERCADO[estado.mercado] || "Over 2.5";
 
     if (estado.errorCarga) {
@@ -233,7 +312,7 @@
       dom.contadorVisibles.textContent = "0 partidos en los próximos días.";
       dom.vacioTitulo.textContent = "Persiana echada por hoy";
       dom.vacioTexto.textContent =
-        "Ni un mísero partido en las ligas buenas para los próximos 3 días. Guarda la paga, mañana vuelve el lío.";
+        "Ni un mísero partido en las ligas buenas para los próximos días. Guarda la paga, mañana vuelve el lío.";
       dom.btnResetFiltros.hidden = true;
       dom.estadoVacio.hidden = false;
       return;
@@ -242,25 +321,38 @@
     if (lista.length === 0) {
       dom.grid.innerHTML = "";
       dom.contadorVisibles.textContent = "0 partidos con estos filtros.";
-      dom.vacioTitulo.textContent = "Aquí no asoma ni el tato";
+      dom.vacioTitulo.textContent =
+        ocultadosPorChiquicuota > 0
+          ? "Todo era chiquicuota mierdera"
+          : "Aquí no asoma ni el tato";
       dom.vacioTexto.textContent =
-        "Con esa mezcla de liga y fecha no queda ni un partido vivo. Quita filtros y vuelve al meollo.";
+        ocultadosPorChiquicuota > 0
+          ? `Se han limpiado ${ocultadosPorChiquicuota} partidos con cuota demasiado baja pa ${etiquetaMercado}. Cambia de mercado o desactiva el filtro si quieres chafardearlos.`
+          : "Con esa mezcla de filtros no queda ni un partido vivo. Quita filtros y vuelve al meollo.";
       dom.btnResetFiltros.hidden = false;
       dom.estadoVacio.hidden = false;
       return;
     }
 
     dom.estadoVacio.hidden = true;
+    const extraOcultos =
+      ocultadosPorChiquicuota > 0
+        ? ` · ${ocultadosPorChiquicuota} chiquicuotas limpiadas`
+        : "";
     dom.contadorVisibles.textContent = `Mostrando ${lista.length} ${
       lista.length === 1 ? "partido" : "partidos"
-    } · Mercado activo: ${etiquetaMercado}`;
+    } · ${etiquetaMercado}${extraOcultos}`;
 
     const fragmentos = lista.map((p) => {
       const m = obtenerMercadoPartido(p);
       const nivel = p.nivel || "trampa";
       const nivelTexto = ETIQUETAS_NIVEL[nivel] || "💣 Trampa";
       const cuotaGuardada = estado.cuotasUsuario[p.id] ?? "";
-      const evInfo = calcularMensajeEV(m.prob, cuotaGuardada);
+      const evInfo = calcularMensajeEV(m.prob, cuotaGuardada, m.cuota_minima);
+      const etiquetaObjetivo = m.capada_por_minimo ? "Suelo mín." : "Mín. +5% EV";
+      const badgeChiquicuota = m.es_chiquicuota
+        ? '<span class="chiquicuota-tag" title="Cuota justa muy baja respecto a tu mínimo">🪙 Chiquicuota</span>'
+        : "";
 
       return `
         <article class="match-card match-card--${escaparHtml(nivel)}" data-match-id="${escaparHtml(p.id)}">
@@ -269,7 +361,10 @@
               <span class="liga-chip">${escaparHtml(p.liga?.nombre || p.liga?.codigo || "Liga")}</span>
               <span class="hora-local">${escaparHtml(formatearHoraTarjeta(p.fecha_utc))}</span>
             </div>
-            <span class="nivel-badge nivel-badge--${escaparHtml(nivel)}">${escaparHtml(nivelTexto)}</span>
+            <div class="badges-derecha">
+              ${badgeChiquicuota}
+              <span class="nivel-badge nivel-badge--${escaparHtml(nivel)}">${escaparHtml(nivelTexto)}</span>
+            </div>
           </div>
 
           <div class="equipos-bloque">
@@ -298,9 +393,9 @@
               <span class="metrica-label">Cuota justa</span>
               <span class="metrica-valor">${Number(m.cuota_justa).toFixed(2)}</span>
             </div>
-            <div class="metrica-box">
-              <span class="metrica-label">Mín. +5% EV</span>
-              <span class="metrica-valor metrica-valor--value">${Number(m.cuota_value).toFixed(2)}</span>
+            <div class="metrica-box" title="Cuota mínima para entrar (respetando tu suelo anti-chiquicuotas)">
+              <span class="metrica-label">${etiquetaObjetivo}</span>
+              <span class="metrica-valor metrica-valor--value">≥ ${Number(m.cuota_objetivo).toFixed(2)}</span>
             </div>
           </div>
 
@@ -316,7 +411,7 @@
                 step="0.01"
                 min="1.01"
                 inputmode="decimal"
-                placeholder="1.85"
+                placeholder="${Number(m.cuota_objetivo).toFixed(2)}"
                 value="${escaparHtml(cuotaGuardada)}"
                 data-match-id="${escaparHtml(p.id)}"
                 aria-label="Cuota de tu casa para ${escaparHtml(p.local)} contra ${escaparHtml(p.visitante)}"
@@ -368,10 +463,21 @@
       renderizar();
     });
 
+    if (dom.toggleChiquicuotas) {
+      dom.toggleChiquicuotas.addEventListener("change", (e) => {
+        estado.ocultarChiquicuotas = e.target.checked;
+        renderizar();
+      });
+    }
+
     dom.btnResetFiltros.addEventListener("click", () => {
       estado.liga = "todas";
       estado.fecha = "todos";
+      estado.ocultarChiquicuotas = false;
       dom.filtroLiga.value = "todas";
+      if (dom.toggleChiquicuotas) {
+        dom.toggleChiquicuotas.checked = false;
+      }
       document.querySelectorAll("[data-fecha]").forEach((b) => {
         const activo = b.dataset.fecha === "todos";
         b.classList.toggle("is-active", activo);
@@ -392,7 +498,7 @@
       if (!partido) return;
 
       const m = obtenerMercadoPartido(partido);
-      const evInfo = calcularMensajeEV(m.prob, input.value);
+      const evInfo = calcularMensajeEV(m.prob, input.value, m.cuota_minima);
       const box = dom.grid.querySelector(`[data-ev-box="${CSS.escape(matchId)}"]`);
       if (box) {
         box.className = `ev-resultado ${evInfo.clase}`;
@@ -425,6 +531,12 @@
       estado.errorCarga = false;
       estado.actualizadoUtc = data.actualizado_utc || null;
       estado.partidos = Array.isArray(data.partidos) ? data.partidos : [];
+
+      const cuotasJson = data.cuotas_minimas || data.configuracion?.cuotas_minimas;
+      if (cuotasJson && typeof cuotasJson === "object") {
+        estado.cuotasMinimas = { ...CUOTAS_MINIMAS_DEFAULT, ...cuotasJson };
+      }
+
       poblarSelectorLigas();
     } catch (err) {
       console.error("Error cargando partidos_hoy.json:", err);
