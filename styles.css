@@ -244,6 +244,96 @@ button:focus-visible {
   outline-offset: 2px;
 }
 
+/* Toggle Anti-chiquicuotas */
+.control-toggle-wrap {
+  padding-top: 2px;
+}
+
+.toggle-chip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--surface-3);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  cursor: pointer;
+  user-select: none;
+  transition: border-color 0.15s ease;
+}
+
+.toggle-chip:hover {
+  border-color: #364354;
+}
+
+.toggle-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.toggle-title {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.toggle-sub {
+  font-size: 0.76rem;
+  color: var(--neon-amber);
+  font-variant-numeric: tabular-nums;
+}
+
+.toggle-switch {
+  position: relative;
+  display: inline-flex;
+  width: 46px;
+  height: 26px;
+  flex-shrink: 0;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  position: absolute;
+}
+
+.toggle-slider {
+  position: absolute;
+  inset: 0;
+  background: #252e3a;
+  border-radius: 999px;
+  transition: background-color 0.18s ease;
+}
+
+.toggle-slider::before {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  left: 3px;
+  top: 3px;
+  background: #eef2f6;
+  border-radius: 50%;
+  transition: transform 0.18s ease;
+}
+
+.toggle-switch input:checked + .toggle-slider {
+  background: var(--neon-green);
+}
+
+.toggle-switch input:checked + .toggle-slider::before {
+  transform: translateX(20px);
+  background: #07130c;
+}
+
+.toggle-switch input:focus-visible + .toggle-slider {
+  outline: 2px solid var(--neon-green);
+  outline-offset: 2px;
+}
+
 .resultados-meta {
   margin: 0 2px 12px;
 }
@@ -315,6 +405,23 @@ button:focus-visible {
 .hora-local {
   font-variant-numeric: tabular-nums;
   font-weight: 600;
+}
+
+.badges-derecha {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.chiquicuota-tag {
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: var(--neon-red-soft);
+  color: #ff98ab;
+  border: 1px solid rgba(255, 77, 109, 0.38);
 }
 
 .nivel-badge {
@@ -517,6 +624,12 @@ button:focus-visible {
   border: 1px solid rgba(255, 77, 109, 0.38);
 }
 
+.ev-resultado--chiquicuota {
+  background: linear-gradient(90deg, rgba(255, 77, 109, 0.18), rgba(255, 179, 0, 0.14));
+  color: #ffb86c;
+  border: 1px solid rgba(255, 107, 44, 0.5);
+}
+
 /* Estado vacío */
 .estado-vacio {
   background: var(--surface);
@@ -595,7 +708,8 @@ button:focus-visible {
     align-items: end;
   }
 
-  .control-fila-selects {
+  .control-fila-selects,
+  .control-toggle-wrap {
     grid-column: 1 / -1;
   }
 
