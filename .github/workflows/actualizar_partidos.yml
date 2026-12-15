@@ -2,7 +2,8 @@ name: Actualizar partidos Over
 
 on:
   schedule:
-    - cron: "0 7 * * *"
+    - cron: "23 7 * * *"
+    - cron: "17 12 * * *"
   workflow_dispatch:
 
 permissions:
