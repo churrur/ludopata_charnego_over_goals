@@ -26,13 +26,14 @@ API_BASE_URL = "https://api.football-data.org/v4"
 DIAS_ADELANTE = 7
 
 # Estabilización del modelo + decaimiento temporal (Time-Decay)
-PRIOR_PARTIDOS = 5.0
+PRIOR_PARTIDOS = 4.0
 PESO_CASA_FUERA = 0.55
 PESO_GLOBAL = 0.45
-EXPONENTE_AMORTIGUACION = 0.85
+EXPONENTE_AMORTIGUACION = 0.92
 DECAIMIENTO_DIARIO = 0.0045  # Semivida ~154 días: prima forma reciente sin perder muestra
 
-# Pesos al combinar datos de football-data.co.uk (xG nativo o tiros) con goles reales
+# Pesos y calibración de football-data.co.uk (xG nativo o tiros) frente a goles reales
+FACTOR_CALIBRACION_XG = 0.90  # Corrige la ligera sobreestimación (~10%) del xG bruto frente a goles
 PESO_XG_NATIVO = 0.65
 PESO_XG_TIROS = 0.55
 
@@ -292,7 +293,7 @@ def crear_sesion(api_key: str) -> requests.Session:
         {
             "X-Auth-Token": api_key,
             "Accept": "application/json",
-            "User-Agent": "ElChivatoDelOver/1.3",
+            "User-Agent": "ElChivatoDelOver/1.4",
         }
     )
     return sesion
@@ -473,8 +474,10 @@ def obtener_stats_csv(codigo_liga: str, ahora_utc: datetime) -> dict[str, Any] |
         w = peso_temporal(f["fecha"], ahora_utc)
 
         if usar_xg_nativo and f["hxg"] is not None and f["axg"] is not None:
-            val_l = PESO_XG_NATIVO * f["hxg"] + (1.0 - PESO_XG_NATIVO) * f["fthg"]
-            val_v = PESO_XG_NATIVO * f["axg"] + (1.0 - PESO_XG_NATIVO) * f["ftag"]
+            hxg_cal = f["hxg"] * FACTOR_CALIBRACION_XG
+            axg_cal = f["axg"] * FACTOR_CALIBRACION_XG
+            val_l = PESO_XG_NATIVO * hxg_cal + (1.0 - PESO_XG_NATIVO) * f["fthg"]
+            val_v = PESO_XG_NATIVO * axg_cal + (1.0 - PESO_XG_NATIVO) * f["ftag"]
         elif usar_tiros and f["hs"] is not None and f["as"] is not None and f["hst"] is not None and f["ast"] is not None:
             pel_l = (0.30 * f["hst"] + 0.06 * max(0.0, f["hs"] - f["hst"])) * escala_tiros_l
             pel_v = (0.30 * f["ast"] + 0.06 * max(0.0, f["as"] - f["ast"])) * escala_tiros_v
@@ -818,7 +821,7 @@ def asignar_veredicto(prob_25_pct: float, xg_total: float, match_id: int) -> tup
         ],
     }
 
-    if prob_25_pct >= 60.0 or (prob_25_pct >= 57.0 and xg_total >= 2.95):
+    if prob_25_pct >= 64.0 or (prob_25_pct >= 61.0 and xg_total >= 3.15):
         nivel = "fuego"
     elif prob_25_pct >= 50.0:
         nivel = "chicha"
@@ -892,6 +895,7 @@ def construir_payload(partidos_analizados: list[dict[str, Any]]) -> dict[str, An
             "peso_casa_fuera": PESO_CASA_FUERA,
             "peso_global": PESO_GLOBAL,
             "exponente_amortiguacion": EXPONENTE_AMORTIGUACION,
+            "factor_calibracion_xg": FACTOR_CALIBRACION_XG,
             "decaimiento_diario": DECAIMIENTO_DIARIO,
             "rho_dixon_coles": RHO_DIXON_COLES,
             "max_goles_poisson": MAX_GOLES_POISSON,
