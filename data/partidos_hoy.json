@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-16T13:25:39Z",
+  "actualizado_utc": "2026-12-16T13:45:07Z",
   "cuotas_minimas": {
     "over_1_5": 1.4,
     "over_2_5": 1.7,
@@ -7,10 +7,11 @@
   },
   "configuracion": {
     "dias_adelante": 7,
-    "prior_partidos": 5.0,
+    "prior_partidos": 4.0,
     "peso_casa_fuera": 0.55,
     "peso_global": 0.45,
-    "exponente_amortiguacion": 0.85,
+    "exponente_amortiguacion": 0.92,
+    "factor_calibracion_xg": 0.9,
     "decaimiento_diario": 0.0045,
     "rho_dixon_coles": -0.11,
     "max_goles_poisson": 12,
@@ -36,10 +37,10 @@
   "resumen": {
     "total_partidos": 69,
     "total_con_csv": 69,
-    "total_fuego": 37,
-    "total_chicha": 19,
-    "total_trampa": 10,
-    "total_cerrojo": 3
+    "total_fuego": 15,
+    "total_chicha": 27,
+    "total_trampa": 19,
+    "total_cerrojo": 8
   },
   "partidos": [
     {
@@ -54,13 +55,13 @@
       "visitante": "Real Sociedad",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 3.07,
-        "visitante": 1.27,
+        "local": 3.17,
+        "visitante": 1.17,
         "total": 4.34
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.936,
+          "prob": 0.9358,
           "prob_pct": 93.6,
           "cuota_justa": 1.07,
           "cuota_value": 1.12,
@@ -70,7 +71,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.8076,
+          "prob": 0.8078,
           "prob_pct": 80.8,
           "cuota_justa": 1.24,
           "cuota_value": 1.3,
@@ -80,7 +81,7 @@
           "es_chiquicuota": true
         },
         "over_3_5": {
-          "prob": 0.63,
+          "prob": 0.6302,
           "prob_pct": 63.0,
           "cuota_justa": 1.59,
           "cuota_value": 1.67,
@@ -105,36 +106,36 @@
       "visitante": "Groningen",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.92,
-        "visitante": 2.0,
-        "total": 3.92
+        "local": 1.83,
+        "visitante": 1.94,
+        "total": 3.78
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.9104,
-          "prob_pct": 91.0,
-          "cuota_justa": 1.1,
-          "cuota_value": 1.15,
+          "prob": 0.8997,
+          "prob_pct": 90.0,
+          "cuota_justa": 1.11,
+          "cuota_value": 1.17,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.7492,
-          "prob_pct": 74.9,
-          "cuota_justa": 1.33,
-          "cuota_value": 1.4,
+          "prob": 0.7275,
+          "prob_pct": 72.8,
+          "cuota_justa": 1.37,
+          "cuota_value": 1.44,
           "cuota_minima": 1.7,
           "cuota_objetivo": 1.7,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_3_5": {
-          "prob": 0.5498,
-          "prob_pct": 55.0,
-          "cuota_justa": 1.82,
-          "cuota_value": 1.91,
+          "prob": 0.522,
+          "prob_pct": 52.2,
+          "cuota_justa": 1.92,
+          "cuota_value": 2.01,
           "cuota_minima": 2.2,
           "cuota_objetivo": 2.2,
           "capada_por_minimo": true,
@@ -156,40 +157,40 @@
       "visitante": "Frankfurt",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 2.48,
-        "visitante": 1.4,
-        "total": 3.88
+        "local": 2.41,
+        "visitante": 1.28,
+        "total": 3.69
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.9074,
-          "prob_pct": 90.7,
-          "cuota_justa": 1.1,
-          "cuota_value": 1.16,
+          "prob": 0.8914,
+          "prob_pct": 89.1,
+          "cuota_justa": 1.12,
+          "cuota_value": 1.18,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.7444,
-          "prob_pct": 74.4,
-          "cuota_justa": 1.34,
-          "cuota_value": 1.41,
+          "prob": 0.713,
+          "prob_pct": 71.3,
+          "cuota_justa": 1.4,
+          "cuota_value": 1.47,
           "cuota_minima": 1.7,
           "cuota_objetivo": 1.7,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_3_5": {
-          "prob": 0.5435,
-          "prob_pct": 54.4,
-          "cuota_justa": 1.84,
-          "cuota_value": 1.93,
+          "prob": 0.5039,
+          "prob_pct": 50.4,
+          "cuota_justa": 1.98,
+          "cuota_value": 2.08,
           "cuota_minima": 2.2,
           "cuota_objetivo": 2.2,
           "capada_por_minimo": true,
-          "es_chiquicuota": true
+          "es_chiquicuota": false
         }
       },
       "nivel": "fuego",
@@ -207,44 +208,95 @@
       "visitante": "Bremen",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 2.43,
-        "visitante": 1.29,
-        "total": 3.72
+        "local": 2.35,
+        "visitante": 1.16,
+        "total": 3.51
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.894,
-          "prob_pct": 89.4,
-          "cuota_justa": 1.12,
-          "cuota_value": 1.17,
+          "prob": 0.8736,
+          "prob_pct": 87.4,
+          "cuota_justa": 1.14,
+          "cuota_value": 1.2,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.718,
-          "prob_pct": 71.8,
-          "cuota_justa": 1.39,
-          "cuota_value": 1.46,
+          "prob": 0.6801,
+          "prob_pct": 68.0,
+          "cuota_justa": 1.47,
+          "cuota_value": 1.54,
           "cuota_minima": 1.7,
           "cuota_objetivo": 1.7,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_3_5": {
-          "prob": 0.5101,
-          "prob_pct": 51.0,
-          "cuota_justa": 1.96,
-          "cuota_value": 2.06,
+          "prob": 0.4645,
+          "prob_pct": 46.5,
+          "cuota_justa": 2.15,
+          "cuota_value": 2.26,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 2.2,
-          "capada_por_minimo": true,
+          "cuota_objetivo": 2.26,
+          "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
       "nivel": "fuego",
       "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
+    },
+    {
+      "id": 558486,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-18T19:45:00Z",
+      "estado": "TIMED",
+      "local": "Lecce",
+      "visitante": "Inter",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.23,
+        "visitante": 2.27,
+        "total": 3.5
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8738,
+          "prob_pct": 87.4,
+          "cuota_justa": 1.14,
+          "cuota_value": 1.2,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": true
+        },
+        "over_2_5": {
+          "prob": 0.6799,
+          "prob_pct": 68.0,
+          "cuota_justa": 1.47,
+          "cuota_value": 1.54,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.7,
+          "capada_por_minimo": true,
+          "es_chiquicuota": true
+        },
+        "over_3_5": {
+          "prob": 0.4642,
+          "prob_pct": 46.4,
+          "cuota_justa": 2.15,
+          "cuota_value": 2.26,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 2.26,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
     },
     {
       "id": 565895,
@@ -258,39 +310,39 @@
       "visitante": "HSV",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 2.14,
-        "visitante": 1.55,
-        "total": 3.69
+        "local": 2.05,
+        "visitante": 1.43,
+        "total": 3.48
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8921,
-          "prob_pct": 89.2,
-          "cuota_justa": 1.12,
-          "cuota_value": 1.18,
+          "prob": 0.8717,
+          "prob_pct": 87.2,
+          "cuota_justa": 1.15,
+          "cuota_value": 1.2,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.7131,
-          "prob_pct": 71.3,
-          "cuota_justa": 1.4,
-          "cuota_value": 1.47,
+          "prob": 0.675,
+          "prob_pct": 67.5,
+          "cuota_justa": 1.48,
+          "cuota_value": 1.56,
           "cuota_minima": 1.7,
           "cuota_objetivo": 1.7,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_3_5": {
-          "prob": 0.5041,
-          "prob_pct": 50.4,
-          "cuota_justa": 1.98,
-          "cuota_value": 2.08,
+          "prob": 0.4586,
+          "prob_pct": 45.9,
+          "cuota_justa": 2.18,
+          "cuota_value": 2.29,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 2.2,
-          "capada_por_minimo": true,
+          "cuota_objetivo": 2.29,
+          "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
@@ -309,39 +361,39 @@
       "visitante": "Stuttgart",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 2.19,
-        "visitante": 1.46,
-        "total": 3.64
+        "local": 2.08,
+        "visitante": 1.33,
+        "total": 3.41
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8878,
-          "prob_pct": 88.8,
-          "cuota_justa": 1.13,
-          "cuota_value": 1.18,
+          "prob": 0.8646,
+          "prob_pct": 86.5,
+          "cuota_justa": 1.16,
+          "cuota_value": 1.21,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.7051,
-          "prob_pct": 70.5,
-          "cuota_justa": 1.42,
-          "cuota_value": 1.49,
+          "prob": 0.6626,
+          "prob_pct": 66.3,
+          "cuota_justa": 1.51,
+          "cuota_value": 1.58,
           "cuota_minima": 1.7,
           "cuota_objetivo": 1.7,
           "capada_por_minimo": true,
-          "es_chiquicuota": true
+          "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.4942,
-          "prob_pct": 49.4,
-          "cuota_justa": 2.02,
-          "cuota_value": 2.12,
+          "prob": 0.4443,
+          "prob_pct": 44.4,
+          "cuota_justa": 2.25,
+          "cuota_value": 2.36,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 2.2,
-          "capada_por_minimo": true,
+          "cuota_objetivo": 2.36,
+          "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
@@ -360,191 +412,38 @@
       "visitante": "SC Paderborn",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 2.24,
-        "visitante": 1.4,
-        "total": 3.64
+        "local": 2.13,
+        "visitante": 1.26,
+        "total": 3.39
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8871,
-          "prob_pct": 88.7,
-          "cuota_justa": 1.13,
-          "cuota_value": 1.18,
+          "prob": 0.8619,
+          "prob_pct": 86.2,
+          "cuota_justa": 1.16,
+          "cuota_value": 1.22,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.7039,
-          "prob_pct": 70.4,
-          "cuota_justa": 1.42,
-          "cuota_value": 1.49,
+          "prob": 0.6582,
+          "prob_pct": 65.8,
+          "cuota_justa": 1.52,
+          "cuota_value": 1.6,
           "cuota_minima": 1.7,
           "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_3_5": {
-          "prob": 0.4928,
-          "prob_pct": 49.3,
-          "cuota_justa": 2.03,
-          "cuota_value": 2.13,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.2,
           "capada_por_minimo": true,
           "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
-    },
-    {
-      "id": 558486,
-      "liga": {
-        "codigo": "SA",
-        "nombre": "Serie A"
-      },
-      "fecha_utc": "2026-12-18T19:45:00Z",
-      "estado": "TIMED",
-      "local": "Lecce",
-      "visitante": "Inter",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.37,
-        "visitante": 2.25,
-        "total": 3.61
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8849,
-          "prob_pct": 88.5,
-          "cuota_justa": 1.13,
-          "cuota_value": 1.19,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.6999,
-          "prob_pct": 70.0,
-          "cuota_justa": 1.43,
-          "cuota_value": 1.5,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
         },
         "over_3_5": {
-          "prob": 0.4879,
-          "prob_pct": 48.8,
-          "cuota_justa": 2.05,
-          "cuota_value": 2.15,
+          "prob": 0.4393,
+          "prob_pct": 43.9,
+          "cuota_justa": 2.28,
+          "cuota_value": 2.39,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 2.2,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
-    },
-    {
-      "id": 565898,
-      "liga": {
-        "codigo": "BL1",
-        "nombre": "Bundesliga"
-      },
-      "fecha_utc": "2026-12-19T17:30:00Z",
-      "estado": "TIMED",
-      "local": "RB Leipzig",
-      "visitante": "Dortmund",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 2.09,
-        "visitante": 1.47,
-        "total": 3.56
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.88,
-          "prob_pct": 88.0,
-          "cuota_justa": 1.14,
-          "cuota_value": 1.19,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.6902,
-          "prob_pct": 69.0,
-          "cuota_justa": 1.45,
-          "cuota_value": 1.52,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_3_5": {
-          "prob": 0.4764,
-          "prob_pct": 47.6,
-          "cuota_justa": 2.1,
-          "cuota_value": 2.2,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.2,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
-    },
-    {
-      "id": 558794,
-      "liga": {
-        "codigo": "DED",
-        "nombre": "Eredivisie"
-      },
-      "fecha_utc": "2026-12-18T19:00:00Z",
-      "estado": "TIMED",
-      "local": "Telstar",
-      "visitante": "Willem II",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 2.06,
-        "visitante": 1.42,
-        "total": 3.48
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8723,
-          "prob_pct": 87.2,
-          "cuota_justa": 1.15,
-          "cuota_value": 1.2,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.6761,
-          "prob_pct": 67.6,
-          "cuota_justa": 1.48,
-          "cuota_value": 1.55,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_3_5": {
-          "prob": 0.4598,
-          "prob_pct": 46.0,
-          "cuota_justa": 2.17,
-          "cuota_value": 2.28,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.28,
+          "cuota_objetivo": 2.39,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -564,44 +463,95 @@
       "visitante": "Aston Villa",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.77,
-        "visitante": 1.7,
-        "total": 3.47
+        "local": 1.69,
+        "visitante": 1.67,
+        "total": 3.35
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8711,
-          "prob_pct": 87.1,
-          "cuota_justa": 1.15,
-          "cuota_value": 1.21,
+          "prob": 0.8587,
+          "prob_pct": 85.9,
+          "cuota_justa": 1.16,
+          "cuota_value": 1.22,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6734,
-          "prob_pct": 67.3,
-          "cuota_justa": 1.49,
-          "cuota_value": 1.56,
+          "prob": 0.6514,
+          "prob_pct": 65.1,
+          "cuota_justa": 1.54,
+          "cuota_value": 1.61,
           "cuota_minima": 1.7,
           "cuota_objetivo": 1.7,
           "capada_por_minimo": true,
-          "es_chiquicuota": true
+          "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.4566,
-          "prob_pct": 45.7,
-          "cuota_justa": 2.19,
-          "cuota_value": 2.3,
+          "prob": 0.4317,
+          "prob_pct": 43.2,
+          "cuota_justa": 2.32,
+          "cuota_value": 2.43,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 2.3,
+          "cuota_objetivo": 2.43,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
       "nivel": "fuego",
       "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
+    },
+    {
+      "id": 565898,
+      "liga": {
+        "codigo": "BL1",
+        "nombre": "Bundesliga"
+      },
+      "fecha_utc": "2026-12-19T17:30:00Z",
+      "estado": "TIMED",
+      "local": "RB Leipzig",
+      "visitante": "Dortmund",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.95,
+        "visitante": 1.35,
+        "total": 3.3
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8525,
+          "prob_pct": 85.3,
+          "cuota_justa": 1.17,
+          "cuota_value": 1.23,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": true
+        },
+        "over_2_5": {
+          "prob": 0.6414,
+          "prob_pct": 64.1,
+          "cuota_justa": 1.56,
+          "cuota_value": 1.64,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.7,
+          "capada_por_minimo": true,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.4205,
+          "prob_pct": 42.1,
+          "cuota_justa": 2.38,
+          "cuota_value": 2.5,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 2.5,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
     },
     {
       "id": 558482,
@@ -615,38 +565,89 @@
       "visitante": "Lazio",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.7,
-        "visitante": 1.75,
-        "total": 3.45
+        "local": 1.59,
+        "visitante": 1.7,
+        "total": 3.3
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8694,
-          "prob_pct": 86.9,
-          "cuota_justa": 1.15,
-          "cuota_value": 1.21,
+          "prob": 0.8521,
+          "prob_pct": 85.2,
+          "cuota_justa": 1.17,
+          "cuota_value": 1.23,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6704,
-          "prob_pct": 67.0,
-          "cuota_justa": 1.49,
-          "cuota_value": 1.57,
+          "prob": 0.6401,
+          "prob_pct": 64.0,
+          "cuota_justa": 1.56,
+          "cuota_value": 1.64,
           "cuota_minima": 1.7,
           "cuota_objetivo": 1.7,
           "capada_por_minimo": true,
-          "es_chiquicuota": true
+          "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.4532,
-          "prob_pct": 45.3,
-          "cuota_justa": 2.21,
-          "cuota_value": 2.32,
+          "prob": 0.4191,
+          "prob_pct": 41.9,
+          "cuota_justa": 2.39,
+          "cuota_value": 2.51,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 2.32,
+          "cuota_objetivo": 2.51,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "fuego",
+      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+    },
+    {
+      "id": 558794,
+      "liga": {
+        "codigo": "DED",
+        "nombre": "Eredivisie"
+      },
+      "fecha_utc": "2026-12-18T19:00:00Z",
+      "estado": "TIMED",
+      "local": "Telstar",
+      "visitante": "Willem II",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.99,
+        "visitante": 1.29,
+        "total": 3.28
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8496,
+          "prob_pct": 85.0,
+          "cuota_justa": 1.18,
+          "cuota_value": 1.24,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": true
+        },
+        "over_2_5": {
+          "prob": 0.6365,
+          "prob_pct": 63.7,
+          "cuota_justa": 1.57,
+          "cuota_value": 1.65,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.7,
+          "capada_por_minimo": true,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.4152,
+          "prob_pct": 41.5,
+          "cuota_justa": 2.41,
+          "cuota_value": 2.53,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 2.53,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -666,38 +667,38 @@
       "visitante": "Heerenveen",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.48,
-        "visitante": 1.92,
-        "total": 3.41
+        "local": 1.35,
+        "visitante": 1.87,
+        "total": 3.22
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8644,
-          "prob_pct": 86.4,
-          "cuota_justa": 1.16,
-          "cuota_value": 1.21,
+          "prob": 0.8419,
+          "prob_pct": 84.2,
+          "cuota_justa": 1.19,
+          "cuota_value": 1.25,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6616,
-          "prob_pct": 66.2,
-          "cuota_justa": 1.51,
-          "cuota_value": 1.59,
+          "prob": 0.6233,
+          "prob_pct": 62.3,
+          "cuota_justa": 1.6,
+          "cuota_value": 1.68,
           "cuota_minima": 1.7,
           "cuota_objetivo": 1.7,
           "capada_por_minimo": true,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.4432,
-          "prob_pct": 44.3,
-          "cuota_justa": 2.26,
-          "cuota_value": 2.37,
+          "prob": 0.4009,
+          "prob_pct": 40.1,
+          "cuota_justa": 2.49,
+          "cuota_value": 2.62,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 2.37,
+          "cuota_objetivo": 2.62,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -717,38 +718,38 @@
       "visitante": "Ajax",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.45,
-        "visitante": 1.93,
-        "total": 3.38
+        "local": 1.32,
+        "visitante": 1.87,
+        "total": 3.18
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8618,
-          "prob_pct": 86.2,
-          "cuota_justa": 1.16,
-          "cuota_value": 1.22,
+          "prob": 0.838,
+          "prob_pct": 83.8,
+          "cuota_justa": 1.19,
+          "cuota_value": 1.25,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6572,
-          "prob_pct": 65.7,
-          "cuota_justa": 1.52,
-          "cuota_value": 1.6,
+          "prob": 0.6169,
+          "prob_pct": 61.7,
+          "cuota_justa": 1.62,
+          "cuota_value": 1.7,
           "cuota_minima": 1.7,
           "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
+          "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.4382,
-          "prob_pct": 43.8,
-          "cuota_justa": 2.28,
-          "cuota_value": 2.4,
+          "prob": 0.3941,
+          "prob_pct": 39.4,
+          "cuota_justa": 2.54,
+          "cuota_value": 2.66,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 2.4,
+          "cuota_objetivo": 2.66,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -768,197 +769,44 @@
       "visitante": "Zwolle",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 2.26,
-        "visitante": 1.1,
-        "total": 3.36
+        "local": 2.2,
+        "visitante": 0.95,
+        "total": 3.16
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8585,
-          "prob_pct": 85.9,
-          "cuota_justa": 1.16,
-          "cuota_value": 1.22,
+          "prob": 0.8331,
+          "prob_pct": 83.3,
+          "cuota_justa": 1.2,
+          "cuota_value": 1.26,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6533,
-          "prob_pct": 65.3,
-          "cuota_justa": 1.53,
-          "cuota_value": 1.61,
+          "prob": 0.6113,
+          "prob_pct": 61.1,
+          "cuota_justa": 1.64,
+          "cuota_value": 1.72,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
+          "cuota_objetivo": 1.72,
+          "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.4337,
-          "prob_pct": 43.4,
-          "cuota_justa": 2.31,
-          "cuota_value": 2.42,
+          "prob": 0.3881,
+          "prob_pct": 38.8,
+          "cuota_justa": 2.58,
+          "cuota_value": 2.71,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 2.42,
+          "cuota_objetivo": 2.71,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
       "nivel": "fuego",
       "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
-    },
-    {
-      "id": 565899,
-      "liga": {
-        "codigo": "BL1",
-        "nombre": "Bundesliga"
-      },
-      "fecha_utc": "2026-12-19T14:30:00Z",
-      "estado": "TIMED",
-      "local": "Mainz",
-      "visitante": "1. FC Köln",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.7,
-        "visitante": 1.65,
-        "total": 3.35
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8586,
-          "prob_pct": 85.9,
-          "cuota_justa": 1.16,
-          "cuota_value": 1.22,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.6512,
-          "prob_pct": 65.1,
-          "cuota_justa": 1.54,
-          "cuota_value": 1.61,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.4315,
-          "prob_pct": 43.1,
-          "cuota_justa": 2.32,
-          "cuota_value": 2.43,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.43,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
-    },
-    {
-      "id": 558797,
-      "liga": {
-        "codigo": "DED",
-        "nombre": "Eredivisie"
-      },
-      "fecha_utc": "2026-12-20T13:30:00Z",
-      "estado": "TIMED",
-      "local": "Feyenoord",
-      "visitante": "Twente",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.57,
-        "visitante": 1.77,
-        "total": 3.34
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8576,
-          "prob_pct": 85.8,
-          "cuota_justa": 1.17,
-          "cuota_value": 1.22,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.6495,
-          "prob_pct": 64.9,
-          "cuota_justa": 1.54,
-          "cuota_value": 1.62,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.4295,
-          "prob_pct": 43.0,
-          "cuota_justa": 2.33,
-          "cuota_value": 2.44,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.44,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
-    },
-    {
-      "id": 565900,
-      "liga": {
-        "codigo": "BL1",
-        "nombre": "Bundesliga"
-      },
-      "fecha_utc": "2026-12-20T16:30:00Z",
-      "estado": "TIMED",
-      "local": "Union Berlin",
-      "visitante": "Hoffenheim",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.45,
-        "visitante": 1.86,
-        "total": 3.31
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8536,
-          "prob_pct": 85.4,
-          "cuota_justa": 1.17,
-          "cuota_value": 1.23,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.6428,
-          "prob_pct": 64.3,
-          "cuota_justa": 1.56,
-          "cuota_value": 1.63,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.4221,
-          "prob_pct": 42.2,
-          "cuota_justa": 2.37,
-          "cuota_value": 2.49,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.49,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
     },
     {
       "id": 564797,
@@ -972,248 +820,44 @@
       "visitante": "Santander",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 2.07,
-        "visitante": 1.23,
-        "total": 3.3
+        "local": 2.01,
+        "visitante": 1.12,
+        "total": 3.14
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8513,
-          "prob_pct": 85.1,
-          "cuota_justa": 1.17,
-          "cuota_value": 1.23,
+          "prob": 0.8313,
+          "prob_pct": 83.1,
+          "cuota_justa": 1.2,
+          "cuota_value": 1.26,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6399,
-          "prob_pct": 64.0,
-          "cuota_justa": 1.56,
-          "cuota_value": 1.64,
+          "prob": 0.607,
+          "prob_pct": 60.7,
+          "cuota_justa": 1.65,
+          "cuota_value": 1.73,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
+          "cuota_objetivo": 1.73,
+          "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.4189,
-          "prob_pct": 41.9,
-          "cuota_justa": 2.39,
-          "cuota_value": 2.51,
+          "prob": 0.3836,
+          "prob_pct": 38.4,
+          "cuota_justa": 2.61,
+          "cuota_value": 2.74,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 2.51,
+          "cuota_objetivo": 2.74,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
-      "nivel": "fuego",
-      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
-    },
-    {
-      "id": 558793,
-      "liga": {
-        "codigo": "DED",
-        "nombre": "Eredivisie"
-      },
-      "fecha_utc": "2026-12-19T17:45:00Z",
-      "estado": "TIMED",
-      "local": "Sittard",
-      "visitante": "Sparta",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.56,
-        "visitante": 1.73,
-        "total": 3.3
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8519,
-          "prob_pct": 85.2,
-          "cuota_justa": 1.17,
-          "cuota_value": 1.23,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.6397,
-          "prob_pct": 64.0,
-          "cuota_justa": 1.56,
-          "cuota_value": 1.64,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.4187,
-          "prob_pct": 41.9,
-          "cuota_justa": 2.39,
-          "cuota_value": 2.51,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.51,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
-    },
-    {
-      "id": 565893,
-      "liga": {
-        "codigo": "BL1",
-        "nombre": "Bundesliga"
-      },
-      "fecha_utc": "2026-12-20T18:30:00Z",
-      "estado": "TIMED",
-      "local": "Schalke",
-      "visitante": "M'gladbach",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.69,
-        "visitante": 1.6,
-        "total": 3.29
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8515,
-          "prob_pct": 85.1,
-          "cuota_justa": 1.17,
-          "cuota_value": 1.23,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.6389,
-          "prob_pct": 63.9,
-          "cuota_justa": 1.57,
-          "cuota_value": 1.64,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.4179,
-          "prob_pct": 41.8,
-          "cuota_justa": 2.39,
-          "cuota_value": 2.51,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.51,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
-    },
-    {
-      "id": 560699,
-      "liga": {
-        "codigo": "PL",
-        "nombre": "Premier League"
-      },
-      "fecha_utc": "2026-12-20T16:30:00Z",
-      "estado": "TIMED",
-      "local": "Arsenal",
-      "visitante": "Man United",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 2.22,
-        "visitante": 1.06,
-        "total": 3.28
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8482,
-          "prob_pct": 84.8,
-          "cuota_justa": 1.18,
-          "cuota_value": 1.24,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.6357,
-          "prob_pct": 63.6,
-          "cuota_justa": 1.57,
-          "cuota_value": 1.65,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.4144,
-          "prob_pct": 41.4,
-          "cuota_justa": 2.41,
-          "cuota_value": 2.53,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.53,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
-    },
-    {
-      "id": 558483,
-      "liga": {
-        "codigo": "SA",
-        "nombre": "Serie A"
-      },
-      "fecha_utc": "2026-12-20T19:45:00Z",
-      "estado": "TIMED",
-      "local": "Atalanta",
-      "visitante": "Napoli",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.65,
-        "visitante": 1.62,
-        "total": 3.27
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8492,
-          "prob_pct": 84.9,
-          "cuota_justa": 1.18,
-          "cuota_value": 1.24,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.6351,
-          "prob_pct": 63.5,
-          "cuota_justa": 1.57,
-          "cuota_value": 1.65,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.4137,
-          "prob_pct": 41.4,
-          "cuota_justa": 2.42,
-          "cuota_value": 2.54,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.54,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
+      "nivel": "chicha",
+      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
     },
     {
       "id": 562022,
@@ -1227,44 +871,299 @@
       "visitante": "West Ham",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.66,
-        "visitante": 1.61,
-        "total": 3.27
+        "local": 1.57,
+        "visitante": 1.56,
+        "total": 3.13
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8486,
-          "prob_pct": 84.9,
-          "cuota_justa": 1.18,
-          "cuota_value": 1.24,
+          "prob": 0.8309,
+          "prob_pct": 83.1,
+          "cuota_justa": 1.2,
+          "cuota_value": 1.26,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6341,
-          "prob_pct": 63.4,
-          "cuota_justa": 1.58,
-          "cuota_value": 1.66,
+          "prob": 0.6047,
+          "prob_pct": 60.5,
+          "cuota_justa": 1.65,
+          "cuota_value": 1.74,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
+          "cuota_objetivo": 1.74,
+          "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.4126,
-          "prob_pct": 41.3,
-          "cuota_justa": 2.42,
-          "cuota_value": 2.55,
+          "prob": 0.3813,
+          "prob_pct": 38.1,
+          "cuota_justa": 2.62,
+          "cuota_value": 2.75,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 2.55,
+          "cuota_objetivo": 2.75,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
-      "nivel": "fuego",
-      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+      "nivel": "chicha",
+      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
+    },
+    {
+      "id": 560699,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-20T16:30:00Z",
+      "estado": "TIMED",
+      "local": "Arsenal",
+      "visitante": "Man United",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 2.18,
+        "visitante": 0.94,
+        "total": 3.12
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8283,
+          "prob_pct": 82.8,
+          "cuota_justa": 1.21,
+          "cuota_value": 1.27,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": true
+        },
+        "over_2_5": {
+          "prob": 0.6035,
+          "prob_pct": 60.4,
+          "cuota_justa": 1.66,
+          "cuota_value": 1.74,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.74,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.38,
+          "prob_pct": 38.0,
+          "cuota_justa": 2.63,
+          "cuota_value": 2.76,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 2.76,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
+    },
+    {
+      "id": 558797,
+      "liga": {
+        "codigo": "DED",
+        "nombre": "Eredivisie"
+      },
+      "fecha_utc": "2026-12-20T13:30:00Z",
+      "estado": "TIMED",
+      "local": "Feyenoord",
+      "visitante": "Twente",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.44,
+        "visitante": 1.68,
+        "total": 3.12
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8294,
+          "prob_pct": 82.9,
+          "cuota_justa": 1.21,
+          "cuota_value": 1.27,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": true
+        },
+        "over_2_5": {
+          "prob": 0.6025,
+          "prob_pct": 60.2,
+          "cuota_justa": 1.66,
+          "cuota_value": 1.74,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.74,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.3789,
+          "prob_pct": 37.9,
+          "cuota_justa": 2.64,
+          "cuota_value": 2.77,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 2.77,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
+    },
+    {
+      "id": 565899,
+      "liga": {
+        "codigo": "BL1",
+        "nombre": "Bundesliga"
+      },
+      "fecha_utc": "2026-12-19T14:30:00Z",
+      "estado": "TIMED",
+      "local": "Mainz",
+      "visitante": "1. FC Köln",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.55,
+        "visitante": 1.54,
+        "total": 3.09
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8263,
+          "prob_pct": 82.6,
+          "cuota_justa": 1.21,
+          "cuota_value": 1.27,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": true
+        },
+        "over_2_5": {
+          "prob": 0.5973,
+          "prob_pct": 59.7,
+          "cuota_justa": 1.67,
+          "cuota_value": 1.76,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.76,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.3736,
+          "prob_pct": 37.4,
+          "cuota_justa": 2.68,
+          "cuota_value": 2.81,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 2.81,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
+    },
+    {
+      "id": 558483,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-20T19:45:00Z",
+      "estado": "TIMED",
+      "local": "Atalanta",
+      "visitante": "Napoli",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.54,
+        "visitante": 1.55,
+        "total": 3.09
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8252,
+          "prob_pct": 82.5,
+          "cuota_justa": 1.21,
+          "cuota_value": 1.27,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": true
+        },
+        "over_2_5": {
+          "prob": 0.5956,
+          "prob_pct": 59.6,
+          "cuota_justa": 1.68,
+          "cuota_value": 1.76,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.76,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.3718,
+          "prob_pct": 37.2,
+          "cuota_justa": 2.69,
+          "cuota_value": 2.82,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 2.82,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
+    },
+    {
+      "id": 558793,
+      "liga": {
+        "codigo": "DED",
+        "nombre": "Eredivisie"
+      },
+      "fecha_utc": "2026-12-19T17:45:00Z",
+      "estado": "TIMED",
+      "local": "Sittard",
+      "visitante": "Sparta",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.44,
+        "visitante": 1.63,
+        "total": 3.07
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8229,
+          "prob_pct": 82.3,
+          "cuota_justa": 1.22,
+          "cuota_value": 1.28,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": true
+        },
+        "over_2_5": {
+          "prob": 0.592,
+          "prob_pct": 59.2,
+          "cuota_justa": 1.69,
+          "cuota_value": 1.77,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.77,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.3682,
+          "prob_pct": 36.8,
+          "cuota_justa": 2.72,
+          "cuota_value": 2.85,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 2.85,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
     },
     {
       "id": 558800,
@@ -1278,218 +1177,14 @@
       "visitante": "AZ",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.26,
-        "visitante": 2.0,
-        "total": 3.26
+        "local": 1.1,
+        "visitante": 1.95,
+        "total": 3.05
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8471,
-          "prob_pct": 84.7,
-          "cuota_justa": 1.18,
-          "cuota_value": 1.24,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.6325,
-          "prob_pct": 63.3,
-          "cuota_justa": 1.58,
-          "cuota_value": 1.66,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.4109,
-          "prob_pct": 41.1,
-          "cuota_justa": 2.43,
-          "cuota_value": 2.56,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.56,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
-    },
-    {
-      "id": 560693,
-      "liga": {
-        "codigo": "PL",
-        "nombre": "Premier League"
-      },
-      "fecha_utc": "2026-12-20T14:00:00Z",
-      "estado": "TIMED",
-      "local": "Brighton Hove",
-      "visitante": "Ipswich Town",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 2.18,
-        "visitante": 1.0,
-        "total": 3.18
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8357,
-          "prob_pct": 83.6,
-          "cuota_justa": 1.2,
-          "cuota_value": 1.26,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.6153,
-          "prob_pct": 61.5,
-          "cuota_justa": 1.63,
-          "cuota_value": 1.71,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.71,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3923,
-          "prob_pct": 39.2,
-          "cuota_justa": 2.55,
-          "cuota_value": 2.68,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.68,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
-    },
-    {
-      "id": 562023,
-      "liga": {
-        "codigo": "ELC",
-        "nombre": "Championship"
-      },
-      "fecha_utc": "2026-12-19T12:30:00Z",
-      "estado": "SCHEDULED",
-      "local": "Swansea",
-      "visitante": "Preston NE",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.94,
-        "visitante": 1.17,
-        "total": 3.11
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8282,
-          "prob_pct": 82.8,
-          "cuota_justa": 1.21,
-          "cuota_value": 1.27,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.6015,
-          "prob_pct": 60.2,
-          "cuota_justa": 1.66,
-          "cuota_value": 1.75,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.75,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3779,
-          "prob_pct": 37.8,
-          "cuota_justa": 2.65,
-          "cuota_value": 2.78,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.78,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
-    },
-    {
-      "id": 562020,
-      "liga": {
-        "codigo": "ELC",
-        "nombre": "Championship"
-      },
-      "fecha_utc": "2026-12-19T15:00:00Z",
-      "estado": "SCHEDULED",
-      "local": "Southampton",
-      "visitante": "Blackburn",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.98,
-        "visitante": 1.1,
-        "total": 3.08
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8239,
-          "prob_pct": 82.4,
-          "cuota_justa": 1.21,
-          "cuota_value": 1.27,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.5952,
-          "prob_pct": 59.5,
-          "cuota_justa": 1.68,
-          "cuota_value": 1.76,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.76,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3714,
-          "prob_pct": 37.1,
-          "cuota_justa": 2.69,
-          "cuota_value": 2.83,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.83,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
-    },
-    {
-      "id": 567383,
-      "liga": {
-        "codigo": "PPL",
-        "nombre": "Primeira Liga"
-      },
-      "fecha_utc": "2026-12-21T18:45:00Z",
-      "estado": "TIMED",
-      "local": "Rio Ave",
-      "visitante": "SL Benfica",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 0.89,
-        "visitante": 2.18,
-        "total": 3.07
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8212,
-          "prob_pct": 82.1,
+          "prob": 0.8193,
+          "prob_pct": 81.9,
           "cuota_justa": 1.22,
           "cuota_value": 1.28,
           "cuota_minima": 1.4,
@@ -1498,94 +1193,43 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.5926,
-          "prob_pct": 59.3,
-          "cuota_justa": 1.69,
-          "cuota_value": 1.77,
+          "prob": 0.5878,
+          "prob_pct": 58.8,
+          "cuota_justa": 1.7,
+          "cuota_value": 1.79,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 1.77,
+          "cuota_objetivo": 1.79,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3688,
-          "prob_pct": 36.9,
-          "cuota_justa": 2.71,
-          "cuota_value": 2.85,
+          "prob": 0.3638,
+          "prob_pct": 36.4,
+          "cuota_justa": 2.75,
+          "cuota_value": 2.89,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 2.85,
+          "cuota_objetivo": 2.89,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
-      "nivel": "fuego",
-      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+      "nivel": "chicha",
+      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
     },
     {
-      "id": 558488,
+      "id": 565900,
       "liga": {
-        "codigo": "SA",
-        "nombre": "Serie A"
+        "codigo": "BL1",
+        "nombre": "Bundesliga"
       },
-      "fecha_utc": "2026-12-20T14:00:00Z",
+      "fecha_utc": "2026-12-20T16:30:00Z",
       "estado": "TIMED",
-      "local": "Venezia FC",
-      "visitante": "Monza",
+      "local": "Union Berlin",
+      "visitante": "Hoffenheim",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.64,
-        "visitante": 1.43,
-        "total": 3.07
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8225,
-          "prob_pct": 82.2,
-          "cuota_justa": 1.22,
-          "cuota_value": 1.28,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.5914,
-          "prob_pct": 59.1,
-          "cuota_justa": 1.69,
-          "cuota_value": 1.78,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.78,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3675,
-          "prob_pct": 36.7,
-          "cuota_justa": 2.72,
-          "cuota_value": 2.86,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.86,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
-    },
-    {
-      "id": 558481,
-      "liga": {
-        "codigo": "SA",
-        "nombre": "Serie A"
-      },
-      "fecha_utc": "2026-12-19T19:45:00Z",
-      "estado": "TIMED",
-      "local": "Roma",
-      "visitante": "Juventus",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.84,
-        "visitante": 1.2,
+        "local": 1.28,
+        "visitante": 1.77,
         "total": 3.05
       },
       "mercados": {
@@ -1600,7 +1244,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.5873,
+          "prob": 0.587,
           "prob_pct": 58.7,
           "cuota_justa": 1.7,
           "cuota_value": 1.79,
@@ -1610,7 +1254,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3634,
+          "prob": 0.3631,
           "prob_pct": 36.3,
           "cuota_justa": 2.75,
           "cuota_value": 2.89,
@@ -1620,80 +1264,29 @@
           "es_chiquicuota": false
         }
       },
-      "nivel": "fuego",
-      "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
+      "nivel": "chicha",
+      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
     },
     {
-      "id": 562014,
+      "id": 567383,
       "liga": {
-        "codigo": "ELC",
-        "nombre": "Championship"
+        "codigo": "PPL",
+        "nombre": "Primeira Liga"
       },
-      "fecha_utc": "2026-12-19T12:30:00Z",
-      "estado": "SCHEDULED",
-      "local": "Bristol City",
-      "visitante": "Cardiff",
+      "fecha_utc": "2026-12-21T18:45:00Z",
+      "estado": "TIMED",
+      "local": "Rio Ave",
+      "visitante": "SL Benfica",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.53,
-        "visitante": 1.5,
+        "local": 0.77,
+        "visitante": 2.26,
         "total": 3.03
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8171,
-          "prob_pct": 81.7,
-          "cuota_justa": 1.22,
-          "cuota_value": 1.29,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.5829,
-          "prob_pct": 58.3,
-          "cuota_justa": 1.72,
-          "cuota_value": 1.8,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.8,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3589,
-          "prob_pct": 35.9,
-          "cuota_justa": 2.79,
-          "cuota_value": 2.93,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.93,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
-    },
-    {
-      "id": 560697,
-      "liga": {
-        "codigo": "PL",
-        "nombre": "Premier League"
-      },
-      "fecha_utc": "2026-12-20T14:00:00Z",
-      "estado": "TIMED",
-      "local": "Sunderland",
-      "visitante": "Crystal Palace",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.75,
-        "visitante": 1.27,
-        "total": 3.02
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8158,
-          "prob_pct": 81.6,
+          "prob": 0.8149,
+          "prob_pct": 81.5,
           "cuota_justa": 1.23,
           "cuota_value": 1.29,
           "cuota_minima": 1.4,
@@ -1702,48 +1295,48 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5814,
-          "prob_pct": 58.1,
-          "cuota_justa": 1.72,
-          "cuota_value": 1.81,
+          "prob": 0.584,
+          "prob_pct": 58.4,
+          "cuota_justa": 1.71,
+          "cuota_value": 1.8,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 1.81,
+          "cuota_objetivo": 1.8,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3574,
-          "prob_pct": 35.7,
-          "cuota_justa": 2.8,
-          "cuota_value": 2.94,
+          "prob": 0.36,
+          "prob_pct": 36.0,
+          "cuota_justa": 2.78,
+          "cuota_value": 2.92,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 2.94,
+          "cuota_objetivo": 2.92,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
-      "nivel": "fuego",
-      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
+      "nivel": "chicha",
+      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
     },
     {
-      "id": 558484,
+      "id": 560693,
       "liga": {
-        "codigo": "SA",
-        "nombre": "Serie A"
+        "codigo": "PL",
+        "nombre": "Premier League"
       },
-      "fecha_utc": "2026-12-20T11:30:00Z",
+      "fecha_utc": "2026-12-20T14:00:00Z",
       "estado": "TIMED",
-      "local": "Fiorentina",
-      "visitante": "Bologna",
+      "local": "Brighton Hove",
+      "visitante": "Ipswich Town",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.53,
-        "visitante": 1.47,
-        "total": 3.0
+        "local": 2.14,
+        "visitante": 0.88,
+        "total": 3.02
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8138,
+          "prob": 0.8142,
           "prob_pct": 81.4,
           "cuota_justa": 1.23,
           "cuota_value": 1.29,
@@ -1753,48 +1346,48 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5778,
-          "prob_pct": 57.8,
-          "cuota_justa": 1.73,
-          "cuota_value": 1.82,
+          "prob": 0.5817,
+          "prob_pct": 58.2,
+          "cuota_justa": 1.72,
+          "cuota_value": 1.81,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 1.82,
+          "cuota_objetivo": 1.81,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3538,
-          "prob_pct": 35.4,
-          "cuota_justa": 2.83,
-          "cuota_value": 2.97,
+          "prob": 0.3577,
+          "prob_pct": 35.8,
+          "cuota_justa": 2.8,
+          "cuota_value": 2.94,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 2.97,
+          "cuota_objetivo": 2.94,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
-      "nivel": "fuego",
-      "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
+      "nivel": "chicha",
+      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
     },
     {
-      "id": 558798,
+      "id": 565893,
       "liga": {
-        "codigo": "DED",
-        "nombre": "Eredivisie"
+        "codigo": "BL1",
+        "nombre": "Bundesliga"
       },
-      "fecha_utc": "2026-12-20T11:15:00Z",
+      "fecha_utc": "2026-12-20T18:30:00Z",
       "estado": "TIMED",
-      "local": "NEC",
-      "visitante": "Den Haag",
+      "local": "Schalke",
+      "visitante": "M'gladbach",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.69,
-        "visitante": 1.31,
+        "local": 1.51,
+        "visitante": 1.48,
         "total": 2.99
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8122,
+          "prob": 0.812,
           "prob_pct": 81.2,
           "cuota_justa": 1.23,
           "cuota_value": 1.29,
@@ -1804,58 +1397,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5756,
-          "prob_pct": 57.6,
-          "cuota_justa": 1.74,
-          "cuota_value": 1.82,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.82,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3516,
-          "prob_pct": 35.2,
-          "cuota_justa": 2.84,
-          "cuota_value": 2.99,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.99,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
-    },
-    {
-      "id": 562024,
-      "liga": {
-        "codigo": "ELC",
-        "nombre": "Championship"
-      },
-      "fecha_utc": "2026-12-19T12:30:00Z",
-      "estado": "SCHEDULED",
-      "local": "Watford",
-      "visitante": "Bolton",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.41,
-        "visitante": 1.58,
-        "total": 2.99
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8117,
-          "prob_pct": 81.2,
-          "cuota_justa": 1.23,
-          "cuota_value": 1.29,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.5745,
+          "prob": 0.575,
           "prob_pct": 57.5,
           "cuota_justa": 1.74,
           "cuota_value": 1.83,
@@ -1865,69 +1407,120 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3505,
+          "prob": 0.3509,
           "prob_pct": 35.1,
           "cuota_justa": 2.85,
-          "cuota_value": 3.0,
+          "cuota_value": 2.99,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 3.0,
+          "cuota_objetivo": 2.99,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
-      "nivel": "fuego",
-      "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
+      "nivel": "chicha",
+      "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
     },
     {
-      "id": 564788,
+      "id": 562023,
       "liga": {
-        "codigo": "PD",
-        "nombre": "LaLiga EA Sports"
+        "codigo": "ELC",
+        "nombre": "Championship"
       },
-      "fecha_utc": "2026-12-21T20:00:00Z",
-      "estado": "TIMED",
-      "local": "Athletic",
-      "visitante": "Real Betis",
+      "fecha_utc": "2026-12-19T12:30:00Z",
+      "estado": "SCHEDULED",
+      "local": "Swansea",
+      "visitante": "Preston NE",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.78,
-        "visitante": 1.2,
-        "total": 2.98
+        "local": 1.86,
+        "visitante": 1.08,
+        "total": 2.94
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8091,
-          "prob_pct": 80.9,
+          "prob": 0.8037,
+          "prob_pct": 80.4,
           "cuota_justa": 1.24,
-          "cuota_value": 1.3,
+          "cuota_value": 1.31,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5712,
-          "prob_pct": 57.1,
-          "cuota_justa": 1.75,
-          "cuota_value": 1.84,
+          "prob": 0.5637,
+          "prob_pct": 56.4,
+          "cuota_justa": 1.77,
+          "cuota_value": 1.86,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 1.84,
+          "cuota_objetivo": 1.86,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3472,
-          "prob_pct": 34.7,
-          "cuota_justa": 2.88,
-          "cuota_value": 3.02,
+          "prob": 0.3398,
+          "prob_pct": 34.0,
+          "cuota_justa": 2.94,
+          "cuota_value": 3.09,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 3.02,
+          "cuota_objetivo": 3.09,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
-      "nivel": "fuego",
-      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+      "nivel": "chicha",
+      "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
+    },
+    {
+      "id": 562020,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-19T15:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "Southampton",
+      "visitante": "Blackburn",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.92,
+        "visitante": 1.0,
+        "total": 2.92
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7999,
+          "prob_pct": 80.0,
+          "cuota_justa": 1.25,
+          "cuota_value": 1.31,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.5585,
+          "prob_pct": 55.8,
+          "cuota_justa": 1.79,
+          "cuota_value": 1.88,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.88,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.3347,
+          "prob_pct": 33.5,
+          "cuota_justa": 2.99,
+          "cuota_value": 3.14,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.14,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
     },
     {
       "id": 567385,
@@ -1941,44 +1534,401 @@
       "visitante": "Estoril Praia",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 2.02,
-        "visitante": 0.95,
-        "total": 2.97
+        "local": 2.03,
+        "visitante": 0.84,
+        "total": 2.87
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8066,
-          "prob_pct": 80.7,
-          "cuota_justa": 1.24,
-          "cuota_value": 1.3,
+          "prob": 0.791,
+          "prob_pct": 79.1,
+          "cuota_justa": 1.26,
+          "cuota_value": 1.33,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5693,
-          "prob_pct": 56.9,
-          "cuota_justa": 1.76,
-          "cuota_value": 1.84,
+          "prob": 0.5468,
+          "prob_pct": 54.7,
+          "cuota_justa": 1.83,
+          "cuota_value": 1.92,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 1.84,
+          "cuota_objetivo": 1.92,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3453,
-          "prob_pct": 34.5,
-          "cuota_justa": 2.9,
-          "cuota_value": 3.04,
+          "prob": 0.3234,
+          "prob_pct": 32.3,
+          "cuota_justa": 3.09,
+          "cuota_value": 3.25,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 3.04,
+          "cuota_objetivo": 3.25,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
       "nivel": "chicha",
       "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
+    },
+    {
+      "id": 558488,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-20T14:00:00Z",
+      "estado": "TIMED",
+      "local": "Venezia FC",
+      "visitante": "Monza",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.52,
+        "visitante": 1.34,
+        "total": 2.86
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7916,
+          "prob_pct": 79.2,
+          "cuota_justa": 1.26,
+          "cuota_value": 1.33,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.5445,
+          "prob_pct": 54.4,
+          "cuota_justa": 1.84,
+          "cuota_value": 1.93,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.93,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.3212,
+          "prob_pct": 32.1,
+          "cuota_justa": 3.11,
+          "cuota_value": 3.27,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.27,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
+    },
+    {
+      "id": 558481,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-19T19:45:00Z",
+      "estado": "TIMED",
+      "local": "Roma",
+      "visitante": "Juventus",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.76,
+        "visitante": 1.09,
+        "total": 2.85
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.789,
+          "prob_pct": 78.9,
+          "cuota_justa": 1.27,
+          "cuota_value": 1.33,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.5416,
+          "prob_pct": 54.2,
+          "cuota_justa": 1.85,
+          "cuota_value": 1.94,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.94,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.3185,
+          "prob_pct": 31.9,
+          "cuota_justa": 3.14,
+          "cuota_value": 3.3,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.3,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
+    },
+    {
+      "id": 562014,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-19T12:30:00Z",
+      "estado": "SCHEDULED",
+      "local": "Bristol City",
+      "visitante": "Cardiff",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.41,
+        "visitante": 1.43,
+        "total": 2.84
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7887,
+          "prob_pct": 78.9,
+          "cuota_justa": 1.27,
+          "cuota_value": 1.33,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.5401,
+          "prob_pct": 54.0,
+          "cuota_justa": 1.85,
+          "cuota_value": 1.94,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.94,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.3171,
+          "prob_pct": 31.7,
+          "cuota_justa": 3.15,
+          "cuota_value": 3.31,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.31,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
+    },
+    {
+      "id": 560697,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-20T14:00:00Z",
+      "estado": "TIMED",
+      "local": "Sunderland",
+      "visitante": "Crystal Palace",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.64,
+        "visitante": 1.17,
+        "total": 2.82
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7846,
+          "prob_pct": 78.5,
+          "cuota_justa": 1.27,
+          "cuota_value": 1.34,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.5347,
+          "prob_pct": 53.5,
+          "cuota_justa": 1.87,
+          "cuota_value": 1.96,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.96,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.312,
+          "prob_pct": 31.2,
+          "cuota_justa": 3.21,
+          "cuota_value": 3.37,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.37,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
+    },
+    {
+      "id": 562024,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-19T12:30:00Z",
+      "estado": "SCHEDULED",
+      "local": "Watford",
+      "visitante": "Bolton",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.29,
+        "visitante": 1.52,
+        "total": 2.81
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7839,
+          "prob_pct": 78.4,
+          "cuota_justa": 1.28,
+          "cuota_value": 1.34,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.5333,
+          "prob_pct": 53.3,
+          "cuota_justa": 1.88,
+          "cuota_value": 1.97,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.97,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.3107,
+          "prob_pct": 31.1,
+          "cuota_justa": 3.22,
+          "cuota_value": 3.38,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.38,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
+    },
+    {
+      "id": 558484,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-20T11:30:00Z",
+      "estado": "TIMED",
+      "local": "Fiorentina",
+      "visitante": "Bologna",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.4,
+        "visitante": 1.39,
+        "total": 2.8
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7813,
+          "prob_pct": 78.1,
+          "cuota_justa": 1.28,
+          "cuota_value": 1.34,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.5295,
+          "prob_pct": 52.9,
+          "cuota_justa": 1.89,
+          "cuota_value": 1.98,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.98,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.3071,
+          "prob_pct": 30.7,
+          "cuota_justa": 3.26,
+          "cuota_value": 3.42,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.42,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
+    },
+    {
+      "id": 564788,
+      "liga": {
+        "codigo": "PD",
+        "nombre": "LaLiga EA Sports"
+      },
+      "fecha_utc": "2026-12-21T20:00:00Z",
+      "estado": "TIMED",
+      "local": "Athletic",
+      "visitante": "Real Betis",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.68,
+        "visitante": 1.09,
+        "total": 2.77
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7763,
+          "prob_pct": 77.6,
+          "cuota_justa": 1.29,
+          "cuota_value": 1.35,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.5232,
+          "prob_pct": 52.3,
+          "cuota_justa": 1.91,
+          "cuota_value": 2.01,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.01,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.3013,
+          "prob_pct": 30.1,
+          "cuota_justa": 3.32,
+          "cuota_value": 3.49,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.49,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
     },
     {
       "id": 560698,
@@ -1992,38 +1942,89 @@
       "visitante": "Coventry City",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.95,
-        "visitante": 1.01,
-        "total": 2.96
+        "local": 1.88,
+        "visitante": 0.89,
+        "total": 2.76
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8057,
-          "prob_pct": 80.6,
-          "cuota_justa": 1.24,
-          "cuota_value": 1.3,
+          "prob": 0.7743,
+          "prob_pct": 77.4,
+          "cuota_justa": 1.29,
+          "cuota_value": 1.36,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5673,
-          "prob_pct": 56.7,
-          "cuota_justa": 1.76,
-          "cuota_value": 1.85,
+          "prob": 0.522,
+          "prob_pct": 52.2,
+          "cuota_justa": 1.92,
+          "cuota_value": 2.01,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 1.85,
+          "cuota_objetivo": 2.01,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3433,
-          "prob_pct": 34.3,
-          "cuota_justa": 2.91,
-          "cuota_value": 3.06,
+          "prob": 0.3001,
+          "prob_pct": 30.0,
+          "cuota_justa": 3.33,
+          "cuota_value": 3.5,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 3.06,
+          "cuota_objetivo": 3.5,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
+    },
+    {
+      "id": 564796,
+      "liga": {
+        "codigo": "PD",
+        "nombre": "LaLiga EA Sports"
+      },
+      "fecha_utc": "2026-12-20T20:00:00Z",
+      "estado": "TIMED",
+      "local": "Deportivo",
+      "visitante": "Real Madrid",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 0.93,
+        "visitante": 1.83,
+        "total": 2.76
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7731,
+          "prob_pct": 77.3,
+          "cuota_justa": 1.29,
+          "cuota_value": 1.36,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.5198,
+          "prob_pct": 52.0,
+          "cuota_justa": 1.92,
+          "cuota_value": 2.02,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.02,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2981,
+          "prob_pct": 29.8,
+          "cuota_justa": 3.35,
+          "cuota_value": 3.52,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.52,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -2043,574 +2044,13 @@
       "visitante": "Como 1907",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.69,
-        "visitante": 1.26,
-        "total": 2.95
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8059,
-          "prob_pct": 80.6,
-          "cuota_justa": 1.24,
-          "cuota_value": 1.3,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.5662,
-          "prob_pct": 56.6,
-          "cuota_justa": 1.77,
-          "cuota_value": 1.85,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.85,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3422,
-          "prob_pct": 34.2,
-          "cuota_justa": 2.92,
-          "cuota_value": 3.07,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 3.07,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
-    },
-    {
-      "id": 564796,
-      "liga": {
-        "codigo": "PD",
-        "nombre": "LaLiga EA Sports"
-      },
-      "fecha_utc": "2026-12-20T20:00:00Z",
-      "estado": "TIMED",
-      "local": "Deportivo",
-      "visitante": "Real Madrid",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.07,
-        "visitante": 1.86,
-        "total": 2.94
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.803,
-          "prob_pct": 80.3,
-          "cuota_justa": 1.25,
-          "cuota_value": 1.31,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.5627,
-          "prob_pct": 56.3,
-          "cuota_justa": 1.78,
-          "cuota_value": 1.87,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.87,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3388,
-          "prob_pct": 33.9,
-          "cuota_justa": 2.95,
-          "cuota_value": 3.1,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 3.1,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
-    },
-    {
-      "id": 560696,
-      "liga": {
-        "codigo": "PL",
-        "nombre": "Premier League"
-      },
-      "fecha_utc": "2026-12-19T15:00:00Z",
-      "estado": "TIMED",
-      "local": "Man City",
-      "visitante": "Hull City",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.74,
-        "visitante": 1.17,
-        "total": 2.91
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7994,
-          "prob_pct": 79.9,
-          "cuota_justa": 1.25,
-          "cuota_value": 1.31,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.5567,
-          "prob_pct": 55.7,
-          "cuota_justa": 1.8,
-          "cuota_value": 1.89,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.89,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3329,
-          "prob_pct": 33.3,
-          "cuota_justa": 3.0,
-          "cuota_value": 3.15,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 3.15,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
-    },
-    {
-      "id": 558480,
-      "liga": {
-        "codigo": "SA",
-        "nombre": "Serie A"
-      },
-      "fecha_utc": "2026-12-19T14:00:00Z",
-      "estado": "TIMED",
-      "local": "Sassuolo",
-      "visitante": "Parma",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.63,
-        "visitante": 1.26,
-        "total": 2.88
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.795,
-          "prob_pct": 79.5,
-          "cuota_justa": 1.26,
-          "cuota_value": 1.32,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.5497,
-          "prob_pct": 55.0,
-          "cuota_justa": 1.82,
-          "cuota_value": 1.91,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.91,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3262,
-          "prob_pct": 32.6,
-          "cuota_justa": 3.07,
-          "cuota_value": 3.22,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 3.22,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
-    },
-    {
-      "id": 560695,
-      "liga": {
-        "codigo": "PL",
-        "nombre": "Premier League"
-      },
-      "fecha_utc": "2026-12-19T12:30:00Z",
-      "estado": "TIMED",
-      "local": "Brentford",
-      "visitante": "Newcastle",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.65,
-        "visitante": 1.22,
-        "total": 2.87
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7931,
-          "prob_pct": 79.3,
-          "cuota_justa": 1.26,
-          "cuota_value": 1.32,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.547,
-          "prob_pct": 54.7,
-          "cuota_justa": 1.83,
-          "cuota_value": 1.92,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.92,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3236,
-          "prob_pct": 32.4,
-          "cuota_justa": 3.09,
-          "cuota_value": 3.24,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 3.24,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
-    },
-    {
-      "id": 564795,
-      "liga": {
-        "codigo": "PD",
-        "nombre": "LaLiga EA Sports"
-      },
-      "fecha_utc": "2026-12-20T13:00:00Z",
-      "estado": "TIMED",
-      "local": "Rayo Vallecano",
-      "visitante": "Málaga",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.77,
-        "visitante": 1.08,
-        "total": 2.85
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7894,
-          "prob_pct": 78.9,
-          "cuota_justa": 1.27,
-          "cuota_value": 1.33,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.5424,
-          "prob_pct": 54.2,
-          "cuota_justa": 1.84,
-          "cuota_value": 1.94,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.94,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3192,
-          "prob_pct": 31.9,
-          "cuota_justa": 3.13,
-          "cuota_value": 3.29,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 3.29,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
-    },
-    {
-      "id": 564790,
-      "liga": {
-        "codigo": "PD",
-        "nombre": "LaLiga EA Sports"
-      },
-      "fecha_utc": "2026-12-20T17:30:00Z",
-      "estado": "TIMED",
-      "local": "Alavés",
-      "visitante": "Elche",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.66,
-        "visitante": 1.16,
-        "total": 2.82
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7855,
-          "prob_pct": 78.5,
-          "cuota_justa": 1.27,
-          "cuota_value": 1.34,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.5361,
-          "prob_pct": 53.6,
-          "cuota_justa": 1.87,
-          "cuota_value": 1.96,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.96,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3133,
-          "prob_pct": 31.3,
-          "cuota_justa": 3.19,
-          "cuota_value": 3.35,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 3.35,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
-    },
-    {
-      "id": 558487,
-      "liga": {
-        "codigo": "SA",
-        "nombre": "Serie A"
-      },
-      "fecha_utc": "2026-12-20T14:00:00Z",
-      "estado": "TIMED",
-      "local": "Torino",
-      "visitante": "Cagliari",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.57,
-        "visitante": 1.24,
-        "total": 2.81
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7829,
-          "prob_pct": 78.3,
-          "cuota_justa": 1.28,
-          "cuota_value": 1.34,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.532,
-          "prob_pct": 53.2,
-          "cuota_justa": 1.88,
-          "cuota_value": 1.97,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.97,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3094,
-          "prob_pct": 30.9,
-          "cuota_justa": 3.23,
-          "cuota_value": 3.39,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 3.39,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
-    },
-    {
-      "id": 562016,
-      "liga": {
-        "codigo": "ELC",
-        "nombre": "Championship"
-      },
-      "fecha_utc": "2026-12-19T12:30:00Z",
-      "estado": "SCHEDULED",
-      "local": "Millwall",
-      "visitante": "Charlton",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.74,
-        "visitante": 1.05,
-        "total": 2.78
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7782,
-          "prob_pct": 77.8,
-          "cuota_justa": 1.29,
-          "cuota_value": 1.35,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.5262,
-          "prob_pct": 52.6,
-          "cuota_justa": 1.9,
-          "cuota_value": 2.0,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 2.0,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.304,
-          "prob_pct": 30.4,
-          "cuota_justa": 3.29,
-          "cuota_value": 3.45,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 3.45,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
-    },
-    {
-      "id": 567384,
-      "liga": {
-        "codigo": "PPL",
-        "nombre": "Primeira Liga"
-      },
-      "fecha_utc": "2026-12-22T18:45:00Z",
-      "estado": "TIMED",
-      "local": "Braga",
-      "visitante": "Acad. Viseu",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.6,
-        "visitante": 1.18,
-        "total": 2.77
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7774,
-          "prob_pct": 77.7,
-          "cuota_justa": 1.29,
-          "cuota_value": 1.35,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.5244,
-          "prob_pct": 52.4,
-          "cuota_justa": 1.91,
-          "cuota_value": 2.0,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 2.0,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3024,
-          "prob_pct": 30.2,
-          "cuota_justa": 3.31,
-          "cuota_value": 3.47,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 3.47,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
-    },
-    {
-      "id": 558485,
-      "liga": {
-        "codigo": "SA",
-        "nombre": "Serie A"
-      },
-      "fecha_utc": "2026-12-20T17:00:00Z",
-      "estado": "TIMED",
-      "local": "Genoa",
-      "visitante": "Udinese",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.55,
-        "visitante": 1.22,
-        "total": 2.77
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7765,
-          "prob_pct": 77.7,
-          "cuota_justa": 1.29,
-          "cuota_value": 1.35,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.5229,
-          "prob_pct": 52.3,
-          "cuota_justa": 1.91,
-          "cuota_value": 2.01,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 2.01,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.301,
-          "prob_pct": 30.1,
-          "cuota_justa": 3.32,
-          "cuota_value": 3.49,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 3.49,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
-    },
-    {
-      "id": 564794,
-      "liga": {
-        "codigo": "PD",
-        "nombre": "LaLiga EA Sports"
-      },
-      "fecha_utc": "2026-12-20T15:15:00Z",
-      "estado": "TIMED",
-      "local": "Celta",
-      "visitante": "Atleti",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.22,
-        "visitante": 1.53,
+        "local": 1.59,
+        "visitante": 1.15,
         "total": 2.75
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7732,
+          "prob": 0.773,
           "prob_pct": 77.3,
           "cuota_justa": 1.29,
           "cuota_value": 1.36,
@@ -2620,7 +2060,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5183,
+          "prob": 0.5182,
           "prob_pct": 51.8,
           "cuota_justa": 1.93,
           "cuota_value": 2.03,
@@ -2644,100 +2084,49 @@
       "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
     },
     {
-      "id": 562018,
+      "id": 558798,
       "liga": {
-        "codigo": "ELC",
-        "nombre": "Championship"
+        "codigo": "DED",
+        "nombre": "Eredivisie"
       },
-      "fecha_utc": "2026-12-19T15:00:00Z",
-      "estado": "SCHEDULED",
-      "local": "Derby County",
-      "visitante": "Lincoln City",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.44,
-        "visitante": 1.28,
-        "total": 2.72
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7689,
-          "prob_pct": 76.9,
-          "cuota_justa": 1.3,
-          "cuota_value": 1.37,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.5121,
-          "prob_pct": 51.2,
-          "cuota_justa": 1.95,
-          "cuota_value": 2.05,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 2.05,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.2911,
-          "prob_pct": 29.1,
-          "cuota_justa": 3.44,
-          "cuota_value": 3.61,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 3.61,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
-    },
-    {
-      "id": 564792,
-      "liga": {
-        "codigo": "PD",
-        "nombre": "LaLiga EA Sports"
-      },
-      "fecha_utc": "2026-12-19T17:30:00Z",
+      "fecha_utc": "2026-12-20T11:15:00Z",
       "estado": "TIMED",
-      "local": "Osasuna",
-      "visitante": "Villarreal",
+      "local": "NEC",
+      "visitante": "Den Haag",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.33,
-        "visitante": 1.39,
-        "total": 2.72
+        "local": 1.56,
+        "visitante": 1.17,
+        "total": 2.73
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7688,
-          "prob_pct": 76.9,
+          "prob": 0.7705,
+          "prob_pct": 77.0,
           "cuota_justa": 1.3,
-          "cuota_value": 1.37,
+          "cuota_value": 1.36,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.512,
-          "prob_pct": 51.2,
-          "cuota_justa": 1.95,
-          "cuota_value": 2.05,
+          "prob": 0.5146,
+          "prob_pct": 51.5,
+          "cuota_justa": 1.94,
+          "cuota_value": 2.04,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.05,
+          "cuota_objetivo": 2.04,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.291,
-          "prob_pct": 29.1,
-          "cuota_justa": 3.44,
-          "cuota_value": 3.61,
+          "prob": 0.2933,
+          "prob_pct": 29.3,
+          "cuota_justa": 3.41,
+          "cuota_value": 3.58,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 3.61,
+          "cuota_objetivo": 3.58,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -2746,26 +2135,26 @@
       "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
     },
     {
-      "id": 562015,
+      "id": 560696,
       "liga": {
-        "codigo": "ELC",
-        "nombre": "Championship"
+        "codigo": "PL",
+        "nombre": "Premier League"
       },
       "fecha_utc": "2026-12-19T15:00:00Z",
-      "estado": "SCHEDULED",
-      "local": "Norwich",
-      "visitante": "Wolverhampton",
+      "estado": "TIMED",
+      "local": "Man City",
+      "visitante": "Hull City",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.31,
-        "visitante": 1.41,
+        "local": 1.63,
+        "visitante": 1.08,
         "total": 2.71
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7673,
-          "prob_pct": 76.7,
-          "cuota_justa": 1.3,
+          "prob": 0.7662,
+          "prob_pct": 76.6,
+          "cuota_justa": 1.31,
           "cuota_value": 1.37,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
@@ -2773,8 +2162,8 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5099,
-          "prob_pct": 51.0,
+          "prob": 0.509,
+          "prob_pct": 50.9,
           "cuota_justa": 1.96,
           "cuota_value": 2.06,
           "cuota_minima": 1.7,
@@ -2783,18 +2172,426 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2891,
-          "prob_pct": 28.9,
-          "cuota_justa": 3.46,
-          "cuota_value": 3.63,
+          "prob": 0.2883,
+          "prob_pct": 28.8,
+          "cuota_justa": 3.47,
+          "cuota_value": 3.64,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 3.63,
+          "cuota_objetivo": 3.64,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
       "nivel": "chicha",
-      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
+      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
+    },
+    {
+      "id": 560695,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-19T12:30:00Z",
+      "estado": "TIMED",
+      "local": "Brentford",
+      "visitante": "Newcastle",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.55,
+        "visitante": 1.11,
+        "total": 2.66
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7573,
+          "prob_pct": 75.7,
+          "cuota_justa": 1.32,
+          "cuota_value": 1.39,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4966,
+          "prob_pct": 49.7,
+          "cuota_justa": 2.01,
+          "cuota_value": 2.11,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.11,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2771,
+          "prob_pct": 27.7,
+          "cuota_justa": 3.61,
+          "cuota_value": 3.79,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.79,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
+    },
+    {
+      "id": 558480,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-19T14:00:00Z",
+      "estado": "TIMED",
+      "local": "Sassuolo",
+      "visitante": "Parma",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.51,
+        "visitante": 1.14,
+        "total": 2.65
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7558,
+          "prob_pct": 75.6,
+          "cuota_justa": 1.32,
+          "cuota_value": 1.39,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4944,
+          "prob_pct": 49.4,
+          "cuota_justa": 2.02,
+          "cuota_value": 2.12,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.12,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2753,
+          "prob_pct": 27.5,
+          "cuota_justa": 3.63,
+          "cuota_value": 3.81,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.81,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
+    },
+    {
+      "id": 564795,
+      "liga": {
+        "codigo": "PD",
+        "nombre": "LaLiga EA Sports"
+      },
+      "fecha_utc": "2026-12-20T13:00:00Z",
+      "estado": "TIMED",
+      "local": "Rayo Vallecano",
+      "visitante": "Málaga",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.68,
+        "visitante": 0.96,
+        "total": 2.64
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7524,
+          "prob_pct": 75.2,
+          "cuota_justa": 1.33,
+          "cuota_value": 1.4,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4909,
+          "prob_pct": 49.1,
+          "cuota_justa": 2.04,
+          "cuota_value": 2.14,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.14,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2722,
+          "prob_pct": 27.2,
+          "cuota_justa": 3.67,
+          "cuota_value": 3.86,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.86,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
+    },
+    {
+      "id": 567384,
+      "liga": {
+        "codigo": "PPL",
+        "nombre": "Primeira Liga"
+      },
+      "fecha_utc": "2026-12-22T18:45:00Z",
+      "estado": "TIMED",
+      "local": "Braga",
+      "visitante": "Acad. Viseu",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.53,
+        "visitante": 1.09,
+        "total": 2.62
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7504,
+          "prob_pct": 75.0,
+          "cuota_justa": 1.33,
+          "cuota_value": 1.4,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4873,
+          "prob_pct": 48.7,
+          "cuota_justa": 2.05,
+          "cuota_value": 2.15,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.15,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.269,
+          "prob_pct": 26.9,
+          "cuota_justa": 3.72,
+          "cuota_value": 3.9,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.9,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
+    },
+    {
+      "id": 564790,
+      "liga": {
+        "codigo": "PD",
+        "nombre": "LaLiga EA Sports"
+      },
+      "fecha_utc": "2026-12-20T17:30:00Z",
+      "estado": "TIMED",
+      "local": "Alavés",
+      "visitante": "Elche",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.56,
+        "visitante": 1.05,
+        "total": 2.61
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7475,
+          "prob_pct": 74.8,
+          "cuota_justa": 1.34,
+          "cuota_value": 1.4,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4837,
+          "prob_pct": 48.4,
+          "cuota_justa": 2.07,
+          "cuota_value": 2.17,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.17,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2659,
+          "prob_pct": 26.6,
+          "cuota_justa": 3.76,
+          "cuota_value": 3.95,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.95,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
+    },
+    {
+      "id": 562016,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-19T12:30:00Z",
+      "estado": "SCHEDULED",
+      "local": "Millwall",
+      "visitante": "Charlton",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.65,
+        "visitante": 0.94,
+        "total": 2.59
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7436,
+          "prob_pct": 74.4,
+          "cuota_justa": 1.34,
+          "cuota_value": 1.41,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.41,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4792,
+          "prob_pct": 47.9,
+          "cuota_justa": 2.09,
+          "cuota_value": 2.19,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.19,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.262,
+          "prob_pct": 26.2,
+          "cuota_justa": 3.82,
+          "cuota_value": 4.01,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 4.01,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
+    },
+    {
+      "id": 558487,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-20T14:00:00Z",
+      "estado": "TIMED",
+      "local": "Torino",
+      "visitante": "Cagliari",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.45,
+        "visitante": 1.13,
+        "total": 2.59
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7434,
+          "prob_pct": 74.3,
+          "cuota_justa": 1.35,
+          "cuota_value": 1.41,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.41,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4778,
+          "prob_pct": 47.8,
+          "cuota_justa": 2.09,
+          "cuota_value": 2.2,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.2,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2608,
+          "prob_pct": 26.1,
+          "cuota_justa": 3.84,
+          "cuota_value": 4.03,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 4.03,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
+    },
+    {
+      "id": 558485,
+      "liga": {
+        "codigo": "SA",
+        "nombre": "Serie A"
+      },
+      "fecha_utc": "2026-12-20T17:00:00Z",
+      "estado": "TIMED",
+      "local": "Genoa",
+      "visitante": "Udinese",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.43,
+        "visitante": 1.11,
+        "total": 2.55
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7356,
+          "prob_pct": 73.6,
+          "cuota_justa": 1.36,
+          "cuota_value": 1.43,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.43,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4678,
+          "prob_pct": 46.8,
+          "cuota_justa": 2.14,
+          "cuota_value": 2.24,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.24,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2521,
+          "prob_pct": 25.2,
+          "cuota_justa": 3.97,
+          "cuota_value": 4.16,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 4.16,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
     },
     {
       "id": 567386,
@@ -2808,140 +2605,140 @@
       "visitante": "Marítimo",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.46,
-        "visitante": 1.23,
-        "total": 2.69
+        "local": 1.39,
+        "visitante": 1.15,
+        "total": 2.55
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7625,
-          "prob_pct": 76.2,
-          "cuota_justa": 1.31,
-          "cuota_value": 1.38,
+          "prob": 0.7357,
+          "prob_pct": 73.6,
+          "cuota_justa": 1.36,
+          "cuota_value": 1.43,
           "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
+          "cuota_objetivo": 1.43,
+          "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5033,
-          "prob_pct": 50.3,
-          "cuota_justa": 1.99,
-          "cuota_value": 2.09,
+          "prob": 0.4677,
+          "prob_pct": 46.8,
+          "cuota_justa": 2.14,
+          "cuota_value": 2.24,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.09,
+          "cuota_objetivo": 2.24,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2831,
-          "prob_pct": 28.3,
-          "cuota_justa": 3.53,
-          "cuota_value": 3.71,
+          "prob": 0.2521,
+          "prob_pct": 25.2,
+          "cuota_justa": 3.97,
+          "cuota_value": 4.16,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 3.71,
+          "cuota_objetivo": 4.16,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
-      "nivel": "chicha",
-      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
+      "nivel": "trampa",
+      "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
     },
     {
-      "id": 560694,
+      "id": 564794,
       "liga": {
-        "codigo": "PL",
-        "nombre": "Premier League"
+        "codigo": "PD",
+        "nombre": "LaLiga EA Sports"
       },
-      "fecha_utc": "2026-12-20T14:00:00Z",
+      "fecha_utc": "2026-12-20T15:15:00Z",
       "estado": "TIMED",
-      "local": "Nottingham",
-      "visitante": "Everton",
+      "local": "Celta",
+      "visitante": "Atleti",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.54,
-        "visitante": 1.14,
-        "total": 2.68
+        "local": 1.08,
+        "visitante": 1.44,
+        "total": 2.53
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7618,
-          "prob_pct": 76.2,
-          "cuota_justa": 1.31,
-          "cuota_value": 1.38,
+          "prob": 0.7321,
+          "prob_pct": 73.2,
+          "cuota_justa": 1.37,
+          "cuota_value": 1.43,
           "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
+          "cuota_objetivo": 1.43,
+          "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5026,
-          "prob_pct": 50.3,
-          "cuota_justa": 1.99,
-          "cuota_value": 2.09,
+          "prob": 0.4634,
+          "prob_pct": 46.3,
+          "cuota_justa": 2.16,
+          "cuota_value": 2.27,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.09,
+          "cuota_objetivo": 2.27,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2826,
-          "prob_pct": 28.3,
-          "cuota_justa": 3.54,
-          "cuota_value": 3.72,
+          "prob": 0.2484,
+          "prob_pct": 24.8,
+          "cuota_justa": 4.03,
+          "cuota_value": 4.23,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 3.72,
+          "cuota_objetivo": 4.23,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
-      "nivel": "chicha",
-      "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
+      "nivel": "trampa",
+      "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
     },
     {
-      "id": 562021,
+      "id": 562015,
       "liga": {
         "codigo": "ELC",
         "nombre": "Championship"
       },
-      "fecha_utc": "2026-12-18T20:00:00Z",
+      "fecha_utc": "2026-12-19T15:00:00Z",
       "estado": "SCHEDULED",
-      "local": "West Brom",
-      "visitante": "Sheffield Utd",
+      "local": "Norwich",
+      "visitante": "Wolverhampton",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.57,
-        "visitante": 1.1,
-        "total": 2.67
+        "local": 1.19,
+        "visitante": 1.34,
+        "total": 2.52
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7583,
-          "prob_pct": 75.8,
-          "cuota_justa": 1.32,
-          "cuota_value": 1.38,
+          "prob": 0.7312,
+          "prob_pct": 73.1,
+          "cuota_justa": 1.37,
+          "cuota_value": 1.44,
           "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
+          "cuota_objetivo": 1.44,
+          "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.498,
-          "prob_pct": 49.8,
-          "cuota_justa": 2.01,
-          "cuota_value": 2.11,
+          "prob": 0.4619,
+          "prob_pct": 46.2,
+          "cuota_justa": 2.17,
+          "cuota_value": 2.27,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.11,
+          "cuota_objetivo": 2.27,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2784,
-          "prob_pct": 27.8,
-          "cuota_justa": 3.59,
-          "cuota_value": 3.77,
+          "prob": 0.2472,
+          "prob_pct": 24.7,
+          "cuota_justa": 4.05,
+          "cuota_value": 4.25,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 3.77,
+          "cuota_objetivo": 4.25,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -2961,44 +2758,197 @@
       "visitante": "Porto",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 0.98,
-        "visitante": 1.68,
-        "total": 2.66
+        "local": 0.86,
+        "visitante": 1.66,
+        "total": 2.52
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7569,
-          "prob_pct": 75.7,
-          "cuota_justa": 1.32,
-          "cuota_value": 1.39,
+          "prob": 0.7295,
+          "prob_pct": 73.0,
+          "cuota_justa": 1.37,
+          "cuota_value": 1.44,
           "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
+          "cuota_objetivo": 1.44,
+          "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4969,
-          "prob_pct": 49.7,
-          "cuota_justa": 2.01,
-          "cuota_value": 2.11,
+          "prob": 0.4614,
+          "prob_pct": 46.1,
+          "cuota_justa": 2.17,
+          "cuota_value": 2.28,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.11,
+          "cuota_objetivo": 2.28,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2774,
-          "prob_pct": 27.7,
-          "cuota_justa": 3.6,
-          "cuota_value": 3.79,
+          "prob": 0.2468,
+          "prob_pct": 24.7,
+          "cuota_justa": 4.05,
+          "cuota_value": 4.25,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 3.79,
+          "cuota_objetivo": 4.25,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
       "nivel": "trampa",
       "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
+    },
+    {
+      "id": 562018,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-19T15:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "Derby County",
+      "visitante": "Lincoln City",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.32,
+        "visitante": 1.19,
+        "total": 2.52
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7301,
+          "prob_pct": 73.0,
+          "cuota_justa": 1.37,
+          "cuota_value": 1.44,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.44,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4604,
+          "prob_pct": 46.0,
+          "cuota_justa": 2.17,
+          "cuota_value": 2.28,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.28,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2459,
+          "prob_pct": 24.6,
+          "cuota_justa": 4.07,
+          "cuota_value": 4.27,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 4.27,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
+    },
+    {
+      "id": 564792,
+      "liga": {
+        "codigo": "PD",
+        "nombre": "LaLiga EA Sports"
+      },
+      "fecha_utc": "2026-12-19T17:30:00Z",
+      "estado": "TIMED",
+      "local": "Osasuna",
+      "visitante": "Villarreal",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.2,
+        "visitante": 1.29,
+        "total": 2.49
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7249,
+          "prob_pct": 72.5,
+          "cuota_justa": 1.38,
+          "cuota_value": 1.45,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.45,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4538,
+          "prob_pct": 45.4,
+          "cuota_justa": 2.2,
+          "cuota_value": 2.31,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.31,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2405,
+          "prob_pct": 24.0,
+          "cuota_justa": 4.16,
+          "cuota_value": 4.37,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 4.37,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
+    },
+    {
+      "id": 562021,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-18T20:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "West Brom",
+      "visitante": "Sheffield Utd",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.46,
+        "visitante": 1.0,
+        "total": 2.46
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7181,
+          "prob_pct": 71.8,
+          "cuota_justa": 1.39,
+          "cuota_value": 1.46,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.46,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4459,
+          "prob_pct": 44.6,
+          "cuota_justa": 2.24,
+          "cuota_value": 2.35,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.35,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2339,
+          "prob_pct": 23.4,
+          "cuota_justa": 4.28,
+          "cuota_value": 4.49,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 4.49,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
     },
     {
       "id": 562017,
@@ -3012,38 +2962,140 @@
       "visitante": "Stoke",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.34,
-        "visitante": 1.31,
-        "total": 2.66
+        "local": 1.22,
+        "visitante": 1.23,
+        "total": 2.45
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7567,
-          "prob_pct": 75.7,
-          "cuota_justa": 1.32,
-          "cuota_value": 1.39,
+          "prob": 0.7165,
+          "prob_pct": 71.6,
+          "cuota_justa": 1.4,
+          "cuota_value": 1.47,
           "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
+          "cuota_objetivo": 1.47,
+          "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4953,
-          "prob_pct": 49.5,
-          "cuota_justa": 2.02,
-          "cuota_value": 2.12,
+          "prob": 0.4432,
+          "prob_pct": 44.3,
+          "cuota_justa": 2.26,
+          "cuota_value": 2.37,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.12,
+          "cuota_objetivo": 2.37,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2761,
-          "prob_pct": 27.6,
-          "cuota_justa": 3.62,
-          "cuota_value": 3.8,
+          "prob": 0.2317,
+          "prob_pct": 23.2,
+          "cuota_justa": 4.32,
+          "cuota_value": 4.53,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 3.8,
+          "cuota_objetivo": 4.53,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
+    },
+    {
+      "id": 560694,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-20T14:00:00Z",
+      "estado": "TIMED",
+      "local": "Nottingham",
+      "visitante": "Everton",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.42,
+        "visitante": 1.03,
+        "total": 2.45
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7163,
+          "prob_pct": 71.6,
+          "cuota_justa": 1.4,
+          "cuota_value": 1.47,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.47,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4434,
+          "prob_pct": 44.3,
+          "cuota_justa": 2.26,
+          "cuota_value": 2.37,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.37,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2319,
+          "prob_pct": 23.2,
+          "cuota_justa": 4.31,
+          "cuota_value": 4.53,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 4.53,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
+    },
+    {
+      "id": 567390,
+      "liga": {
+        "codigo": "PPL",
+        "nombre": "Primeira Liga"
+      },
+      "fecha_utc": "2026-12-20T15:30:00Z",
+      "estado": "TIMED",
+      "local": "CD Nacional",
+      "visitante": "Moreirense",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.25,
+        "visitante": 1.08,
+        "total": 2.34
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.6918,
+          "prob_pct": 69.2,
+          "cuota_justa": 1.45,
+          "cuota_value": 1.52,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.52,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4135,
+          "prob_pct": 41.4,
+          "cuota_justa": 2.42,
+          "cuota_value": 2.54,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.54,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.208,
+          "prob_pct": 20.8,
+          "cuota_justa": 4.81,
+          "cuota_value": 5.05,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 5.05,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -3063,38 +3115,38 @@
       "visitante": "Levante",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.36,
-        "visitante": 1.23,
-        "total": 2.58
+        "local": 1.21,
+        "visitante": 1.11,
+        "total": 2.33
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.743,
-          "prob_pct": 74.3,
-          "cuota_justa": 1.35,
-          "cuota_value": 1.41,
+          "prob": 0.69,
+          "prob_pct": 69.0,
+          "cuota_justa": 1.45,
+          "cuota_value": 1.52,
           "cuota_minima": 1.4,
-          "cuota_objetivo": 1.41,
+          "cuota_objetivo": 1.52,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4771,
-          "prob_pct": 47.7,
-          "cuota_justa": 2.1,
-          "cuota_value": 2.2,
+          "prob": 0.4113,
+          "prob_pct": 41.1,
+          "cuota_justa": 2.43,
+          "cuota_value": 2.55,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.2,
+          "cuota_objetivo": 2.55,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2601,
-          "prob_pct": 26.0,
-          "cuota_justa": 3.84,
-          "cuota_value": 4.04,
+          "prob": 0.2063,
+          "prob_pct": 20.6,
+          "cuota_justa": 4.85,
+          "cuota_value": 5.09,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 4.04,
+          "cuota_objetivo": 5.09,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -3114,44 +3166,44 @@
       "visitante": "Tottenham",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.48,
-        "visitante": 1.06,
-        "total": 2.53
+        "local": 1.35,
+        "visitante": 0.94,
+        "total": 2.29
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7334,
-          "prob_pct": 73.3,
-          "cuota_justa": 1.36,
-          "cuota_value": 1.43,
+          "prob": 0.6803,
+          "prob_pct": 68.0,
+          "cuota_justa": 1.47,
+          "cuota_value": 1.54,
           "cuota_minima": 1.4,
-          "cuota_objetivo": 1.43,
+          "cuota_objetivo": 1.54,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4651,
-          "prob_pct": 46.5,
-          "cuota_justa": 2.15,
-          "cuota_value": 2.26,
+          "prob": 0.4005,
+          "prob_pct": 40.1,
+          "cuota_justa": 2.5,
+          "cuota_value": 2.62,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.26,
+          "cuota_objetivo": 2.62,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2499,
-          "prob_pct": 25.0,
-          "cuota_justa": 4.0,
-          "cuota_value": 4.2,
+          "prob": 0.198,
+          "prob_pct": 19.8,
+          "cuota_justa": 5.05,
+          "cuota_value": 5.3,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 4.2,
+          "cuota_objetivo": 5.3,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
-      "nivel": "trampa",
-      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
+      "nivel": "cerrojo",
+      "veredicto": "Más aburrido que esperar el Rodalies"
     },
     {
       "id": 560692,
@@ -3165,95 +3217,44 @@
       "visitante": "Fulham",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.53,
-        "visitante": 0.98,
-        "total": 2.51
+        "local": 1.41,
+        "visitante": 0.86,
+        "total": 2.27
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7281,
-          "prob_pct": 72.8,
-          "cuota_justa": 1.37,
-          "cuota_value": 1.44,
+          "prob": 0.6757,
+          "prob_pct": 67.6,
+          "cuota_justa": 1.48,
+          "cuota_value": 1.55,
           "cuota_minima": 1.4,
-          "cuota_objetivo": 1.44,
+          "cuota_objetivo": 1.55,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4586,
-          "prob_pct": 45.9,
-          "cuota_justa": 2.18,
-          "cuota_value": 2.29,
+          "prob": 0.3957,
+          "prob_pct": 39.6,
+          "cuota_justa": 2.53,
+          "cuota_value": 2.65,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.29,
+          "cuota_objetivo": 2.65,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2445,
-          "prob_pct": 24.4,
-          "cuota_justa": 4.09,
-          "cuota_value": 4.3,
+          "prob": 0.1944,
+          "prob_pct": 19.4,
+          "cuota_justa": 5.14,
+          "cuota_value": 5.4,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 4.3,
+          "cuota_objetivo": 5.4,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
-      "nivel": "trampa",
-      "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
-    },
-    {
-      "id": 567390,
-      "liga": {
-        "codigo": "PPL",
-        "nombre": "Primeira Liga"
-      },
-      "fecha_utc": "2026-12-20T15:30:00Z",
-      "estado": "TIMED",
-      "local": "CD Nacional",
-      "visitante": "Moreirense",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.34,
-        "visitante": 1.16,
-        "total": 2.51
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7279,
-          "prob_pct": 72.8,
-          "cuota_justa": 1.37,
-          "cuota_value": 1.44,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.44,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.4577,
-          "prob_pct": 45.8,
-          "cuota_justa": 2.18,
-          "cuota_value": 2.29,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 2.29,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.2437,
-          "prob_pct": 24.4,
-          "cuota_justa": 4.1,
-          "cuota_value": 4.31,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 4.31,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "trampa",
-      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
+      "nivel": "cerrojo",
+      "veredicto": "Cerrojo de hormigón armado: aquí no mete gol ni el tato"
     },
     {
       "id": 567388,
@@ -3267,44 +3268,44 @@
       "visitante": "Gil Vicente",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.26,
-        "visitante": 1.2,
-        "total": 2.45
+        "local": 1.16,
+        "visitante": 1.11,
+        "total": 2.27
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7175,
-          "prob_pct": 71.8,
-          "cuota_justa": 1.39,
-          "cuota_value": 1.46,
+          "prob": 0.6762,
+          "prob_pct": 67.6,
+          "cuota_justa": 1.48,
+          "cuota_value": 1.55,
           "cuota_minima": 1.4,
-          "cuota_objetivo": 1.46,
+          "cuota_objetivo": 1.55,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4445,
-          "prob_pct": 44.5,
-          "cuota_justa": 2.25,
-          "cuota_value": 2.36,
+          "prob": 0.3953,
+          "prob_pct": 39.5,
+          "cuota_justa": 2.53,
+          "cuota_value": 2.66,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.36,
+          "cuota_objetivo": 2.66,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2328,
-          "prob_pct": 23.3,
-          "cuota_justa": 4.3,
-          "cuota_value": 4.51,
+          "prob": 0.194,
+          "prob_pct": 19.4,
+          "cuota_justa": 5.15,
+          "cuota_value": 5.41,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 4.51,
+          "cuota_objetivo": 5.41,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
-      "nivel": "trampa",
-      "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
+      "nivel": "cerrojo",
+      "veredicto": "Cerrojo de hormigón armado: aquí no mete gol ni el tato"
     },
     {
       "id": 562013,
@@ -3318,44 +3319,44 @@
       "visitante": "Portsmouth",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.53,
-        "visitante": 0.88,
-        "total": 2.42
+        "local": 1.42,
+        "visitante": 0.78,
+        "total": 2.2
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7089,
-          "prob_pct": 70.9,
-          "cuota_justa": 1.41,
-          "cuota_value": 1.48,
+          "prob": 0.6578,
+          "prob_pct": 65.8,
+          "cuota_justa": 1.52,
+          "cuota_value": 1.6,
           "cuota_minima": 1.4,
-          "cuota_objetivo": 1.48,
+          "cuota_objetivo": 1.6,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4352,
-          "prob_pct": 43.5,
-          "cuota_justa": 2.3,
-          "cuota_value": 2.41,
+          "prob": 0.376,
+          "prob_pct": 37.6,
+          "cuota_justa": 2.66,
+          "cuota_value": 2.79,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.41,
+          "cuota_objetivo": 2.79,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2252,
-          "prob_pct": 22.5,
-          "cuota_justa": 4.44,
-          "cuota_value": 4.66,
+          "prob": 0.1797,
+          "prob_pct": 18.0,
+          "cuota_justa": 5.56,
+          "cuota_value": 5.84,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 4.66,
+          "cuota_objetivo": 5.84,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
-      "nivel": "trampa",
-      "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
+      "nivel": "cerrojo",
+      "veredicto": "Tostón de domingo resacoso, guarda los pavos pa otra jarana"
     },
     {
       "id": 564791,
@@ -3369,44 +3370,44 @@
       "visitante": "Espanyol",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.14,
-        "visitante": 1.23,
-        "total": 2.37
+        "local": 0.99,
+        "visitante": 1.13,
+        "total": 2.12
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7,
-          "prob_pct": 70.0,
-          "cuota_justa": 1.43,
-          "cuota_value": 1.5,
+          "prob": 0.6412,
+          "prob_pct": 64.1,
+          "cuota_justa": 1.56,
+          "cuota_value": 1.64,
           "cuota_minima": 1.4,
-          "cuota_objetivo": 1.5,
+          "cuota_objetivo": 1.64,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4232,
-          "prob_pct": 42.3,
-          "cuota_justa": 2.36,
-          "cuota_value": 2.48,
+          "prob": 0.3567,
+          "prob_pct": 35.7,
+          "cuota_justa": 2.8,
+          "cuota_value": 2.94,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.48,
+          "cuota_objetivo": 2.94,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2156,
-          "prob_pct": 21.6,
-          "cuota_justa": 4.64,
-          "cuota_value": 4.87,
+          "prob": 0.1658,
+          "prob_pct": 16.6,
+          "cuota_justa": 6.03,
+          "cuota_value": 6.33,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 4.87,
+          "cuota_objetivo": 6.33,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
-      "nivel": "trampa",
-      "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
+      "nivel": "cerrojo",
+      "veredicto": "Tostón de domingo resacoso, guarda los pavos pa otra jarana"
     },
     {
       "id": 562019,
@@ -3420,38 +3421,38 @@
       "visitante": "QPR",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.23,
-        "visitante": 1.08,
-        "total": 2.31
+        "local": 1.11,
+        "visitante": 0.98,
+        "total": 2.09
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6869,
-          "prob_pct": 68.7,
-          "cuota_justa": 1.46,
-          "cuota_value": 1.53,
+          "prob": 0.6327,
+          "prob_pct": 63.3,
+          "cuota_justa": 1.58,
+          "cuota_value": 1.66,
           "cuota_minima": 1.4,
-          "cuota_objetivo": 1.53,
+          "cuota_objetivo": 1.66,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4077,
-          "prob_pct": 40.8,
-          "cuota_justa": 2.45,
-          "cuota_value": 2.58,
+          "prob": 0.3478,
+          "prob_pct": 34.8,
+          "cuota_justa": 2.88,
+          "cuota_value": 3.02,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.58,
+          "cuota_objetivo": 3.02,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2035,
-          "prob_pct": 20.4,
-          "cuota_justa": 4.91,
-          "cuota_value": 5.16,
+          "prob": 0.1596,
+          "prob_pct": 16.0,
+          "cuota_justa": 6.27,
+          "cuota_value": 6.58,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 5.16,
+          "cuota_objetivo": 6.58,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -3471,38 +3472,38 @@
       "visitante": "Casa Pia",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.32,
-        "visitante": 0.95,
-        "total": 2.28
+        "local": 1.23,
+        "visitante": 0.84,
+        "total": 2.07
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6782,
-          "prob_pct": 67.8,
-          "cuota_justa": 1.47,
-          "cuota_value": 1.55,
+          "prob": 0.6267,
+          "prob_pct": 62.7,
+          "cuota_justa": 1.6,
+          "cuota_value": 1.68,
           "cuota_minima": 1.4,
-          "cuota_objetivo": 1.55,
+          "cuota_objetivo": 1.68,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.3981,
-          "prob_pct": 39.8,
-          "cuota_justa": 2.51,
-          "cuota_value": 2.64,
+          "prob": 0.342,
+          "prob_pct": 34.2,
+          "cuota_justa": 2.92,
+          "cuota_value": 3.07,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.64,
+          "cuota_objetivo": 3.07,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.1962,
-          "prob_pct": 19.6,
-          "cuota_justa": 5.1,
-          "cuota_value": 5.35,
+          "prob": 0.1555,
+          "prob_pct": 15.6,
+          "cuota_justa": 6.43,
+          "cuota_value": 6.75,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 5.35,
+          "cuota_objetivo": 6.75,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -3522,38 +3523,38 @@
       "visitante": "Vitória SC",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.22,
-        "visitante": 0.99,
-        "total": 2.2
+        "local": 1.12,
+        "visitante": 0.88,
+        "total": 2.0
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6612,
-          "prob_pct": 66.1,
-          "cuota_justa": 1.51,
-          "cuota_value": 1.59,
+          "prob": 0.6083,
+          "prob_pct": 60.8,
+          "cuota_justa": 1.64,
+          "cuota_value": 1.73,
           "cuota_minima": 1.4,
-          "cuota_objetivo": 1.59,
+          "cuota_objetivo": 1.73,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.3786,
-          "prob_pct": 37.9,
-          "cuota_justa": 2.64,
-          "cuota_value": 2.77,
+          "prob": 0.3229,
+          "prob_pct": 32.3,
+          "cuota_justa": 3.1,
+          "cuota_value": 3.25,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.77,
+          "cuota_objetivo": 3.25,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.1816,
-          "prob_pct": 18.2,
-          "cuota_justa": 5.51,
-          "cuota_value": 5.78,
+          "prob": 0.1426,
+          "prob_pct": 14.3,
+          "cuota_justa": 7.01,
+          "cuota_value": 7.36,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 5.78,
+          "cuota_objetivo": 7.36,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
