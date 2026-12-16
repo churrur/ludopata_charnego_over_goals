@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
-"""Analizador de partidos Over usando distribución de Poisson y suavizado bayesiano."""
+"""Analizador de partidos Over usando Poisson estabilizado + xG real de Understat."""
 
 from __future__ import annotations
 
+import difflib
 import json
 import math
 import os
+import re
 import sys
 import time
+import unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -19,7 +22,17 @@ import requests
 # ==============================================================================
 API_BASE_URL = "https://api.football-data.org/v4"
 DIAS_ADELANTE = 7
-PRIOR_PARTIDOS = 3
+
+# Estabilización del modelo (Opción 1)
+PRIOR_PARTIDOS = 6
+PESO_CASA_FUERA = 0.55
+PESO_GLOBAL = 0.45
+EXPONENTE_AMORTIGUACION = 0.80
+
+# Mezcla con xG real de Understat (Opción 2)
+PESO_XG_UNDERSTAT = 0.65
+PESO_GOLES_REALES = 0.35
+
 MAX_GOLES_POISSON = 12
 UMBRAL_EV_MINIMO = 1.05  # +5% EV mínimo
 
@@ -29,7 +42,6 @@ CUOTAS_MINIMAS: dict[str, float] = {
     "over_2_5": 1.70,
     "over_3_5": 2.20,
 }
-# Si cuota_justa < cuota_minima * 0.88 se marca como chiquicuota (difícil que la casa pague el mínimo)
 FACTOR_CHIQUICUOTA = 0.88
 
 # Pausa estricta para respetar el límite gratuito de 10 peticiones/minuto
@@ -49,6 +61,81 @@ LIGAS_VALIDAS: dict[str, str] = {
     "BSA": "Brasileirão Série A",
 }
 
+# Equivalencia de códigos football-data -> slugs de Understat (5 grandes ligas)
+UNDERSTAT_LIGAS: dict[str, str] = {
+    "PL": "EPL",
+    "PD": "La_liga",
+    "SA": "Serie_A",
+    "BL1": "Bundesliga",
+    "FL1": "Ligue_1",
+}
+
+# Alias frecuentes entre football-data.org y Understat
+ALIAS_UNDERSTAT: dict[str, str] = {
+    "man city": "manchester city",
+    "man united": "manchester united",
+    "man utd": "manchester united",
+    "spurs": "tottenham",
+    "tottenham hotspur": "tottenham",
+    "wolves": "wolverhampton wanderers",
+    "wolverhampton": "wolverhampton wanderers",
+    "brighton hove albion": "brighton",
+    "nottingham": "nottingham forest",
+    "newcastle": "newcastle united",
+    "west ham": "west ham",
+    "sheffield utd": "sheffield united",
+    "leicester": "leicester",
+    "ipswich": "ipswich",
+    "atleti": "atletico madrid",
+    "atletico": "atletico madrid",
+    "atletico de madrid": "atletico madrid",
+    "athletic": "athletic club",
+    "athletic bilbao": "athletic club",
+    "barca": "barcelona",
+    "betis": "real betis",
+    "celta": "celta vigo",
+    "celta de vigo": "celta vigo",
+    "alaves": "alaves",
+    "deportivo alaves": "alaves",
+    "espanyol": "espanyol",
+    "rayo": "rayo vallecano",
+    "sociedad": "real sociedad",
+    "valladolid": "real valladolid",
+    "inter": "inter",
+    "internazionale": "inter",
+    "internazionale milano": "inter",
+    "milan": "ac milan",
+    "verona": "verona",
+    "hellas verona": "verona",
+    "roma": "roma",
+    "bayern": "bayern munich",
+    "bayern munchen": "bayern munich",
+    "dortmund": "borussia dortmund",
+    "rb leipzig": "rasenballsport leipzig",
+    "leipzig": "rasenballsport leipzig",
+    "leverkusen": "bayer leverkusen",
+    "gladbach": "borussia m gladbach",
+    "m gladbach": "borussia m gladbach",
+    "monchengladbach": "borussia m gladbach",
+    "borussia monchengladbach": "borussia m gladbach",
+    "frankfurt": "eintracht frankfurt",
+    "stuttgart": "vfb stuttgart",
+    "mainz": "mainz 05",
+    "fsv mainz 05": "mainz 05",
+    "koln": "fc cologne",
+    "st pauli": "st pauli",
+    "psg": "paris saint germain",
+    "paris sg": "paris saint germain",
+    "olympique marseille": "marseille",
+    "olympique de marseille": "marseille",
+    "olympique lyonnais": "lyon",
+    "olympique lyon": "lyon",
+    "stade rennais": "rennes",
+    "stade brestois 29": "brest",
+    "stade de reims": "reims",
+    "saint etienne": "saint etienne",
+}
+
 ESTADOS_PROXIMOS = {"SCHEDULED", "TIMED"}
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -65,7 +152,7 @@ def crear_sesion(api_key: str) -> requests.Session:
         {
             "X-Auth-Token": api_key,
             "Accept": "application/json",
-            "User-Agent": "ElChivatoDelOver/1.1",
+            "User-Agent": "ElChivatoDelOver/1.2",
         }
     )
     return sesion
@@ -117,7 +204,141 @@ def pedir_api(
 
 
 # ==============================================================================
-# MODELO DE POISSON CON SUAVIZADO BAYESIANO
+# CAPA DE XG REAL (UNDERSTAT) CON FALLBACK SEGURO
+# ==============================================================================
+def normalizar_nombre(nombre: str) -> str:
+    """Normaliza nombres de equipos quitando acentos, puntuación y prefijos/sufijos comunes."""
+    texto = unicodedata.normalize("NFKD", nombre).encode("ascii", "ignore").decode("ascii")
+    texto = texto.lower()
+    texto = re.sub(r"[^a-z0-9\s]", " ", texto)
+    tokens_ruido = {
+        "fc", "cf", "afc", "sc", "sv", "as", "rc", "rcd", "ud", "cd", "sd",
+        "ca", "ogc", "osc", "aj", "ssc", "us", "ss", "tsg", "vfl", "vfb",
+        "fsv", "bsc", "tsv", "fk", "sk", "de", "club", "calcio", "1899",
+        "1904", "1907", "1909", "1913", "04", "05", "98",
+    }
+    palabras = [p for p in texto.split() if p not in tokens_ruido]
+    limpio = " ".join(palabras).strip()
+    return ALIAS_UNDERSTAT.get(limpio, limpio)
+
+
+def temporada_understat_actual() -> int:
+    """Devuelve el año de inicio de la temporada europea actual (ej. dic 2026 -> 2026)."""
+    ahora = datetime.now(timezone.utc)
+    return ahora.year if ahora.month >= 8 else ahora.year - 1
+
+
+def obtener_stats_understat(codigo_liga: str) -> dict[str, Any] | None:
+    """Descarga y agrega xG/xGA casa y fuera desde Understat para las 5 grandes ligas."""
+    slug = UNDERSTAT_LIGAS.get(codigo_liga)
+    if not slug:
+        return None
+
+    temporada = temporada_understat_actual()
+    url = f"https://understat.com/league/{slug}/{temporada}"
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/128.0.0.0 Safari/537.36"
+        ),
+        "Accept-Language": "en-US,en;q=0.9",
+    }
+
+    try:
+        resp = requests.get(url, headers=headers, timeout=20)
+        if not resp.ok:
+            print(f"  [Understat] {codigo_liga}: HTTP {resp.status_code}, usando fallback de goles.")
+            return None
+
+        match = re.search(r"teamsData\s*=\s*JSON\.parse\('([^']+)'\)", resp.text)
+        if not match:
+            print(f"  [Understat] {codigo_liga}: formato no reconocido, usando fallback de goles.")
+            return None
+
+        json_decodificado = match.group(1).encode("utf-8").decode("unicode_escape")
+        teams_data = json.loads(json_decodificado)
+    except Exception as exc:
+        print(f"  [Understat] {codigo_liga}: error ({exc}), usando fallback de goles.")
+        return None
+
+    equipos: dict[str, dict[str, float]] = {}
+    total_pj_local = 0
+    total_xg_local = 0.0
+    total_xg_vis = 0.0
+
+    for team_info in teams_data.values():
+        titulo = str(team_info.get("title") or "").strip()
+        if not titulo:
+            continue
+        clave_norm = normalizar_nombre(titulo)
+        est = {
+            "pj_local": 0.0,
+            "gf_local": 0.0,
+            "gc_local": 0.0,
+            "pj_vis": 0.0,
+            "gf_vis": 0.0,
+            "gc_vis": 0.0,
+        }
+
+        for h in team_info.get("history", []):
+            xg = float(h.get("xG", 0.0))
+            xga = float(h.get("xGA", 0.0))
+            if h.get("h_a") == "h":
+                est["pj_local"] += 1.0
+                est["gf_local"] += xg
+                est["gc_local"] += xga
+                total_pj_local += 1
+                total_xg_local += xg
+                total_xg_vis += xga
+            elif h.get("h_a") == "a":
+                est["pj_vis"] += 1.0
+                est["gf_vis"] += xg
+                est["gc_vis"] += xga
+
+        equipos[clave_norm] = est
+
+    if total_pj_local == 0 or not equipos:
+        return None
+
+    return {
+        "total_partidos": total_pj_local,
+        "media_local": max(total_xg_local / total_pj_local, 0.4),
+        "media_visitante": max(total_xg_vis / total_pj_local, 0.4),
+        "equipos": equipos,
+    }
+
+
+def buscar_equipo_understat(
+    equipos_understat: dict[str, dict[str, float]],
+    candidatos_nombre: list[str],
+) -> dict[str, float] | None:
+    """Empareja un equipo de football-data con su entrada en Understat."""
+    claves_u = list(equipos_understat.keys())
+    for raw in candidatos_nombre:
+        if not raw:
+            continue
+        norm = normalizar_nombre(raw)
+        if not norm:
+            continue
+        if norm in equipos_understat:
+            return equipos_understat[norm]
+
+        # Coincidencia por inclusión exacta de frase normalizada
+        for cu in claves_u:
+            if len(norm) >= 4 and (norm in cu or cu in norm):
+                return equipos_understat[cu]
+
+        # Coincidencia aproximada estricta
+        cercanos = difflib.get_close_matches(norm, claves_u, n=1, cutoff=0.76)
+        if cercanos:
+            return equipos_understat[cercanos[0]]
+
+    return None
+
+
+# ==============================================================================
+# MODELO DE POISSON ESTABILIZADO (CASA/FUERA + GLOBAL + AMORTIGUACIÓN)
 # ==============================================================================
 def poisson_pmf(k: int, lam: float) -> float:
     """Probabilidad puntual de Poisson P(X = k) dado lambda."""
@@ -131,17 +352,17 @@ def calcular_estadisticas_liga(partidos_finalizados: list[dict[str, Any]]) -> di
     total_partidos = 0
     total_goles_local = 0
     total_goles_visitante = 0
-    equipos: dict[str, dict[str, int]] = {}
+    equipos: dict[str, dict[str, float]] = {}
 
-    def asegurar_equipo(clave: str) -> dict[str, int]:
+    def asegurar_equipo(clave: str) -> dict[str, float]:
         if clave not in equipos:
             equipos[clave] = {
-                "pj_local": 0,
-                "gf_local": 0,
-                "gc_local": 0,
-                "pj_vis": 0,
-                "gf_vis": 0,
-                "gc_vis": 0,
+                "pj_local": 0.0,
+                "gf_local": 0.0,
+                "gc_local": 0.0,
+                "pj_vis": 0.0,
+                "gf_vis": 0.0,
+                "gc_vis": 0.0,
             }
         return equipos[clave]
 
@@ -164,14 +385,14 @@ def calcular_estadisticas_liga(partidos_finalizados: list[dict[str, Any]]) -> di
         total_goles_visitante += int(goles_v)
 
         est_l = asegurar_equipo(clave_l)
-        est_l["pj_local"] += 1
-        est_l["gf_local"] += int(goles_l)
-        est_l["gc_local"] += int(goles_v)
+        est_l["pj_local"] += 1.0
+        est_l["gf_local"] += float(goles_l)
+        est_l["gc_local"] += float(goles_v)
 
         est_v = asegurar_equipo(clave_v)
-        est_v["pj_vis"] += 1
-        est_v["gf_vis"] += int(goles_v)
-        est_v["gc_vis"] += int(goles_l)
+        est_v["pj_vis"] += 1.0
+        est_v["gf_vis"] += float(goles_v)
+        est_v["gc_vis"] += float(goles_l)
 
     if total_partidos == 0:
         media_local = 1.45
@@ -188,43 +409,93 @@ def calcular_estadisticas_liga(partidos_finalizados: list[dict[str, Any]]) -> di
     }
 
 
+def calcular_lambdas_estabilizadas(
+    media_l: float,
+    media_v: float,
+    est_l: dict[str, float],
+    est_v: dict[str, float],
+    prior: int = PRIOR_PARTIDOS,
+) -> tuple[float, float]:
+    """Combina casa/fuera (55%) + global (45%) con prior=6 y exponente amortiguador 0.80."""
+    media_global = max((media_l + media_v) / 2.0, 0.4)
+
+    # 1. Fuerzas específicas casa (local) y fuera (visitante)
+    atq_l_esp = ((est_l["gf_local"] + prior * media_l) / (est_l["pj_local"] + prior)) / media_l
+    def_l_esp = ((est_l["gc_local"] + prior * media_v) / (est_l["pj_local"] + prior)) / media_v
+
+    atq_v_esp = ((est_v["gf_vis"] + prior * media_v) / (est_v["pj_vis"] + prior)) / media_v
+    def_v_esp = ((est_v["gc_vis"] + prior * media_l) / (est_v["pj_vis"] + prior)) / media_l
+
+    # 2. Fuerzas globales de toda la temporada (duplica muestra)
+    pj_l_tot = est_l["pj_local"] + est_l["pj_vis"]
+    gf_l_tot = est_l["gf_local"] + est_l["gf_vis"]
+    gc_l_tot = est_l["gc_local"] + est_l["gc_vis"]
+
+    pj_v_tot = est_v["pj_local"] + est_v["pj_vis"]
+    gf_v_tot = est_v["gf_local"] + est_v["gf_vis"]
+    gc_v_tot = est_v["gc_local"] + est_v["gc_vis"]
+
+    atq_l_glob = ((gf_l_tot + prior * media_global) / (pj_l_tot + prior)) / media_global
+    def_l_glob = ((gc_l_tot + prior * media_global) / (pj_l_tot + prior)) / media_global
+
+    atq_v_glob = ((gf_v_tot + prior * media_global) / (pj_v_tot + prior)) / media_global
+    def_v_glob = ((gc_v_tot + prior * media_global) / (pj_v_tot + prior)) / media_global
+
+    # 3. Mezcla casa/fuera + global
+    fuerza_atq_l = PESO_CASA_FUERA * atq_l_esp + PESO_GLOBAL * atq_l_glob
+    fuerza_def_l = PESO_CASA_FUERA * def_l_esp + PESO_GLOBAL * def_l_glob
+    fuerza_atq_v = PESO_CASA_FUERA * atq_v_esp + PESO_GLOBAL * atq_v_glob
+    fuerza_def_v = PESO_CASA_FUERA * def_v_esp + PESO_GLOBAL * def_v_glob
+
+    # 4. Amortiguación del multiplicador para evitar extremos irreales
+    lam_l = (fuerza_atq_l**EXPONENTE_AMORTIGUACION) * (fuerza_def_v**EXPONENTE_AMORTIGUACION) * media_l
+    lam_v = (fuerza_atq_v**EXPONENTE_AMORTIGUACION) * (fuerza_def_l**EXPONENTE_AMORTIGUACION) * media_v
+
+    return max(0.15, min(lam_l, 5.0)), max(0.15, min(lam_v, 5.0))
+
+
 def estimar_lambdas(
     stats_liga: dict[str, Any],
     clave_local: str,
     clave_visitante: str,
-    prior: int = PRIOR_PARTIDOS,
-) -> tuple[float, float]:
-    """Estima lambda_local y lambda_visitante usando suavizado bayesiano simple."""
-    media_l = stats_liga["media_local"]
-    media_v = stats_liga["media_visitante"]
-    equipos = stats_liga["equipos"]
-
+    nombres_local: list[str],
+    nombres_visitante: list[str],
+    stats_understat: dict[str, Any] | None = None,
+) -> tuple[float, float, str]:
+    """Estima lambdas combinando goles estabilizados y xG real de Understat si está disponible."""
     vacio = {
-        "pj_local": 0,
-        "gf_local": 0,
-        "gc_local": 0,
-        "pj_vis": 0,
-        "gf_vis": 0,
-        "gc_vis": 0,
+        "pj_local": 0.0,
+        "gf_local": 0.0,
+        "gc_local": 0.0,
+        "pj_vis": 0.0,
+        "gf_vis": 0.0,
+        "gc_vis": 0.0,
     }
-    est_l = equipos.get(clave_local, vacio)
-    est_v = equipos.get(clave_visitante, vacio)
+    est_l = stats_liga["equipos"].get(clave_local, vacio)
+    est_v = stats_liga["equipos"].get(clave_visitante, vacio)
 
-    # Fuerza ofensiva/defensiva con prior bayesiano hacia la media de la liga
-    tasa_atq_l = (est_l["gf_local"] + prior * media_l) / (est_l["pj_local"] + prior)
-    tasa_def_l = (est_l["gc_local"] + prior * media_v) / (est_l["pj_local"] + prior)
+    lam_l_goles, lam_v_goles = calcular_lambdas_estabilizadas(
+        stats_liga["media_local"],
+        stats_liga["media_visitante"],
+        est_l,
+        est_v,
+    )
 
-    tasa_atq_v = (est_v["gf_vis"] + prior * media_v) / (est_v["pj_vis"] + prior)
-    tasa_def_v = (est_v["gc_vis"] + prior * media_l) / (est_v["pj_vis"] + prior)
+    if stats_understat:
+        u_l = buscar_equipo_understat(stats_understat["equipos"], nombres_local)
+        u_v = buscar_equipo_understat(stats_understat["equipos"], nombres_visitante)
+        if u_l and u_v:
+            lam_l_xg, lam_v_xg = calcular_lambdas_estabilizadas(
+                stats_understat["media_local"],
+                stats_understat["media_visitante"],
+                u_l,
+                u_v,
+            )
+            lam_l = PESO_XG_UNDERSTAT * lam_l_xg + PESO_GOLES_REALES * lam_l_goles
+            lam_v = PESO_XG_UNDERSTAT * lam_v_xg + PESO_GOLES_REALES * lam_v_goles
+            return lam_l, lam_v, "understat_xg+goles"
 
-    fuerza_atq_l = tasa_atq_l / media_l
-    fuerza_def_l = tasa_def_l / media_v
-    fuerza_atq_v = tasa_atq_v / media_v
-    fuerza_def_v = tasa_def_v / media_l
-
-    lambda_local = max(0.05, min(fuerza_atq_l * fuerza_def_v * media_l, 6.0))
-    lambda_visitante = max(0.05, min(fuerza_atq_v * fuerza_def_l * media_v, 6.0))
-    return lambda_local, lambda_visitante
+    return lam_l_goles, lam_v_goles, "goles_estabilizados"
 
 
 def calcular_mercados_over(
@@ -359,10 +630,13 @@ def construir_payload(partidos_analizados: list[dict[str, Any]]) -> dict[str, An
     )
 
     conteo_niveles = {"fuego": 0, "chicha": 0, "trampa": 0, "cerrojo": 0}
+    total_con_understat = 0
     for p in ordenados:
         nivel = p["nivel"]
         if nivel in conteo_niveles:
             conteo_niveles[nivel] += 1
+        if p.get("fuente_modelo") == "understat_xg+goles":
+            total_con_understat += 1
 
     return {
         "actualizado_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -370,6 +644,10 @@ def construir_payload(partidos_analizados: list[dict[str, Any]]) -> dict[str, An
         "configuracion": {
             "dias_adelante": DIAS_ADELANTE,
             "prior_partidos": PRIOR_PARTIDOS,
+            "peso_casa_fuera": PESO_CASA_FUERA,
+            "peso_global": PESO_GLOBAL,
+            "exponente_amortiguacion": EXPONENTE_AMORTIGUACION,
+            "peso_xg_understat": PESO_XG_UNDERSTAT,
             "max_goles_poisson": MAX_GOLES_POISSON,
             "ev_minimo_pct": round((UMBRAL_EV_MINIMO - 1.0) * 100, 1),
             "cuotas_minimas": CUOTAS_MINIMAS,
@@ -378,6 +656,7 @@ def construir_payload(partidos_analizados: list[dict[str, Any]]) -> dict[str, An
         },
         "resumen": {
             "total_partidos": len(ordenados),
+            "total_con_understat": total_con_understat,
             "total_fuego": conteo_niveles["fuego"],
             "total_chicha": conteo_niveles["chicha"],
             "total_trampa": conteo_niveles["trampa"],
@@ -415,7 +694,6 @@ def main() -> int:
         print(f"Sin partidos próximos. JSON vacío válido guardado en {OUTPUT_PATH}.")
         return 0
 
-    # Descargar el historial FINISHED de cada liga activa UNA SOLA VEZ
     ligas_activas = sorted(
         {
             partido["competition"]["code"]
@@ -425,6 +703,8 @@ def main() -> int:
     )
 
     stats_por_liga: dict[str, dict[str, Any]] = {}
+    understat_por_liga: dict[str, dict[str, Any] | None] = {}
+
     for codigo_liga in ligas_activas:
         print(f"Esperando {PAUSA_ENTRE_LLAMADAS_SEG}s antes de pedir historial de {codigo_liga}...")
         time.sleep(PAUSA_ENTRE_LLAMADAS_SEG)
@@ -440,7 +720,17 @@ def main() -> int:
             f"{stats_por_liga[codigo_liga]['total_partidos']} partidos finalizados."
         )
 
+        if codigo_liga in UNDERSTAT_LIGAS:
+            u_stats = obtener_stats_understat(codigo_liga)
+            understat_por_liga[codigo_liga] = u_stats
+            if u_stats:
+                print(
+                    f"  -> [Understat] {codigo_liga}: xG real cargado "
+                    f"({len(u_stats['equipos'])} equipos)."
+                )
+
     analizados: list[dict[str, Any]] = []
+    con_xg = 0
     for partido in partidos_proximos:
         codigo_liga = partido["competition"]["code"]
         stats_liga = stats_por_liga.get(codigo_liga)
@@ -454,7 +744,20 @@ def main() -> int:
         nombre_l = home.get("shortName") or home.get("name") or "Local"
         nombre_v = away.get("shortName") or away.get("name") or "Visitante"
 
-        lam_l, lam_v = estimar_lambdas(stats_liga, clave_l, clave_v)
+        nombres_l = [home.get("shortName") or "", home.get("name") or ""]
+        nombres_v = [away.get("shortName") or "", away.get("name") or ""]
+
+        lam_l, lam_v, fuente_modelo = estimar_lambdas(
+            stats_liga,
+            clave_l,
+            clave_v,
+            nombres_l,
+            nombres_v,
+            stats_understat=understat_por_liga.get(codigo_liga),
+        )
+        if fuente_modelo == "understat_xg+goles":
+            con_xg += 1
+
         xg_total = round(lam_l + lam_v, 2)
         mercados = calcular_mercados_over(lam_l, lam_v)
         match_id = int(partido.get("id") or 0)
@@ -473,6 +776,7 @@ def main() -> int:
                 "estado": partido.get("status"),
                 "local": nombre_l,
                 "visitante": nombre_v,
+                "fuente_modelo": fuente_modelo,
                 "xg": {
                     "local": round(lam_l, 2),
                     "visitante": round(lam_v, 2),
@@ -486,7 +790,10 @@ def main() -> int:
 
     payload = construir_payload(analizados)
     guardar_json(payload)
-    print(f"Análisis completado: {len(analizados)} partidos guardados en {OUTPUT_PATH}.")
+    print(
+        f"Análisis completado: {len(analizados)} partidos guardados "
+        f"({con_xg} con xG real de Understat) en {OUTPUT_PATH}."
+    )
     return 0
 
 
