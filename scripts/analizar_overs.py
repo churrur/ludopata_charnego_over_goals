@@ -229,38 +229,68 @@ def temporada_understat_actual() -> int:
 
 
 def obtener_stats_understat(codigo_liga: str) -> dict[str, Any] | None:
-    """Descarga y agrega xG/xGA casa y fuera desde Understat para las 5 grandes ligas."""
+    """Descarga y agrega xG/xGA casa y fuera desde Understat (API AJAX o HTML)."""
     slug = UNDERSTAT_LIGAS.get(codigo_liga)
     if not slug:
         return None
 
     temporada = temporada_understat_actual()
-    url = f"https://understat.com/league/{slug}/{temporada}"
-    headers = {
+    url_pagina = f"https://understat.com/league/{slug}/{temporada}"
+    url_ajax = f"https://understat.com/getLeagueData/{slug}/{temporada}"
+
+    headers_base = {
         "User-Agent": (
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
             "AppleWebKit/537.36 (KHTML, like Gecko) "
-            "Chrome/128.0.0.0 Safari/537.36"
+            "Chrome/131.0.0.0 Safari/537.36"
         ),
         "Accept-Language": "en-US,en;q=0.9",
     }
 
+    teams_data: dict[str, Any] | None = None
+
+    # 1. Intento principal: endpoint AJAX JSON directo de Understat
     try:
-        resp = requests.get(url, headers=headers, timeout=20)
-        if not resp.ok:
-            print(f"  [Understat] {codigo_liga}: HTTP {resp.status_code}, usando fallback de goles.")
-            return None
-
-        match = re.search(r"teamsData\s*=\s*JSON\.parse\('([^']+)'\)", resp.text)
-        if not match:
-            print(f"  [Understat] {codigo_liga}: formato no reconocido, usando fallback de goles.")
-            return None
-
-        json_decodificado = match.group(1).encode("utf-8").decode("unicode_escape")
-        teams_data = json.loads(json_decodificado)
+        headers_ajax = {
+            **headers_base,
+            "Accept": "application/json, text/javascript, */*; q=0.01",
+            "X-Requested-With": "XMLHttpRequest",
+            "Referer": url_pagina,
+        }
+        resp_ajax = requests.get(url_ajax, headers=headers_ajax, timeout=20)
+        if resp_ajax.ok:
+            data_json = resp_ajax.json()
+            if isinstance(data_json, dict) and isinstance(data_json.get("teams"), dict):
+                teams_data = data_json["teams"]
+        else:
+            print(f"  [Understat] {codigo_liga} AJAX HTTP {resp_ajax.status_code}")
     except Exception as exc:
-        print(f"  [Understat] {codigo_liga}: error ({exc}), usando fallback de goles.")
-        return None
+        print(f"  [Understat] {codigo_liga} AJAX error: {exc}")
+
+    # 2. Respaldo: HTML clásico con regex flexible (comillas simples o dobles)
+    if not teams_data:
+        try:
+            resp = requests.get(url_pagina, headers=headers_base, timeout=20)
+            if not resp.ok:
+                print(f"  [Understat] {codigo_liga}: HTML HTTP {resp.status_code}, usando fallback.")
+                return None
+
+            match = re.search(r"teamsData\s*=\s*JSON\.parse\(\s*(['\"])(.+?)\1\s*\)", resp.text)
+            if match:
+                json_decodificado = match.group(2).encode("utf-8").decode("unicode_escape")
+                teams_data = json.loads(json_decodificado)
+            else:
+                titulo = re.search(r"<title[^>]*>(.*?)</title>", resp.text, re.IGNORECASE | re.DOTALL)
+                titulo_txt = titulo.group(1).strip() if titulo else "sin title"
+                muestra = re.sub(r"\s+", " ", resp.text[:160]).strip()
+                print(
+                    f"  [Understat] {codigo_liga}: formato no reconocido "
+                    f"(title='{titulo_txt}', inicio='{muestra}'). Usando fallback."
+                )
+                return None
+        except Exception as exc:
+            print(f"  [Understat] {codigo_liga}: error HTML ({exc}), usando fallback.")
+            return None
 
     equipos: dict[str, dict[str, float]] = {}
     total_pj_local = 0
@@ -307,7 +337,6 @@ def obtener_stats_understat(codigo_liga: str) -> dict[str, Any] | None:
         "media_visitante": max(total_xg_vis / total_pj_local, 0.4),
         "equipos": equipos,
     }
-
 
 def buscar_equipo_understat(
     equipos_understat: dict[str, dict[str, float]],
