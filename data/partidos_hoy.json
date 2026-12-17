@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-17T07:02:06Z",
+  "actualizado_utc": "2026-12-17T14:28:33Z",
   "cuotas_minimas": {
     "over_1_5": 1.4,
     "over_2_5": 1.7,
@@ -35,11 +35,11 @@
     }
   },
   "resumen": {
-    "total_partidos": 69,
-    "total_con_csv": 69,
+    "total_partidos": 68,
+    "total_con_csv": 68,
     "total_fuego": 15,
     "total_chicha": 27,
-    "total_trampa": 19,
+    "total_trampa": 18,
     "total_cerrojo": 8
   },
   "partidos": [
@@ -61,7 +61,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.9357,
+          "prob": 0.9356,
           "prob_pct": 93.6,
           "cuota_justa": 1.07,
           "cuota_value": 1.12,
@@ -72,7 +72,7 @@
         },
         "over_2_5": {
           "prob": 0.8075,
-          "prob_pct": 80.8,
+          "prob_pct": 80.7,
           "cuota_justa": 1.24,
           "cuota_value": 1.3,
           "cuota_minima": 1.7,
@@ -81,7 +81,7 @@
           "es_chiquicuota": true
         },
         "over_3_5": {
-          "prob": 0.6299,
+          "prob": 0.6298,
           "prob_pct": 63.0,
           "cuota_justa": 1.59,
           "cuota_value": 1.67,
@@ -122,7 +122,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.7274,
+          "prob": 0.7273,
           "prob_pct": 72.7,
           "cuota_justa": 1.37,
           "cuota_value": 1.44,
@@ -185,7 +185,7 @@
         "over_3_5": {
           "prob": 0.5038,
           "prob_pct": 50.4,
-          "cuota_justa": 1.98,
+          "cuota_justa": 1.99,
           "cuota_value": 2.08,
           "cuota_minima": 2.2,
           "cuota_objetivo": 2.2,
@@ -234,7 +234,7 @@
           "es_chiquicuota": true
         },
         "over_3_5": {
-          "prob": 0.4645,
+          "prob": 0.4644,
           "prob_pct": 46.4,
           "cuota_justa": 2.15,
           "cuota_value": 2.26,
@@ -287,7 +287,7 @@
         "over_3_5": {
           "prob": 0.464,
           "prob_pct": 46.4,
-          "cuota_justa": 2.15,
+          "cuota_justa": 2.16,
           "cuota_value": 2.26,
           "cuota_minima": 2.2,
           "cuota_objetivo": 2.26,
@@ -479,7 +479,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6513,
+          "prob": 0.6512,
           "prob_pct": 65.1,
           "cuota_justa": 1.54,
           "cuota_value": 1.61,
@@ -489,8 +489,8 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.4315,
-          "prob_pct": 43.2,
+          "prob": 0.4314,
+          "prob_pct": 43.1,
           "cuota_justa": 2.32,
           "cuota_value": 2.43,
           "cuota_minima": 2.2,
@@ -633,7 +633,7 @@
         },
         "over_2_5": {
           "prob": 0.6365,
-          "prob_pct": 63.7,
+          "prob_pct": 63.6,
           "cuota_justa": 1.57,
           "cuota_value": 1.65,
           "cuota_minima": 1.7,
@@ -897,12 +897,12 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3812,
+          "prob": 0.3811,
           "prob_pct": 38.1,
           "cuota_justa": 2.62,
-          "cuota_value": 2.75,
+          "cuota_value": 2.76,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 2.75,
+          "cuota_objetivo": 2.76,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -1081,7 +1081,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8252,
+          "prob": 0.8251,
           "prob_pct": 82.5,
           "cuota_justa": 1.21,
           "cuota_value": 1.27,
@@ -1235,7 +1235,7 @@
       "mercados": {
         "over_1_5": {
           "prob": 0.8195,
-          "prob_pct": 81.9,
+          "prob_pct": 82.0,
           "cuota_justa": 1.22,
           "cuota_value": 1.28,
           "cuota_minima": 1.4,
@@ -1295,7 +1295,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5838,
+          "prob": 0.5837,
           "prob_pct": 58.4,
           "cuota_justa": 1.71,
           "cuota_value": 1.8,
@@ -1356,7 +1356,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3576,
+          "prob": 0.3575,
           "prob_pct": 35.8,
           "cuota_justa": 2.8,
           "cuota_value": 2.94,
@@ -1397,7 +1397,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5751,
+          "prob": 0.5752,
           "prob_pct": 57.5,
           "cuota_justa": 1.74,
           "cuota_value": 1.83,
@@ -1407,7 +1407,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3511,
+          "prob": 0.3512,
           "prob_pct": 35.1,
           "cuota_justa": 2.85,
           "cuota_value": 2.99,
@@ -1540,7 +1540,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7909,
+          "prob": 0.7908,
           "prob_pct": 79.1,
           "cuota_justa": 1.26,
           "cuota_value": 1.33,
@@ -1550,7 +1550,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5466,
+          "prob": 0.5465,
           "prob_pct": 54.7,
           "cuota_justa": 1.83,
           "cuota_value": 1.92,
@@ -1662,7 +1662,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3185,
+          "prob": 0.3186,
           "prob_pct": 31.9,
           "cuota_justa": 3.14,
           "cuota_value": 3.3,
@@ -1713,7 +1713,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3171,
+          "prob": 0.317,
           "prob_pct": 31.7,
           "cuota_justa": 3.15,
           "cuota_value": 3.31,
@@ -1907,7 +1907,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5232,
+          "prob": 0.5233,
           "prob_pct": 52.3,
           "cuota_justa": 1.91,
           "cuota_value": 2.01,
@@ -1920,9 +1920,9 @@
           "prob": 0.3013,
           "prob_pct": 30.1,
           "cuota_justa": 3.32,
-          "cuota_value": 3.49,
+          "cuota_value": 3.48,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 3.49,
+          "cuota_objetivo": 3.48,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -1942,7 +1942,7 @@
       "visitante": "Coventry City",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.88,
+        "local": 1.87,
         "visitante": 0.89,
         "total": 2.76
       },
@@ -2111,7 +2111,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5147,
+          "prob": 0.5148,
           "prob_pct": 51.5,
           "cuota_justa": 1.94,
           "cuota_value": 2.04,
@@ -2122,7 +2122,7 @@
         },
         "over_3_5": {
           "prob": 0.2935,
-          "prob_pct": 29.3,
+          "prob_pct": 29.4,
           "cuota_justa": 3.41,
           "cuota_value": 3.58,
           "cuota_minima": 2.2,
@@ -2264,7 +2264,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4945,
+          "prob": 0.4946,
           "prob_pct": 49.5,
           "cuota_justa": 2.02,
           "cuota_value": 2.12,
@@ -2306,7 +2306,7 @@
       "mercados": {
         "over_1_5": {
           "prob": 0.7525,
-          "prob_pct": 75.2,
+          "prob_pct": 75.3,
           "cuota_justa": 1.33,
           "cuota_value": 1.4,
           "cuota_minima": 1.4,
@@ -2325,7 +2325,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2722,
+          "prob": 0.2723,
           "prob_pct": 27.2,
           "cuota_justa": 3.67,
           "cuota_value": 3.86,
@@ -2580,7 +2580,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2522,
+          "prob": 0.2523,
           "prob_pct": 25.2,
           "cuota_justa": 3.96,
           "cuota_value": 4.16,
@@ -2672,7 +2672,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4634,
+          "prob": 0.4635,
           "prob_pct": 46.3,
           "cuota_justa": 2.16,
           "cuota_value": 2.27,
@@ -2685,9 +2685,9 @@
           "prob": 0.2485,
           "prob_pct": 24.9,
           "cuota_justa": 4.02,
-          "cuota_value": 4.23,
+          "cuota_value": 4.22,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 4.23,
+          "cuota_objetivo": 4.22,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -2825,7 +2825,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4604,
+          "prob": 0.4605,
           "prob_pct": 46.0,
           "cuota_justa": 2.17,
           "cuota_value": 2.28,
@@ -2837,7 +2837,7 @@
         "over_3_5": {
           "prob": 0.246,
           "prob_pct": 24.6,
-          "cuota_justa": 4.07,
+          "cuota_justa": 4.06,
           "cuota_value": 4.27,
           "cuota_minima": 2.2,
           "cuota_objetivo": 4.27,
@@ -2876,7 +2876,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4539,
+          "prob": 0.454,
           "prob_pct": 45.4,
           "cuota_justa": 2.2,
           "cuota_value": 2.31,
@@ -2886,12 +2886,12 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2405,
+          "prob": 0.2406,
           "prob_pct": 24.1,
           "cuota_justa": 4.16,
-          "cuota_value": 4.37,
+          "cuota_value": 4.36,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 4.37,
+          "cuota_objetivo": 4.36,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -2927,7 +2927,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4459,
+          "prob": 0.446,
           "prob_pct": 44.6,
           "cuota_justa": 2.24,
           "cuota_value": 2.35,
@@ -2937,7 +2937,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2339,
+          "prob": 0.234,
           "prob_pct": 23.4,
           "cuota_justa": 4.27,
           "cuota_value": 4.49,
@@ -2949,6 +2949,57 @@
       },
       "nivel": "trampa",
       "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
+    },
+    {
+      "id": 560694,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-20T14:00:00Z",
+      "estado": "TIMED",
+      "local": "Nottingham",
+      "visitante": "Everton",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.42,
+        "visitante": 1.03,
+        "total": 2.45
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7164,
+          "prob_pct": 71.6,
+          "cuota_justa": 1.4,
+          "cuota_value": 1.47,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.47,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4435,
+          "prob_pct": 44.4,
+          "cuota_justa": 2.25,
+          "cuota_value": 2.37,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.37,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.232,
+          "prob_pct": 23.2,
+          "cuota_justa": 4.31,
+          "cuota_value": 4.53,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 4.53,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
     },
     {
       "id": 562017,
@@ -2968,7 +3019,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7165,
+          "prob": 0.7166,
           "prob_pct": 71.7,
           "cuota_justa": 1.4,
           "cuota_value": 1.47,
@@ -2989,57 +3040,6 @@
         },
         "over_3_5": {
           "prob": 0.2318,
-          "prob_pct": 23.2,
-          "cuota_justa": 4.31,
-          "cuota_value": 4.53,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 4.53,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "trampa",
-      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
-    },
-    {
-      "id": 560694,
-      "liga": {
-        "codigo": "PL",
-        "nombre": "Premier League"
-      },
-      "fecha_utc": "2026-12-20T14:00:00Z",
-      "estado": "TIMED",
-      "local": "Nottingham",
-      "visitante": "Everton",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.42,
-        "visitante": 1.03,
-        "total": 2.45
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7163,
-          "prob_pct": 71.6,
-          "cuota_justa": 1.4,
-          "cuota_value": 1.47,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.47,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.4435,
-          "prob_pct": 44.3,
-          "cuota_justa": 2.25,
-          "cuota_value": 2.37,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 2.37,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.2319,
           "prob_pct": 23.2,
           "cuota_justa": 4.31,
           "cuota_value": 4.53,
@@ -3104,57 +3104,6 @@
       "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
     },
     {
-      "id": 564789,
-      "liga": {
-        "codigo": "PD",
-        "nombre": "LaLiga EA Sports"
-      },
-      "fecha_utc": "2026-12-20T17:30:00Z",
-      "estado": "TIMED",
-      "local": "Getafe",
-      "visitante": "Levante",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.21,
-        "visitante": 1.12,
-        "total": 2.33
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.6902,
-          "prob_pct": 69.0,
-          "cuota_justa": 1.45,
-          "cuota_value": 1.52,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.52,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.4115,
-          "prob_pct": 41.2,
-          "cuota_justa": 2.43,
-          "cuota_value": 2.55,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 2.55,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.2065,
-          "prob_pct": 20.6,
-          "cuota_justa": 4.84,
-          "cuota_value": 5.09,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 5.09,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "trampa",
-      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
-    },
-    {
       "id": 560700,
       "liga": {
         "codigo": "PL",
@@ -3172,7 +3121,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6804,
+          "prob": 0.6805,
           "prob_pct": 68.0,
           "cuota_justa": 1.47,
           "cuota_value": 1.54,
@@ -3192,7 +3141,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.1981,
+          "prob": 0.1982,
           "prob_pct": 19.8,
           "cuota_justa": 5.05,
           "cuota_value": 5.3,
@@ -3223,7 +3172,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6758,
+          "prob": 0.6759,
           "prob_pct": 67.6,
           "cuota_justa": 1.48,
           "cuota_value": 1.55,
@@ -3233,7 +3182,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.3958,
+          "prob": 0.3959,
           "prob_pct": 39.6,
           "cuota_justa": 2.53,
           "cuota_value": 2.65,
@@ -3244,7 +3193,7 @@
         },
         "over_3_5": {
           "prob": 0.1945,
-          "prob_pct": 19.4,
+          "prob_pct": 19.5,
           "cuota_justa": 5.14,
           "cuota_value": 5.4,
           "cuota_minima": 2.2,
@@ -3335,7 +3284,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.3761,
+          "prob": 0.3762,
           "prob_pct": 37.6,
           "cuota_justa": 2.66,
           "cuota_value": 2.79,
@@ -3376,7 +3325,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6413,
+          "prob": 0.6414,
           "prob_pct": 64.1,
           "cuota_justa": 1.56,
           "cuota_value": 1.64,
@@ -3386,7 +3335,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.3569,
+          "prob": 0.357,
           "prob_pct": 35.7,
           "cuota_justa": 2.8,
           "cuota_value": 2.94,
@@ -3398,10 +3347,10 @@
         "over_3_5": {
           "prob": 0.166,
           "prob_pct": 16.6,
-          "cuota_justa": 6.03,
-          "cuota_value": 6.33,
+          "cuota_justa": 6.02,
+          "cuota_value": 6.32,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 6.33,
+          "cuota_objetivo": 6.32,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -3427,7 +3376,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6328,
+          "prob": 0.6329,
           "prob_pct": 63.3,
           "cuota_justa": 1.58,
           "cuota_value": 1.66,
@@ -3437,7 +3386,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.3479,
+          "prob": 0.348,
           "prob_pct": 34.8,
           "cuota_justa": 2.87,
           "cuota_value": 3.02,
@@ -3447,7 +3396,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.1596,
+          "prob": 0.1597,
           "prob_pct": 16.0,
           "cuota_justa": 6.26,
           "cuota_value": 6.58,
@@ -3529,7 +3478,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6084,
+          "prob": 0.6085,
           "prob_pct": 60.8,
           "cuota_justa": 1.64,
           "cuota_value": 1.73,
@@ -3541,7 +3490,7 @@
         "over_2_5": {
           "prob": 0.3231,
           "prob_pct": 32.3,
-          "cuota_justa": 3.1,
+          "cuota_justa": 3.09,
           "cuota_value": 3.25,
           "cuota_minima": 1.7,
           "cuota_objetivo": 3.25,
