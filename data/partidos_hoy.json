@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-16T21:03:08Z",
+  "actualizado_utc": "2026-12-17T07:02:06Z",
   "cuotas_minimas": {
     "over_1_5": 1.4,
     "over_2_5": 1.7,
@@ -71,7 +71,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.8077,
+          "prob": 0.8075,
           "prob_pct": 80.8,
           "cuota_justa": 1.24,
           "cuota_value": 1.3,
@@ -81,7 +81,7 @@
           "es_chiquicuota": true
         },
         "over_3_5": {
-          "prob": 0.6301,
+          "prob": 0.6299,
           "prob_pct": 63.0,
           "cuota_justa": 1.59,
           "cuota_value": 1.67,
@@ -112,7 +112,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8997,
+          "prob": 0.8996,
           "prob_pct": 90.0,
           "cuota_justa": 1.11,
           "cuota_value": 1.17,
@@ -122,7 +122,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.7275,
+          "prob": 0.7274,
           "prob_pct": 72.7,
           "cuota_justa": 1.37,
           "cuota_value": 1.44,
@@ -132,7 +132,7 @@
           "es_chiquicuota": true
         },
         "over_3_5": {
-          "prob": 0.5219,
+          "prob": 0.5218,
           "prob_pct": 52.2,
           "cuota_justa": 1.92,
           "cuota_value": 2.01,
@@ -173,7 +173,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.713,
+          "prob": 0.7129,
           "prob_pct": 71.3,
           "cuota_justa": 1.4,
           "cuota_value": 1.47,
@@ -183,7 +183,7 @@
           "es_chiquicuota": true
         },
         "over_3_5": {
-          "prob": 0.5039,
+          "prob": 0.5038,
           "prob_pct": 50.4,
           "cuota_justa": 1.98,
           "cuota_value": 2.08,
@@ -259,13 +259,13 @@
       "visitante": "Inter",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.23,
+        "local": 1.24,
         "visitante": 2.27,
         "total": 3.5
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8738,
+          "prob": 0.8737,
           "prob_pct": 87.4,
           "cuota_justa": 1.14,
           "cuota_value": 1.2,
@@ -275,7 +275,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6798,
+          "prob": 0.6797,
           "prob_pct": 68.0,
           "cuota_justa": 1.47,
           "cuota_value": 1.54,
@@ -285,7 +285,7 @@
           "es_chiquicuota": true
         },
         "over_3_5": {
-          "prob": 0.4642,
+          "prob": 0.464,
           "prob_pct": 46.4,
           "cuota_justa": 2.15,
           "cuota_value": 2.26,
@@ -469,7 +469,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8587,
+          "prob": 0.8586,
           "prob_pct": 85.9,
           "cuota_justa": 1.16,
           "cuota_value": 1.22,
@@ -489,7 +489,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.4316,
+          "prob": 0.4315,
           "prob_pct": 43.2,
           "cuota_justa": 2.32,
           "cuota_value": 2.43,
@@ -591,7 +591,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.4191,
+          "prob": 0.419,
           "prob_pct": 41.9,
           "cuota_justa": 2.39,
           "cuota_value": 2.51,
@@ -821,7 +821,7 @@
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
         "local": 2.01,
-        "visitante": 1.12,
+        "visitante": 1.13,
         "total": 3.14
       },
       "mercados": {
@@ -846,7 +846,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3836,
+          "prob": 0.3835,
           "prob_pct": 38.4,
           "cuota_justa": 2.61,
           "cuota_value": 2.74,
@@ -887,7 +887,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6047,
+          "prob": 0.6046,
           "prob_pct": 60.5,
           "cuota_justa": 1.65,
           "cuota_value": 1.74,
@@ -903,57 +903,6 @@
           "cuota_value": 2.75,
           "cuota_minima": 2.2,
           "cuota_objetivo": 2.75,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
-    },
-    {
-      "id": 560699,
-      "liga": {
-        "codigo": "PL",
-        "nombre": "Premier League"
-      },
-      "fecha_utc": "2026-12-20T16:30:00Z",
-      "estado": "TIMED",
-      "local": "Arsenal",
-      "visitante": "Man United",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 2.18,
-        "visitante": 0.94,
-        "total": 3.12
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8282,
-          "prob_pct": 82.8,
-          "cuota_justa": 1.21,
-          "cuota_value": 1.27,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.6035,
-          "prob_pct": 60.3,
-          "cuota_justa": 1.66,
-          "cuota_value": 1.74,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.74,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.38,
-          "prob_pct": 38.0,
-          "cuota_justa": 2.63,
-          "cuota_value": 2.76,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.76,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -990,7 +939,7 @@
         },
         "over_2_5": {
           "prob": 0.6025,
-          "prob_pct": 60.2,
+          "prob_pct": 60.3,
           "cuota_justa": 1.66,
           "cuota_value": 1.74,
           "cuota_minima": 1.7,
@@ -999,12 +948,63 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3789,
+          "prob": 0.379,
           "prob_pct": 37.9,
           "cuota_justa": 2.64,
           "cuota_value": 2.77,
           "cuota_minima": 2.2,
           "cuota_objetivo": 2.77,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
+    },
+    {
+      "id": 560699,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-20T16:30:00Z",
+      "estado": "TIMED",
+      "local": "Arsenal",
+      "visitante": "Man United",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 2.18,
+        "visitante": 0.94,
+        "total": 3.12
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.8282,
+          "prob_pct": 82.8,
+          "cuota_justa": 1.21,
+          "cuota_value": 1.27,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": true
+        },
+        "over_2_5": {
+          "prob": 0.6034,
+          "prob_pct": 60.3,
+          "cuota_justa": 1.66,
+          "cuota_value": 1.74,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.74,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.3799,
+          "prob_pct": 38.0,
+          "cuota_justa": 2.63,
+          "cuota_value": 2.76,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 2.76,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -1050,7 +1050,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3736,
+          "prob": 0.3737,
           "prob_pct": 37.4,
           "cuota_justa": 2.68,
           "cuota_value": 2.81,
@@ -1076,8 +1076,8 @@
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
         "local": 1.54,
-        "visitante": 1.55,
-        "total": 3.09
+        "visitante": 1.54,
+        "total": 3.08
       },
       "mercados": {
         "over_1_5": {
@@ -1178,7 +1178,7 @@
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
         "local": 1.1,
-        "visitante": 1.95,
+        "visitante": 1.94,
         "total": 3.05
       },
       "mercados": {
@@ -1254,7 +1254,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3631,
+          "prob": 0.3632,
           "prob_pct": 36.3,
           "cuota_justa": 2.75,
           "cuota_value": 2.89,
@@ -1285,7 +1285,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8148,
+          "prob": 0.8147,
           "prob_pct": 81.5,
           "cuota_justa": 1.23,
           "cuota_value": 1.29,
@@ -1295,7 +1295,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5839,
+          "prob": 0.5838,
           "prob_pct": 58.4,
           "cuota_justa": 1.71,
           "cuota_value": 1.8,
@@ -1305,7 +1305,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3599,
+          "prob": 0.3597,
           "prob_pct": 36.0,
           "cuota_justa": 2.78,
           "cuota_value": 2.92,
@@ -1336,7 +1336,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8142,
+          "prob": 0.8141,
           "prob_pct": 81.4,
           "cuota_justa": 1.23,
           "cuota_value": 1.29,
@@ -1387,7 +1387,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.812,
+          "prob": 0.8121,
           "prob_pct": 81.2,
           "cuota_justa": 1.23,
           "cuota_value": 1.29,
@@ -1397,7 +1397,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.575,
+          "prob": 0.5751,
           "prob_pct": 57.5,
           "cuota_justa": 1.74,
           "cuota_value": 1.83,
@@ -1407,7 +1407,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.351,
+          "prob": 0.3511,
           "prob_pct": 35.1,
           "cuota_justa": 2.85,
           "cuota_value": 2.99,
@@ -1438,7 +1438,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8037,
+          "prob": 0.8036,
           "prob_pct": 80.4,
           "cuota_justa": 1.24,
           "cuota_value": 1.31,
@@ -1448,7 +1448,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5637,
+          "prob": 0.5636,
           "prob_pct": 56.4,
           "cuota_justa": 1.77,
           "cuota_value": 1.86,
@@ -1550,7 +1550,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5467,
+          "prob": 0.5466,
           "prob_pct": 54.7,
           "cuota_justa": 1.83,
           "cuota_value": 1.92,
@@ -1560,7 +1560,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3233,
+          "prob": 0.3232,
           "prob_pct": 32.3,
           "cuota_justa": 3.09,
           "cuota_value": 3.25,
@@ -1754,7 +1754,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5347,
+          "prob": 0.5348,
           "prob_pct": 53.5,
           "cuota_justa": 1.87,
           "cuota_value": 1.96,
@@ -1815,7 +1815,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3107,
+          "prob": 0.3106,
           "prob_pct": 31.1,
           "cuota_justa": 3.22,
           "cuota_value": 3.38,
@@ -1857,7 +1857,7 @@
         },
         "over_2_5": {
           "prob": 0.5295,
-          "prob_pct": 52.9,
+          "prob_pct": 53.0,
           "cuota_justa": 1.89,
           "cuota_value": 1.98,
           "cuota_minima": 1.7,
@@ -2045,7 +2045,7 @@
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
         "local": 1.59,
-        "visitante": 1.15,
+        "visitante": 1.16,
         "total": 2.75
       },
       "mercados": {
@@ -2101,8 +2101,8 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7705,
-          "prob_pct": 77.0,
+          "prob": 0.7706,
+          "prob_pct": 77.1,
           "cuota_justa": 1.3,
           "cuota_value": 1.36,
           "cuota_minima": 1.4,
@@ -2111,7 +2111,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5146,
+          "prob": 0.5147,
           "prob_pct": 51.5,
           "cuota_justa": 1.94,
           "cuota_value": 2.04,
@@ -2121,7 +2121,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2934,
+          "prob": 0.2935,
           "prob_pct": 29.3,
           "cuota_justa": 3.41,
           "cuota_value": 3.58,
@@ -2254,7 +2254,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7558,
+          "prob": 0.7559,
           "prob_pct": 75.6,
           "cuota_justa": 1.32,
           "cuota_value": 1.39,
@@ -2265,7 +2265,7 @@
         },
         "over_2_5": {
           "prob": 0.4945,
-          "prob_pct": 49.4,
+          "prob_pct": 49.5,
           "cuota_justa": 2.02,
           "cuota_value": 2.12,
           "cuota_minima": 1.7,
@@ -2274,7 +2274,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2753,
+          "prob": 0.2754,
           "prob_pct": 27.5,
           "cuota_justa": 3.63,
           "cuota_value": 3.81,
@@ -2366,17 +2366,17 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4873,
+          "prob": 0.4872,
           "prob_pct": 48.7,
           "cuota_justa": 2.05,
-          "cuota_value": 2.15,
+          "cuota_value": 2.16,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.15,
+          "cuota_objetivo": 2.16,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.269,
+          "prob": 0.2689,
           "prob_pct": 26.9,
           "cuota_justa": 3.72,
           "cuota_value": 3.9,
@@ -2519,7 +2519,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4778,
+          "prob": 0.4779,
           "prob_pct": 47.8,
           "cuota_justa": 2.09,
           "cuota_value": 2.2,
@@ -2570,7 +2570,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4678,
+          "prob": 0.4679,
           "prob_pct": 46.8,
           "cuota_justa": 2.14,
           "cuota_value": 2.24,
@@ -2582,7 +2582,7 @@
         "over_3_5": {
           "prob": 0.2522,
           "prob_pct": 25.2,
-          "cuota_justa": 3.97,
+          "cuota_justa": 3.96,
           "cuota_value": 4.16,
           "cuota_minima": 2.2,
           "cuota_objetivo": 4.16,
@@ -2624,9 +2624,9 @@
           "prob": 0.4677,
           "prob_pct": 46.8,
           "cuota_justa": 2.14,
-          "cuota_value": 2.24,
+          "cuota_value": 2.25,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.24,
+          "cuota_objetivo": 2.25,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
@@ -2634,9 +2634,9 @@
           "prob": 0.2521,
           "prob_pct": 25.2,
           "cuota_justa": 3.97,
-          "cuota_value": 4.16,
+          "cuota_value": 4.17,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 4.16,
+          "cuota_objetivo": 4.17,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -2683,7 +2683,7 @@
         },
         "over_3_5": {
           "prob": 0.2485,
-          "prob_pct": 24.8,
+          "prob_pct": 24.9,
           "cuota_justa": 4.02,
           "cuota_value": 4.23,
           "cuota_minima": 2.2,
@@ -2713,7 +2713,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7312,
+          "prob": 0.7313,
           "prob_pct": 73.1,
           "cuota_justa": 1.37,
           "cuota_value": 1.44,
@@ -2725,7 +2725,7 @@
         "over_2_5": {
           "prob": 0.4619,
           "prob_pct": 46.2,
-          "cuota_justa": 2.17,
+          "cuota_justa": 2.16,
           "cuota_value": 2.27,
           "cuota_minima": 1.7,
           "cuota_objetivo": 2.27,
@@ -2735,7 +2735,7 @@
         "over_3_5": {
           "prob": 0.2472,
           "prob_pct": 24.7,
-          "cuota_justa": 4.05,
+          "cuota_justa": 4.04,
           "cuota_value": 4.25,
           "cuota_minima": 2.2,
           "cuota_objetivo": 4.25,
@@ -2887,7 +2887,7 @@
         },
         "over_3_5": {
           "prob": 0.2405,
-          "prob_pct": 24.0,
+          "prob_pct": 24.1,
           "cuota_justa": 4.16,
           "cuota_value": 4.37,
           "cuota_minima": 2.2,
@@ -2917,7 +2917,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7181,
+          "prob": 0.7182,
           "prob_pct": 71.8,
           "cuota_justa": 1.39,
           "cuota_value": 1.46,
@@ -3029,9 +3029,9 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4434,
+          "prob": 0.4435,
           "prob_pct": 44.3,
-          "cuota_justa": 2.26,
+          "cuota_justa": 2.25,
           "cuota_value": 2.37,
           "cuota_minima": 1.7,
           "cuota_objetivo": 2.37,
@@ -3065,7 +3065,7 @@
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
         "local": 1.25,
-        "visitante": 1.08,
+        "visitante": 1.09,
         "total": 2.34
       },
       "mercados": {
@@ -3080,7 +3080,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4135,
+          "prob": 0.4136,
           "prob_pct": 41.4,
           "cuota_justa": 2.42,
           "cuota_value": 2.54,
@@ -3116,12 +3116,12 @@
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
         "local": 1.21,
-        "visitante": 1.11,
+        "visitante": 1.12,
         "total": 2.33
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6901,
+          "prob": 0.6902,
           "prob_pct": 69.0,
           "cuota_justa": 1.45,
           "cuota_value": 1.52,
@@ -3131,8 +3131,8 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4114,
-          "prob_pct": 41.1,
+          "prob": 0.4115,
+          "prob_pct": 41.2,
           "cuota_justa": 2.43,
           "cuota_value": 2.55,
           "cuota_minima": 1.7,
@@ -3141,9 +3141,9 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2064,
+          "prob": 0.2065,
           "prob_pct": 20.6,
-          "cuota_justa": 4.85,
+          "cuota_justa": 4.84,
           "cuota_value": 5.09,
           "cuota_minima": 2.2,
           "cuota_objetivo": 5.09,
@@ -3172,7 +3172,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6803,
+          "prob": 0.6804,
           "prob_pct": 68.0,
           "cuota_justa": 1.47,
           "cuota_value": 1.54,
@@ -3182,7 +3182,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4006,
+          "prob": 0.4007,
           "prob_pct": 40.1,
           "cuota_justa": 2.5,
           "cuota_value": 2.62,
@@ -3223,7 +3223,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6757,
+          "prob": 0.6758,
           "prob_pct": 67.6,
           "cuota_justa": 1.48,
           "cuota_value": 1.55,
@@ -3243,7 +3243,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.1944,
+          "prob": 0.1945,
           "prob_pct": 19.4,
           "cuota_justa": 5.14,
           "cuota_value": 5.4,
@@ -3294,7 +3294,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.194,
+          "prob": 0.1941,
           "prob_pct": 19.4,
           "cuota_justa": 5.15,
           "cuota_value": 5.41,
@@ -3325,7 +3325,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6578,
+          "prob": 0.6579,
           "prob_pct": 65.8,
           "cuota_justa": 1.52,
           "cuota_value": 1.6,
@@ -3335,7 +3335,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.376,
+          "prob": 0.3761,
           "prob_pct": 37.6,
           "cuota_justa": 2.66,
           "cuota_value": 2.79,
@@ -3345,7 +3345,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.1797,
+          "prob": 0.1798,
           "prob_pct": 18.0,
           "cuota_justa": 5.56,
           "cuota_value": 5.84,
@@ -3376,7 +3376,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6412,
+          "prob": 0.6413,
           "prob_pct": 64.1,
           "cuota_justa": 1.56,
           "cuota_value": 1.64,
@@ -3386,7 +3386,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.3568,
+          "prob": 0.3569,
           "prob_pct": 35.7,
           "cuota_justa": 2.8,
           "cuota_value": 2.94,
@@ -3396,7 +3396,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.1659,
+          "prob": 0.166,
           "prob_pct": 16.6,
           "cuota_justa": 6.03,
           "cuota_value": 6.33,
@@ -3437,7 +3437,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.3478,
+          "prob": 0.3479,
           "prob_pct": 34.8,
           "cuota_justa": 2.87,
           "cuota_value": 3.02,
@@ -3449,7 +3449,7 @@
         "over_3_5": {
           "prob": 0.1596,
           "prob_pct": 16.0,
-          "cuota_justa": 6.27,
+          "cuota_justa": 6.26,
           "cuota_value": 6.58,
           "cuota_minima": 2.2,
           "cuota_objetivo": 6.58,
@@ -3478,7 +3478,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6267,
+          "prob": 0.6268,
           "prob_pct": 62.7,
           "cuota_justa": 1.6,
           "cuota_value": 1.68,
@@ -3488,7 +3488,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.342,
+          "prob": 0.3421,
           "prob_pct": 34.2,
           "cuota_justa": 2.92,
           "cuota_value": 3.07,
@@ -3498,7 +3498,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.1555,
+          "prob": 0.1556,
           "prob_pct": 15.6,
           "cuota_justa": 6.43,
           "cuota_value": 6.75,
@@ -3529,7 +3529,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6083,
+          "prob": 0.6084,
           "prob_pct": 60.8,
           "cuota_justa": 1.64,
           "cuota_value": 1.73,
@@ -3539,7 +3539,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.323,
+          "prob": 0.3231,
           "prob_pct": 32.3,
           "cuota_justa": 3.1,
           "cuota_value": 3.25,
@@ -3549,7 +3549,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.1426,
+          "prob": 0.1427,
           "prob_pct": 14.3,
           "cuota_justa": 7.01,
           "cuota_value": 7.36,
