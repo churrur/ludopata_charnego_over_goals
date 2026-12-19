@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-19T13:22:30Z",
+  "actualizado_utc": "2026-12-19T17:02:57Z",
   "cuotas_minimas": {
     "over_1_5": 1.4,
     "over_2_5": 1.7,
@@ -35,12 +35,12 @@
     }
   },
   "resumen": {
-    "total_partidos": 60,
-    "total_con_csv": 60,
-    "total_fuego": 12,
-    "total_chicha": 22,
-    "total_trampa": 18,
-    "total_cerrojo": 8
+    "total_partidos": 58,
+    "total_con_csv": 58,
+    "total_fuego": 10,
+    "total_chicha": 20,
+    "total_trampa": 23,
+    "total_cerrojo": 5
   },
   "partidos": [
     {
@@ -71,7 +71,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.8069,
+          "prob": 0.8068,
           "prob_pct": 80.7,
           "cuota_justa": 1.24,
           "cuota_value": 1.3,
@@ -108,11 +108,11 @@
       "xg": {
         "local": 1.83,
         "visitante": 1.94,
-        "total": 3.78
+        "total": 3.77
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8995,
+          "prob": 0.8994,
           "prob_pct": 89.9,
           "cuota_justa": 1.11,
           "cuota_value": 1.17,
@@ -122,7 +122,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.7271,
+          "prob": 0.727,
           "prob_pct": 72.7,
           "cuota_justa": 1.38,
           "cuota_value": 1.44,
@@ -146,47 +146,47 @@
       "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
     },
     {
-      "id": 565896,
+      "id": 562033,
       "liga": {
-        "codigo": "BL1",
-        "nombre": "Bundesliga"
+        "codigo": "ELC",
+        "nombre": "Championship"
       },
-      "fecha_utc": "2026-12-19T14:30:00Z",
-      "estado": "TIMED",
-      "local": "Leverkusen",
-      "visitante": "Frankfurt",
+      "fecha_utc": "2026-12-26T15:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "Cardiff",
+      "visitante": "Millwall",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 2.41,
-        "visitante": 1.28,
-        "total": 3.69
+        "local": 2.09,
+        "visitante": 1.5,
+        "total": 3.59
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8913,
-          "prob_pct": 89.1,
-          "cuota_justa": 1.12,
-          "cuota_value": 1.18,
+          "prob": 0.8825,
+          "prob_pct": 88.2,
+          "cuota_justa": 1.13,
+          "cuota_value": 1.19,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.7127,
-          "prob_pct": 71.3,
-          "cuota_justa": 1.4,
-          "cuota_value": 1.47,
+          "prob": 0.6948,
+          "prob_pct": 69.5,
+          "cuota_justa": 1.44,
+          "cuota_value": 1.51,
           "cuota_minima": 1.7,
           "cuota_objetivo": 1.7,
           "capada_por_minimo": true,
           "es_chiquicuota": true
         },
         "over_3_5": {
-          "prob": 0.5035,
-          "prob_pct": 50.4,
-          "cuota_justa": 1.99,
-          "cuota_value": 2.09,
+          "prob": 0.4818,
+          "prob_pct": 48.2,
+          "cuota_justa": 2.08,
+          "cuota_value": 2.18,
           "cuota_minima": 2.2,
           "cuota_objetivo": 2.2,
           "capada_por_minimo": true,
@@ -194,58 +194,7 @@
         }
       },
       "nivel": "fuego",
-      "veredicto": "Festival de chicharros: aquí se reparten goles como churros en la rambla"
-    },
-    {
-      "id": 565895,
-      "liga": {
-        "codigo": "BL1",
-        "nombre": "Bundesliga"
-      },
-      "fecha_utc": "2026-12-19T14:30:00Z",
-      "estado": "TIMED",
-      "local": "Elversberg",
-      "visitante": "HSV",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 2.05,
-        "visitante": 1.43,
-        "total": 3.48
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8716,
-          "prob_pct": 87.2,
-          "cuota_justa": 1.15,
-          "cuota_value": 1.2,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.6749,
-          "prob_pct": 67.5,
-          "cuota_justa": 1.48,
-          "cuota_value": 1.56,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_3_5": {
-          "prob": 0.4584,
-          "prob_pct": 45.8,
-          "cuota_justa": 2.18,
-          "cuota_value": 2.29,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.29,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
+      "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
     },
     {
       "id": 565897,
@@ -299,57 +248,6 @@
       "veredicto": "Más abierto que el portal de mi bloque: lluvia de chicharros asegurada"
     },
     {
-      "id": 565901,
-      "liga": {
-        "codigo": "BL1",
-        "nombre": "Bundesliga"
-      },
-      "fecha_utc": "2026-12-19T14:30:00Z",
-      "estado": "TIMED",
-      "local": "Augsburg",
-      "visitante": "SC Paderborn",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 2.13,
-        "visitante": 1.26,
-        "total": 3.39
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8619,
-          "prob_pct": 86.2,
-          "cuota_justa": 1.16,
-          "cuota_value": 1.22,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.6582,
-          "prob_pct": 65.8,
-          "cuota_justa": 1.52,
-          "cuota_value": 1.6,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.7,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.4393,
-          "prob_pct": 43.9,
-          "cuota_justa": 2.28,
-          "cuota_value": 2.39,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.39,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "fuego",
-      "veredicto": "Esto es puro rock & roll de extrarradio, los porteros ni la huelen"
-    },
-    {
       "id": 560701,
       "liga": {
         "codigo": "PL",
@@ -369,7 +267,7 @@
         "over_1_5": {
           "prob": 0.8584,
           "prob_pct": 85.8,
-          "cuota_justa": 1.16,
+          "cuota_justa": 1.17,
           "cuota_value": 1.22,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
@@ -428,7 +326,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6415,
+          "prob": 0.6416,
           "prob_pct": 64.2,
           "cuota_justa": 1.56,
           "cuota_value": 1.64,
@@ -581,7 +479,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6164,
+          "prob": 0.6163,
           "prob_pct": 61.6,
           "cuota_justa": 1.62,
           "cuota_value": 1.7,
@@ -592,7 +490,7 @@
         },
         "over_3_5": {
           "prob": 0.3935,
-          "prob_pct": 39.4,
+          "prob_pct": 39.3,
           "cuota_justa": 2.54,
           "cuota_value": 2.67,
           "cuota_minima": 2.2,
@@ -645,9 +543,9 @@
           "prob": 0.3882,
           "prob_pct": 38.8,
           "cuota_justa": 2.58,
-          "cuota_value": 2.71,
+          "cuota_value": 2.7,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 2.71,
+          "cuota_objetivo": 2.7,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -734,7 +632,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6032,
+          "prob": 0.6031,
           "prob_pct": 60.3,
           "cuota_justa": 1.66,
           "cuota_value": 1.74,
@@ -756,57 +654,6 @@
       },
       "nivel": "chicha",
       "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
-    },
-    {
-      "id": 565899,
-      "liga": {
-        "codigo": "BL1",
-        "nombre": "Bundesliga"
-      },
-      "fecha_utc": "2026-12-19T14:30:00Z",
-      "estado": "TIMED",
-      "local": "Mainz",
-      "visitante": "1. FC Köln",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.55,
-        "visitante": 1.54,
-        "total": 3.09
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8265,
-          "prob_pct": 82.6,
-          "cuota_justa": 1.21,
-          "cuota_value": 1.27,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.5976,
-          "prob_pct": 59.8,
-          "cuota_justa": 1.67,
-          "cuota_value": 1.76,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.76,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3739,
-          "prob_pct": 37.4,
-          "cuota_justa": 2.67,
-          "cuota_value": 2.81,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.81,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
     },
     {
       "id": 558483,
@@ -836,7 +683,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.5955,
+          "prob": 0.5954,
           "prob_pct": 59.5,
           "cuota_justa": 1.68,
           "cuota_value": 1.76,
@@ -877,7 +724,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8229,
+          "prob": 0.823,
           "prob_pct": 82.3,
           "cuota_justa": 1.22,
           "cuota_value": 1.28,
@@ -887,7 +734,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.5921,
+          "prob": 0.5922,
           "prob_pct": 59.2,
           "cuota_justa": 1.69,
           "cuota_value": 1.77,
@@ -911,57 +758,6 @@
       "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
     },
     {
-      "id": 558800,
-      "liga": {
-        "codigo": "DED",
-        "nombre": "Eredivisie"
-      },
-      "fecha_utc": "2026-12-19T15:30:00Z",
-      "estado": "TIMED",
-      "local": "Excelsior",
-      "visitante": "AZ",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.11,
-        "visitante": 1.94,
-        "total": 3.05
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.8193,
-          "prob_pct": 81.9,
-          "cuota_justa": 1.22,
-          "cuota_value": 1.28,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": true
-        },
-        "over_2_5": {
-          "prob": 0.5878,
-          "prob_pct": 58.8,
-          "cuota_justa": 1.7,
-          "cuota_value": 1.79,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 1.79,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3639,
-          "prob_pct": 36.4,
-          "cuota_justa": 2.75,
-          "cuota_value": 2.89,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 2.89,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
-    },
-    {
       "id": 565900,
       "liga": {
         "codigo": "BL1",
@@ -979,7 +775,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8196,
+          "prob": 0.8197,
           "prob_pct": 82.0,
           "cuota_justa": 1.22,
           "cuota_value": 1.28,
@@ -1040,9 +836,9 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5831,
+          "prob": 0.583,
           "prob_pct": 58.3,
-          "cuota_justa": 1.71,
+          "cuota_justa": 1.72,
           "cuota_value": 1.8,
           "cuota_minima": 1.7,
           "cuota_objetivo": 1.8,
@@ -1050,9 +846,9 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3591,
+          "prob": 0.359,
           "prob_pct": 35.9,
-          "cuota_justa": 2.78,
+          "cuota_justa": 2.79,
           "cuota_value": 2.92,
           "cuota_minima": 2.2,
           "cuota_objetivo": 2.92,
@@ -1152,7 +948,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3515,
+          "prob": 0.3516,
           "prob_pct": 35.2,
           "cuota_justa": 2.84,
           "cuota_value": 2.99,
@@ -1166,49 +962,49 @@
       "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
     },
     {
-      "id": 562020,
+      "id": 562029,
       "liga": {
         "codigo": "ELC",
         "nombre": "Championship"
       },
-      "fecha_utc": "2026-12-19T15:00:00Z",
+      "fecha_utc": "2026-12-26T15:00:00Z",
       "estado": "SCHEDULED",
-      "local": "Southampton",
-      "visitante": "Blackburn",
+      "local": "West Ham",
+      "visitante": "Norwich",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.91,
-        "visitante": 1.0,
-        "total": 2.92
+        "local": 1.66,
+        "visitante": 1.32,
+        "total": 2.98
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7997,
-          "prob_pct": 80.0,
-          "cuota_justa": 1.25,
-          "cuota_value": 1.31,
+          "prob": 0.8097,
+          "prob_pct": 81.0,
+          "cuota_justa": 1.23,
+          "cuota_value": 1.3,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
           "capada_por_minimo": true,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5582,
-          "prob_pct": 55.8,
-          "cuota_justa": 1.79,
-          "cuota_value": 1.88,
+          "prob": 0.5718,
+          "prob_pct": 57.2,
+          "cuota_justa": 1.75,
+          "cuota_value": 1.84,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 1.88,
+          "cuota_objetivo": 1.84,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3344,
-          "prob_pct": 33.4,
-          "cuota_justa": 2.99,
-          "cuota_value": 3.14,
+          "prob": 0.3477,
+          "prob_pct": 34.8,
+          "cuota_justa": 2.88,
+          "cuota_value": 3.02,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 3.14,
+          "cuota_objetivo": 3.02,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -1234,7 +1030,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7906,
+          "prob": 0.7905,
           "prob_pct": 79.1,
           "cuota_justa": 1.26,
           "cuota_value": 1.33,
@@ -1254,7 +1050,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3228,
+          "prob": 0.3227,
           "prob_pct": 32.3,
           "cuota_justa": 3.1,
           "cuota_value": 3.25,
@@ -1370,6 +1166,57 @@
       "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
     },
     {
+      "id": 560711,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-26T15:00:00Z",
+      "estado": "TIMED",
+      "local": "Ipswich Town",
+      "visitante": "Brentford",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.21,
+        "visitante": 1.62,
+        "total": 2.83
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7872,
+          "prob_pct": 78.7,
+          "cuota_justa": 1.27,
+          "cuota_value": 1.33,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.5384,
+          "prob_pct": 53.8,
+          "cuota_justa": 1.86,
+          "cuota_value": 1.95,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.95,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.3154,
+          "prob_pct": 31.5,
+          "cuota_justa": 3.17,
+          "cuota_value": 3.33,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.33,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
+    },
+    {
       "id": 560697,
       "liga": {
         "codigo": "PL",
@@ -1472,6 +1319,57 @@
       "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
     },
     {
+      "id": 562030,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-26T15:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "Wolverhampton",
+      "visitante": "Swansea",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.83,
+        "visitante": 0.97,
+        "total": 2.8
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.78,
+          "prob_pct": 78.0,
+          "cuota_justa": 1.28,
+          "cuota_value": 1.35,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": true,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.5294,
+          "prob_pct": 52.9,
+          "cuota_justa": 1.89,
+          "cuota_value": 1.98,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 1.98,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.307,
+          "prob_pct": 30.7,
+          "cuota_justa": 3.26,
+          "cuota_value": 3.42,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.42,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "chicha",
+      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
+    },
+    {
       "id": 564788,
       "liga": {
         "codigo": "PD",
@@ -1499,7 +1397,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5233,
+          "prob": 0.5234,
           "prob_pct": 52.3,
           "cuota_justa": 1.91,
           "cuota_value": 2.01,
@@ -1521,57 +1419,6 @@
       },
       "nivel": "chicha",
       "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
-    },
-    {
-      "id": 560698,
-      "liga": {
-        "codigo": "PL",
-        "nombre": "Premier League"
-      },
-      "fecha_utc": "2026-12-19T15:00:00Z",
-      "estado": "TIMED",
-      "local": "Bournemouth",
-      "visitante": "Coventry City",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.87,
-        "visitante": 0.89,
-        "total": 2.76
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7743,
-          "prob_pct": 77.4,
-          "cuota_justa": 1.29,
-          "cuota_value": 1.36,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.522,
-          "prob_pct": 52.2,
-          "cuota_justa": 1.92,
-          "cuota_value": 2.01,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 2.01,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.3001,
-          "prob_pct": 30.0,
-          "cuota_justa": 3.33,
-          "cuota_value": 3.5,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 3.5,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Tiene chicha de la buena, pero no entres a ciegas sin mirar valor"
     },
     {
       "id": 564796,
@@ -1703,7 +1550,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5151,
+          "prob": 0.5152,
           "prob_pct": 51.5,
           "cuota_justa": 1.94,
           "cuota_value": 2.04,
@@ -1713,7 +1560,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2938,
+          "prob": 0.2939,
           "prob_pct": 29.4,
           "cuota_justa": 3.4,
           "cuota_value": 3.57,
@@ -1727,77 +1574,26 @@
       "veredicto": "Huele a goles, compara cuota antes de palmar la paga"
     },
     {
-      "id": 560696,
+      "id": 562031,
       "liga": {
-        "codigo": "PL",
-        "nombre": "Premier League"
+        "codigo": "ELC",
+        "nombre": "Championship"
       },
-      "fecha_utc": "2026-12-19T15:00:00Z",
-      "estado": "TIMED",
-      "local": "Man City",
-      "visitante": "Hull City",
+      "fecha_utc": "2026-12-26T15:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "QPR",
+      "visitante": "Bristol City",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.63,
-        "visitante": 1.08,
-        "total": 2.71
+        "local": 1.71,
+        "visitante": 0.93,
+        "total": 2.64
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7662,
-          "prob_pct": 76.6,
-          "cuota_justa": 1.31,
-          "cuota_value": 1.37,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": true,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.5091,
-          "prob_pct": 50.9,
-          "cuota_justa": 1.96,
-          "cuota_value": 2.06,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 2.06,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.2884,
-          "prob_pct": 28.8,
-          "cuota_justa": 3.47,
-          "cuota_value": 3.64,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 3.64,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "chicha",
-      "veredicto": "Calentito pal over: si tu casa paga bien, dale sin miedo"
-    },
-    {
-      "id": 558480,
-      "liga": {
-        "codigo": "SA",
-        "nombre": "Serie A"
-      },
-      "fecha_utc": "2026-12-19T14:00:00Z",
-      "estado": "TIMED",
-      "local": "Sassuolo",
-      "visitante": "Parma",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.51,
-        "visitante": 1.14,
-        "total": 2.65
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7561,
-          "prob_pct": 75.6,
-          "cuota_justa": 1.32,
+          "prob": 0.7531,
+          "prob_pct": 75.3,
+          "cuota_justa": 1.33,
           "cuota_value": 1.39,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
@@ -1805,28 +1601,28 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4949,
-          "prob_pct": 49.5,
-          "cuota_justa": 2.02,
-          "cuota_value": 2.12,
+          "prob": 0.492,
+          "prob_pct": 49.2,
+          "cuota_justa": 2.03,
+          "cuota_value": 2.13,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.12,
+          "cuota_objetivo": 2.13,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2756,
-          "prob_pct": 27.6,
-          "cuota_justa": 3.63,
-          "cuota_value": 3.81,
+          "prob": 0.2731,
+          "prob_pct": 27.3,
+          "cuota_justa": 3.66,
+          "cuota_value": 3.84,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 3.81,
+          "cuota_objetivo": 3.84,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
       "nivel": "trampa",
-      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
+      "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
     },
     {
       "id": 564795,
@@ -1849,10 +1645,10 @@
           "prob": 0.7527,
           "prob_pct": 75.3,
           "cuota_justa": 1.33,
-          "cuota_value": 1.4,
+          "cuota_value": 1.39,
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.4,
-          "capada_por_minimo": false,
+          "capada_por_minimo": true,
           "es_chiquicuota": false
         },
         "over_2_5": {
@@ -1907,7 +1703,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4871,
+          "prob": 0.487,
           "prob_pct": 48.7,
           "cuota_justa": 2.05,
           "cuota_value": 2.16,
@@ -1929,6 +1725,108 @@
       },
       "nivel": "trampa",
       "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
+    },
+    {
+      "id": 560705,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-26T15:00:00Z",
+      "estado": "TIMED",
+      "local": "Everton",
+      "visitante": "Sunderland",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.51,
+        "visitante": 1.11,
+        "total": 2.62
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7492,
+          "prob_pct": 74.9,
+          "cuota_justa": 1.33,
+          "cuota_value": 1.4,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4857,
+          "prob_pct": 48.6,
+          "cuota_justa": 2.06,
+          "cuota_value": 2.16,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.16,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2676,
+          "prob_pct": 26.8,
+          "cuota_justa": 3.74,
+          "cuota_value": 3.92,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.92,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
+    },
+    {
+      "id": 562034,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-26T15:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "Lincoln City",
+      "visitante": "West Brom",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.08,
+        "visitante": 1.54,
+        "total": 2.62
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7494,
+          "prob_pct": 74.9,
+          "cuota_justa": 1.33,
+          "cuota_value": 1.4,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.486,
+          "prob_pct": 48.6,
+          "cuota_justa": 2.06,
+          "cuota_value": 2.16,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.16,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2679,
+          "prob_pct": 26.8,
+          "cuota_justa": 3.73,
+          "cuota_value": 3.92,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.92,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
     },
     {
       "id": 564790,
@@ -1982,6 +1880,108 @@
       "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
     },
     {
+      "id": 560708,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-26T15:00:00Z",
+      "estado": "TIMED",
+      "local": "Fulham",
+      "visitante": "Brighton Hove",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.21,
+        "visitante": 1.39,
+        "total": 2.6
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7455,
+          "prob_pct": 74.5,
+          "cuota_justa": 1.34,
+          "cuota_value": 1.41,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.41,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4804,
+          "prob_pct": 48.0,
+          "cuota_justa": 2.08,
+          "cuota_value": 2.19,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.19,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.263,
+          "prob_pct": 26.3,
+          "cuota_justa": 3.8,
+          "cuota_value": 3.99,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.99,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
+    },
+    {
+      "id": 562035,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-26T15:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "Preston NE",
+      "visitante": "Derby County",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.5,
+        "visitante": 1.1,
+        "total": 2.59
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7447,
+          "prob_pct": 74.5,
+          "cuota_justa": 1.34,
+          "cuota_value": 1.41,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.41,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4798,
+          "prob_pct": 48.0,
+          "cuota_justa": 2.08,
+          "cuota_value": 2.19,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.19,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2624,
+          "prob_pct": 26.2,
+          "cuota_justa": 3.81,
+          "cuota_value": 4.0,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 4.0,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
+    },
+    {
       "id": 558487,
       "liga": {
         "codigo": "SA",
@@ -2031,6 +2031,108 @@
       },
       "nivel": "trampa",
       "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
+    },
+    {
+      "id": 562028,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-26T15:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "Blackburn",
+      "visitante": "Birmingham",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.25,
+        "visitante": 1.33,
+        "total": 2.58
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7434,
+          "prob_pct": 74.3,
+          "cuota_justa": 1.35,
+          "cuota_value": 1.41,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.41,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4776,
+          "prob_pct": 47.8,
+          "cuota_justa": 2.09,
+          "cuota_value": 2.2,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.2,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2605,
+          "prob_pct": 26.1,
+          "cuota_justa": 3.84,
+          "cuota_value": 4.03,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 4.03,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
+    },
+    {
+      "id": 560709,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-26T15:00:00Z",
+      "estado": "TIMED",
+      "local": "Tottenham",
+      "visitante": "Bournemouth",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.48,
+        "visitante": 1.09,
+        "total": 2.57
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.74,
+          "prob_pct": 74.0,
+          "cuota_justa": 1.35,
+          "cuota_value": 1.42,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.42,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4735,
+          "prob_pct": 47.4,
+          "cuota_justa": 2.11,
+          "cuota_value": 2.22,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.22,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2571,
+          "prob_pct": 25.7,
+          "cuota_justa": 3.89,
+          "cuota_value": 4.08,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 4.08,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
     },
     {
       "id": 558485,
@@ -2135,6 +2237,57 @@
       "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
     },
     {
+      "id": 562036,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-26T15:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "Charlton",
+      "visitante": "Southampton",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.38,
+        "visitante": 1.15,
+        "total": 2.54
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7342,
+          "prob_pct": 73.4,
+          "cuota_justa": 1.36,
+          "cuota_value": 1.43,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.43,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4658,
+          "prob_pct": 46.6,
+          "cuota_justa": 2.15,
+          "cuota_value": 2.25,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.25,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2505,
+          "prob_pct": 25.0,
+          "cuota_justa": 3.99,
+          "cuota_value": 4.19,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 4.19,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
+    },
+    {
       "id": 564794,
       "liga": {
         "codigo": "PD",
@@ -2172,7 +2325,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2487,
+          "prob": 0.2488,
           "prob_pct": 24.9,
           "cuota_justa": 4.02,
           "cuota_value": 4.22,
@@ -2184,108 +2337,6 @@
       },
       "nivel": "trampa",
       "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
-    },
-    {
-      "id": 562015,
-      "liga": {
-        "codigo": "ELC",
-        "nombre": "Championship"
-      },
-      "fecha_utc": "2026-12-19T15:00:00Z",
-      "estado": "SCHEDULED",
-      "local": "Norwich",
-      "visitante": "Wolverhampton",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.19,
-        "visitante": 1.33,
-        "total": 2.52
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7314,
-          "prob_pct": 73.1,
-          "cuota_justa": 1.37,
-          "cuota_value": 1.44,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.44,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.462,
-          "prob_pct": 46.2,
-          "cuota_justa": 2.16,
-          "cuota_value": 2.27,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 2.27,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.2473,
-          "prob_pct": 24.7,
-          "cuota_justa": 4.04,
-          "cuota_value": 4.25,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 4.25,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "trampa",
-      "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
-    },
-    {
-      "id": 562018,
-      "liga": {
-        "codigo": "ELC",
-        "nombre": "Championship"
-      },
-      "fecha_utc": "2026-12-19T15:00:00Z",
-      "estado": "SCHEDULED",
-      "local": "Derby County",
-      "visitante": "Lincoln City",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.32,
-        "visitante": 1.19,
-        "total": 2.52
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7302,
-          "prob_pct": 73.0,
-          "cuota_justa": 1.37,
-          "cuota_value": 1.44,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.44,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.4606,
-          "prob_pct": 46.1,
-          "cuota_justa": 2.17,
-          "cuota_value": 2.28,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 2.28,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.2461,
-          "prob_pct": 24.6,
-          "cuota_justa": 4.06,
-          "cuota_value": 4.27,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 4.27,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "trampa",
-      "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
     },
     {
       "id": 567387,
@@ -2366,7 +2417,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4542,
+          "prob": 0.4543,
           "prob_pct": 45.4,
           "cuota_justa": 2.2,
           "cuota_value": 2.31,
@@ -2427,7 +2478,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2347,
+          "prob": 0.2348,
           "prob_pct": 23.5,
           "cuota_justa": 4.26,
           "cuota_value": 4.47,
@@ -2458,7 +2509,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7187,
+          "prob": 0.7188,
           "prob_pct": 71.9,
           "cuota_justa": 1.39,
           "cuota_value": 1.46,
@@ -2543,25 +2594,25 @@
       "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
     },
     {
-      "id": 562017,
+      "id": 562027,
       "liga": {
         "codigo": "ELC",
         "nombre": "Championship"
       },
-      "fecha_utc": "2026-12-19T15:00:00Z",
+      "fecha_utc": "2026-12-26T15:00:00Z",
       "estado": "SCHEDULED",
-      "local": "Burnley",
-      "visitante": "Stoke",
+      "local": "Portsmouth",
+      "visitante": "Watford",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.22,
-        "visitante": 1.23,
-        "total": 2.45
+        "local": 1.46,
+        "visitante": 0.98,
+        "total": 2.44
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7167,
-          "prob_pct": 71.7,
+          "prob": 0.7134,
+          "prob_pct": 71.3,
           "cuota_justa": 1.4,
           "cuota_value": 1.47,
           "cuota_minima": 1.4,
@@ -2570,28 +2621,28 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4435,
-          "prob_pct": 44.3,
-          "cuota_justa": 2.25,
-          "cuota_value": 2.37,
+          "prob": 0.4401,
+          "prob_pct": 44.0,
+          "cuota_justa": 2.27,
+          "cuota_value": 2.39,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.37,
+          "cuota_objetivo": 2.39,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.232,
-          "prob_pct": 23.2,
-          "cuota_justa": 4.31,
-          "cuota_value": 4.53,
+          "prob": 0.2292,
+          "prob_pct": 22.9,
+          "cuota_justa": 4.36,
+          "cuota_value": 4.58,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 4.53,
+          "cuota_objetivo": 4.58,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
       },
       "nivel": "trampa",
-      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
+      "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
     },
     {
       "id": 567390,
@@ -2662,7 +2713,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6906,
+          "prob": 0.6907,
           "prob_pct": 69.1,
           "cuota_justa": 1.45,
           "cuota_value": 1.52,
@@ -2747,57 +2798,6 @@
       "veredicto": "Más aburrido que esperar el Rodalies"
     },
     {
-      "id": 560692,
-      "liga": {
-        "codigo": "PL",
-        "nombre": "Premier League"
-      },
-      "fecha_utc": "2026-12-19T15:00:00Z",
-      "estado": "TIMED",
-      "local": "Leeds United",
-      "visitante": "Fulham",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.41,
-        "visitante": 0.86,
-        "total": 2.27
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.6762,
-          "prob_pct": 67.6,
-          "cuota_justa": 1.48,
-          "cuota_value": 1.55,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.55,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.3963,
-          "prob_pct": 39.6,
-          "cuota_justa": 2.52,
-          "cuota_value": 2.65,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 2.65,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.1948,
-          "prob_pct": 19.5,
-          "cuota_justa": 5.13,
-          "cuota_value": 5.39,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 5.39,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "cerrojo",
-      "veredicto": "Cerrojo de hormigón armado: aquí no mete gol ni el tato"
-    },
-    {
       "id": 567388,
       "liga": {
         "codigo": "PPL",
@@ -2849,159 +2849,6 @@
       "veredicto": "Cerrojo de hormigón armado: aquí no mete gol ni el tato"
     },
     {
-      "id": 562013,
-      "liga": {
-        "codigo": "ELC",
-        "nombre": "Championship"
-      },
-      "fecha_utc": "2026-12-19T15:00:00Z",
-      "estado": "SCHEDULED",
-      "local": "Middlesbrough",
-      "visitante": "Portsmouth",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.42,
-        "visitante": 0.78,
-        "total": 2.2
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.6583,
-          "prob_pct": 65.8,
-          "cuota_justa": 1.52,
-          "cuota_value": 1.6,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.6,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.3765,
-          "prob_pct": 37.7,
-          "cuota_justa": 2.66,
-          "cuota_value": 2.79,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 2.79,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.1801,
-          "prob_pct": 18.0,
-          "cuota_justa": 5.55,
-          "cuota_value": 5.83,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 5.83,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "cerrojo",
-      "veredicto": "Tostón de domingo resacoso, guarda los pavos pa otra jarana"
-    },
-    {
-      "id": 564791,
-      "liga": {
-        "codigo": "PD",
-        "nombre": "LaLiga EA Sports"
-      },
-      "fecha_utc": "2026-12-19T15:15:00Z",
-      "estado": "TIMED",
-      "local": "Valencia",
-      "visitante": "Espanyol",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 0.99,
-        "visitante": 1.13,
-        "total": 2.13
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.6419,
-          "prob_pct": 64.2,
-          "cuota_justa": 1.56,
-          "cuota_value": 1.64,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.64,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.3575,
-          "prob_pct": 35.7,
-          "cuota_justa": 2.8,
-          "cuota_value": 2.94,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 2.94,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.1664,
-          "prob_pct": 16.6,
-          "cuota_justa": 6.01,
-          "cuota_value": 6.31,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 6.31,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "cerrojo",
-      "veredicto": "Tostón de domingo resacoso, guarda los pavos pa otra jarana"
-    },
-    {
-      "id": 562019,
-      "liga": {
-        "codigo": "ELC",
-        "nombre": "Championship"
-      },
-      "fecha_utc": "2026-12-19T15:00:00Z",
-      "estado": "SCHEDULED",
-      "local": "Wrexham",
-      "visitante": "QPR",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.11,
-        "visitante": 0.98,
-        "total": 2.09
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.6332,
-          "prob_pct": 63.3,
-          "cuota_justa": 1.58,
-          "cuota_value": 1.66,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.66,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.3483,
-          "prob_pct": 34.8,
-          "cuota_justa": 2.87,
-          "cuota_value": 3.01,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 3.01,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.1599,
-          "prob_pct": 16.0,
-          "cuota_justa": 6.25,
-          "cuota_value": 6.57,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 6.57,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "cerrojo",
-      "veredicto": "Tostón de domingo resacoso, guarda los pavos pa otra jarana"
-    },
-    {
       "id": 567391,
       "liga": {
         "codigo": "PPL",
@@ -3030,7 +2877,7 @@
         },
         "over_2_5": {
           "prob": 0.3425,
-          "prob_pct": 34.2,
+          "prob_pct": 34.3,
           "cuota_justa": 2.92,
           "cuota_value": 3.07,
           "cuota_minima": 1.7,
@@ -3041,7 +2888,7 @@
         "over_3_5": {
           "prob": 0.1559,
           "prob_pct": 15.6,
-          "cuota_justa": 6.42,
+          "cuota_justa": 6.41,
           "cuota_value": 6.74,
           "cuota_minima": 2.2,
           "cuota_objetivo": 6.74,
@@ -3070,7 +2917,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6088,
+          "prob": 0.6089,
           "prob_pct": 60.9,
           "cuota_justa": 1.64,
           "cuota_value": 1.72,
@@ -3081,7 +2928,7 @@
         },
         "over_2_5": {
           "prob": 0.3235,
-          "prob_pct": 32.3,
+          "prob_pct": 32.4,
           "cuota_justa": 3.09,
           "cuota_value": 3.25,
           "cuota_minima": 1.7,
@@ -3102,6 +2949,57 @@
       },
       "nivel": "cerrojo",
       "veredicto": "Tostón de domingo resacoso, guarda los pavos pa otra jarana"
+    },
+    {
+      "id": 562032,
+      "liga": {
+        "codigo": "ELC",
+        "nombre": "Championship"
+      },
+      "fecha_utc": "2026-12-26T15:00:00Z",
+      "estado": "SCHEDULED",
+      "local": "Stoke",
+      "visitante": "Wrexham",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.07,
+        "visitante": 0.81,
+        "total": 1.88
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.5754,
+          "prob_pct": 57.5,
+          "cuota_justa": 1.74,
+          "cuota_value": 1.82,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.82,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.2911,
+          "prob_pct": 29.1,
+          "cuota_justa": 3.43,
+          "cuota_value": 3.61,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 3.61,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.1221,
+          "prob_pct": 12.2,
+          "cuota_justa": 8.19,
+          "cuota_value": 8.6,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 8.6,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "cerrojo",
+      "veredicto": "Más aburrido que esperar el Rodalies"
     }
   ]
 }
