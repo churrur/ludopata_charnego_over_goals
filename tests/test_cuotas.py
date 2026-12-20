@@ -52,6 +52,12 @@ class TestCalculos(unittest.TestCase):
         self.assertAlmostEqual(cuotas.prob_sin_margen(1.95, 1.95), 0.5)
         self.assertIsNone(cuotas.prob_sin_margen(1.0, 2.0))
 
+    def test_prob_ajustada_encoge_hacia_mercado(self):
+        self.assertAlmostEqual(cuotas.prob_ajustada(0.60, 0.50), 0.525)
+        self.assertAlmostEqual(cuotas.prob_ajustada(0.60, 0.50, a=0.5), 0.55)
+        self.assertIsNone(cuotas.prob_ajustada(0.60, None))
+        self.assertEqual(cuotas.A_ENCOGIMIENTO_DEFECTO, 0.25)
+
     def test_ev_neto_con_comision(self):
         efectiva = cuotas.cuota_efectiva(2.0, True, 0.02)
         self.assertAlmostEqual(efectiva, 1.98)
@@ -279,3 +285,22 @@ class TestExchangeMetaYVentana(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestFase3(unittest.TestCase):
+    def test_ev_ajustado_y_fixture_id(self):
+        payload = payload_base()
+        cuotas.enriquecer(payload, FIXTURE, AHORA)
+        cr = payload["partidos"][0]["mercados"]["over_2_5"]["cuota_real"]
+        self.assertIn("ev_ajustado_pct", cr)
+        self.assertIn("prob_ajustada_pct", cr)
+        self.assertEqual(cr["factor_encogimiento_a"], 0.25)
+        self.assertLessEqual(abs(cr["ev_ajustado_pct"]), abs(cr["ev_neto_pct"]) + 5)
+        self.assertFalse(cr["aviso_liga"])
+
+    def test_aviso_liga_bl1(self):
+        payload = payload_base()
+        payload["partidos"][0]["liga"] = {"codigo": "BL1", "nombre": "Bundesliga"}
+        cuotas.enriquecer(payload, FIXTURE, AHORA)
+        cr = payload["partidos"][0]["mercados"]["over_2_5"]["cuota_real"]
+        self.assertTrue(cr["aviso_liga"])
