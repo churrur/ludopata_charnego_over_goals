@@ -734,3 +734,12 @@ button:focus-visible {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+/* Cuota real (OddsPapi) */
+.cuota-real { display:flex; flex-direction:column; gap:2px; margin:10px 0 0; padding:9px 11px; border-radius:12px; border:1px solid var(--borde, #334155); font-size:.9rem; }
+.cuota-real--objetivo { border-color:#22c55e; background:rgba(34,197,94,.12); }
+.cuota-real--positivo { border-color:#84cc16; background:rgba(132,204,22,.10); }
+.cuota-real--negativo { opacity:.85; }
+.cuota-real--stale { border-style:dashed; opacity:.7; }
+.cuota-real-meta, .cuota-real-sharp { font-size:.78rem; opacity:.75; }
+.cuota-real-stale { font-size:.78rem; color:#f59e0b; font-weight:600; }

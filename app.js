@@ -318,6 +318,14 @@ function escaparHtml(texto) {
       if (estado.orden === "xg") {
         return (b.xg?.total || 0) - (a.xg?.total || 0);
       }
+      if (estado.orden === "ev") {
+        const eva = obtenerMercadoPartido(a).cuota_real?.ev_neto_pct;
+        const evb = obtenerMercadoPartido(b).cuota_real?.ev_neto_pct;
+        if (eva == null && evb == null) return 0;
+        if (eva == null) return 1;
+        if (evb == null) return -1;
+        return evb - eva;
+      }
       if (estado.orden === "hora") {
         return new Date(a.fecha_utc).getTime() - new Date(b.fecha_utc).getTime();
       }
@@ -330,6 +338,30 @@ function escaparHtml(texto) {
     });
 
     return { lista: filtrados, ocultadosPorChiquicuota };
+  }
+
+  const HORAS_CUOTA_STALE = 12;
+
+  function bloqueCuotaReal(m) {
+    const cr = m.cuota_real;
+    if (!cr || typeof cr.cuota_over !== "number") return "";
+    const capturadaMs = new Date(cr.capturada_utc).getTime();
+    const horas = Number.isFinite(capturadaMs) ? (Date.now() - capturadaMs) / 3600000 : null;
+    const stale = horas !== null && horas > HORAS_CUOTA_STALE;
+    const ev = typeof cr.ev_neto_pct === "number" ? cr.ev_neto_pct : cr.ev_pct;
+    const claseEv = ev >= 5 ? "cuota-real--objetivo" : ev >= 0 ? "cuota-real--positivo" : "cuota-real--negativo";
+    const probMercado = typeof cr.prob_mercado_sin_margen_pct === "number"
+      ? ` · mercado sin margen ${cr.prob_mercado_sin_margen_pct.toFixed(1)}%` : "";
+    const notaComision = cr.es_exchange ? ` (neto, comisión ${cr.comision_pct}%)` : "";
+    const sharp = cr.referencia_sharp && cr.referencia_sharp.casa_slug !== cr.casa_slug
+      ? `<span class="cuota-real-sharp">Sharp ${escaparHtml(cr.referencia_sharp.casa)}: ${Number(cr.referencia_sharp.cuota_over).toFixed(2)}</span>` : "";
+    const avisoStale = stale
+      ? `<span class="cuota-real-stale">⚠️ cuota de hace ${Math.floor(horas)} h, puede estar muerta</span>` : "";
+    return `<div class="cuota-real ${claseEv}${stale ? " cuota-real--stale" : ""}">
+      <span class="cuota-real-principal">💶 ${escaparHtml(cr.casa)} <strong>${cr.cuota_over.toFixed(2)}</strong> · EV ${ev >= 0 ? "+" : ""}${ev.toFixed(1)}%${notaComision}${probMercado}</span>
+      <span class="cuota-real-meta">capturada ${escaparHtml(formatearFechaLocal(cr.capturada_utc))}</span>
+      ${sharp}${avisoStale}
+    </div>`;
   }
 
   function renderizar() {
@@ -443,6 +475,7 @@ function escaparHtml(texto) {
           </div>
 
           <p class="fuente-modelo">${escaparHtml(etiquetaFuenteModelo(p))}</p>
+          ${bloqueCuotaReal(m)}
 
           <p class="veredicto-texto">“${escaparHtml(p.veredicto || "Sin parte todavía.")}”</p>
 
