@@ -40,7 +40,7 @@
           <strong id="resumen-total" class="stat-value">—</strong>
         </div>
         <div class="stat-pill stat-pill--fuego">
-          <span class="stat-label">Partidos Fuego</span>
+          <span class="stat-label">Fuego Over 2.5</span>
           <strong id="resumen-fuego" class="stat-value">—</strong>
         </div>
       </div>
@@ -78,7 +78,7 @@
             <span class="control-label">Ordenar por</span>
             <select id="orden-partidos">
               <option value="prob">Probabilidad (mayor)</option>
-              <option value="xg">Goles esperados (xG)</option>
+              <option value="xg">Goles esperados (λ)</option>
               <option value="hora">Hora del partido</option>
             </select>
           </label>
@@ -91,7 +91,7 @@
               <span id="texto-suelo-mercado" class="toggle-sub">Suelo Over 2.5: mínimo 1.70</span>
             </span>
             <span class="toggle-switch">
-              <input id="toggle-chiquicuotas" type="checkbox" checked />
+              <input id="toggle-chiquicuotas" type="checkbox" />
               <span class="toggle-slider" aria-hidden="true"></span>
             </span>
           </label>
@@ -117,6 +117,9 @@
     </main>
 
     <footer class="footer-colegueo">
+      <p class="metodologia">
+        <strong>Cómo se calcula:</strong> partidos de football-data.org e histórico de football-data.co.uk (xG, tiros y goles según la liga), con Poisson + corrección Dixon-Coles. Las probabilidades son estimaciones del modelo, no garantías: sin backtest publicado todavía, trata el EV como una pista, no como un chivatazo.
+      </p>
       <p>
         <strong>⚠️ Consejo de colegueo (+18):</strong> Esto son probabilidades matemáticas, no un chivatazo del árbitro. Si la cuota es una estafa (-EV), pasa de largo. Nunca te juegues la pasta del alquiler, del Rodalies ni de las birras del finde. Si ves que se te va de las manos, echa el freno de mano.
       </p>
