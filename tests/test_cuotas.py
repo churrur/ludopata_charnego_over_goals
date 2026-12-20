@@ -1,6 +1,10 @@
 """Tests aislados de scripts/cuotas.py con mock de OddsPapi (sin red)."""
 
+import contextlib
+import copy
 import importlib.util
+import inspect
+import io
 import json
 import unittest
 from datetime import datetime, timezone
@@ -137,6 +141,140 @@ class TestPresupuestoYSinClave(unittest.TestCase):
         self.assertEqual(resumen["peticiones"], 3)
         self.assertEqual(resumen["partidos_con_cuota"], 1)
         self.assertEqual(payload["cuotas_reales"]["proveedor"], "OddsPapi")
+
+
+def fixture_sin_nombres():
+    """Como el payload real: solo participant1Id/2Id, sin nombres."""
+    datos = copy.deepcopy(FIXTURE)
+    ids = {"Arsenal": 101, "Manchester City": 102, "Man City": 102}
+    for eventos in datos.values():
+        for evento in eventos:
+            evento["participant1Id"] = ids.get(evento.pop("participant1Name"), 999)
+            evento["participant2Id"] = ids.get(evento.pop("participant2Name"), 998)
+    return datos
+
+
+class TestResolucionNombres(unittest.TestCase):
+    def test_ejecutar_resuelve_via_participants(self):
+        sin_nombres = fixture_sin_nombres()
+        llamadas_participants = []
+
+        def fetcher(casa, ids):
+            return copy.deepcopy(sin_nombres.get(casa, []))
+
+        def fetcher_participantes():
+            llamadas_participants.append(1)
+            return {"101": "Arsenal", "102": "Manchester City"}
+
+        payload = payload_base()
+        resumen = cuotas.ejecutar(
+            payload,
+            "clave-de-prueba",
+            fetcher=fetcher,
+            fetcher_participantes=fetcher_participantes,
+            ahora=AHORA,
+            pausa_seg=0,
+        )
+        self.assertEqual(llamadas_participants, [1])
+        self.assertEqual(resumen["partidos_con_cuota"], 1)
+        # 3 casas (1 liga) + 1 participants = 4, dentro del presupuesto.
+        self.assertEqual(resumen["peticiones"], 4)
+
+    def test_presupuesto_total_con_nueve_ligas(self):
+        payload = {"partidos": []}
+        for i, codigo in enumerate(cuotas.LIGAS_TOURNAMENT_ID):
+            payload["partidos"].append(
+                {
+                    "id": f"p{i}",
+                    "liga": {"codigo": codigo},
+                    "local": "Arsenal",
+                    "visitante": "Man City",
+                    "fecha_utc": "2026-12-21T20:00:00Z",
+                    "mercados": {"over_2_5": {"prob": 0.55}},
+                }
+            )
+        llamadas = []
+
+        def fetcher(casa, ids):
+            llamadas.append(casa)
+            return copy.deepcopy(fixture_sin_nombres().get(casa, []))
+
+        resumen = cuotas.ejecutar(
+            payload,
+            "clave-de-prueba",
+            fetcher=fetcher,
+            fetcher_participantes=lambda: {"101": "Arsenal", "102": "Manchester City"},
+            ahora=AHORA,
+            pausa_seg=0,
+        )
+        # Reserva de participants: 3 de cuotas + 1 = 4 en total.
+        self.assertEqual(len(llamadas), 3)
+        self.assertEqual(resumen["peticiones"], 4)
+
+    def test_diagnostico_sin_match_no_filtra_clave(self):
+        def fetcher(casa, ids):
+            return copy.deepcopy(fixture_sin_nombres().get(casa, []))
+
+        salida = io.StringIO()
+        with contextlib.redirect_stdout(salida):
+            cuotas.ejecutar(
+                payload_base(),
+                "clave-secreta-de-prueba",
+                fetcher=fetcher,
+                fetcher_participantes=lambda: {},
+                ahora=AHORA,
+                pausa_seg=0,
+            )
+        log = salida.getvalue()
+        self.assertIn("eventos.", log)
+        self.assertIn("muestra", log)
+        self.assertIn("participant1Id", log)
+        self.assertNotIn("clave-secreta-de-prueba", log)
+
+
+class TestExchangeMetaYVentana(unittest.TestCase):
+    def test_back_lay_ademas_de_available_to_back(self):
+        evento = {
+            "bookmakerOdds": {
+                "betfair-ex": {
+                    "markets": {
+                        "1010": {
+                            "marketActive": True,
+                            "outcomes": {
+                                "1010": {
+                                    "players": {
+                                        "0": {
+                                            "active": True,
+                                            "price": 2.0,
+                                            "exchangeMeta": {
+                                                "back": [{"price": 2.1, "size": 800.0}],
+                                                "lay": [{"price": 2.12, "size": 500.0}],
+                                            },
+                                        }
+                                    }
+                                },
+                                "1011": {"players": {"0": {"active": True, "price": 1.9}}},
+                            },
+                        }
+                    }
+                }
+            }
+        }
+        cuotas_evento = cuotas.extraer_cuotas_evento(evento, "betfair-ex")
+        self.assertEqual(cuotas_evento["over_2_5"]["cuota_over"], 2.1)
+        self.assertEqual(cuotas_evento["over_2_5"]["liquidez_eur"], 800.0)
+
+    def test_fuera_de_ventana_no_es_sin_emparejar(self):
+        payload = payload_base()
+        payload["partidos"][1]["fecha_utc"] = "2026-12-31T21:00:00Z"
+        resumen = cuotas.enriquecer(payload, FIXTURE, AHORA)
+        self.assertEqual(resumen["partidos_con_cuota"], 1)
+        self.assertEqual(resumen["sin_emparejar"], 0)
+        self.assertEqual(resumen["fuera_ventana"], 1)
+
+    def test_pausa_por_defecto_supera_rate_limit(self):
+        pausa = inspect.signature(cuotas.ejecutar).parameters["pausa_seg"].default
+        self.assertGreaterEqual(pausa, 1.1)
 
 
 if __name__ == "__main__":

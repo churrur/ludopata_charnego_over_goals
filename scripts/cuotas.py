@@ -8,6 +8,13 @@ Diseño pensado para el plan gratuito (250 peticiones/mes):
 - Solo se piden ligas con partidos en las próximas CUOTAS_VENTANA_HORAS (48).
 - Una petición = una casa y hasta 5 ligas (3 si es exchange), según la API
   GET /v4/odds-by-tournaments de OddsPapi.
+- Ese endpoint NO devuelve nombres de equipos (solo participant1Id/
+  participant2Id; ningún verbosity los añade según la doc oficial, el
+  nivel 2 solo suma externalProviders), así que se reserva 1 petición del
+  presupuesto para GET /v4/participants?sportId=10, que mapea id -> nombre.
+  Con el presupuesto de 4 quedan hasta 3 peticiones de cuotas: Pinnacle
+  cubre todas las ligas activas (2 llamadas como mucho) y Betfair las
+  ligas más cercanas; bet365.es solo entra si sobra presupuesto.
 
 La clave va como secreto de GitHub Actions (ODDS_API_KEY); nunca en el repo
 ni en el front. Ver docs/cuotas.md.
@@ -68,6 +75,10 @@ NOMBRES_CASA = {
 
 MAX_PETICIONES_DEFECTO = 4
 VENTANA_HORAS_DEFECTO = 48
+SPORT_ID_FUTBOL = 10
+# Rate limit documentado de odds-by-tournaments: 0,5 s entre llamadas.
+# Se pausa 1,1 s por margen (las llamadas rechazadas también gastan cuota).
+PAUSA_SEG_DEFECTO = 1.1
 COMISION_EXCHANGE_DEFECTO = 0.02  # 2% Betfair España (paquete básico)
 
 # Alias mínimos para emparejar nombres cortos de la app con los del proveedor.
@@ -223,7 +234,8 @@ def _precio_outcome(
         "liquidez_eur": None,
     }
     meta = datos.get("exchangeMeta") or {}
-    niveles_back = meta.get("availableToBack") or []
+    # betfair-ex: availableToBack/availableToLay; polymarket/kalshi: back/lay.
+    niveles_back = meta.get("availableToBack") or meta.get("back") or []
     if niveles_back:
         mejor = niveles_back[0]
         if isinstance(mejor.get("price"), (int, float)) and mejor["price"] > 1.0:
@@ -271,6 +283,55 @@ def _nombres_evento(evento: dict[str, Any]) -> tuple[str, str]:
     return str(local), str(visitante)
 
 
+def _participantes_de_respuesta(datos: Any) -> dict[str, str]:
+    """GET /v4/participants devuelve {participantId: nombre}."""
+    participantes: dict[str, str] = {}
+    if isinstance(datos, dict):
+        for clave, valor in datos.items():
+            if isinstance(valor, str) and valor:
+                participantes[str(clave)] = valor
+            elif isinstance(valor, dict):
+                nombre = valor.get("participantName") or valor.get("name")
+                if nombre:
+                    participantes[str(clave)] = str(nombre)
+    elif isinstance(datos, list):
+        for item in datos:
+            if not isinstance(item, dict):
+                continue
+            pid = item.get("participantId") or item.get("id")
+            nombre = item.get("participantName") or item.get("name")
+            if pid is not None and nombre:
+                participantes[str(pid)] = str(nombre)
+    return participantes
+
+
+def resolver_nombres(
+    eventos_por_casa: dict[str, list[dict[str, Any]]],
+    participantes: dict[str, str],
+) -> int:
+    """Rellena participant1Name/2Name desde los IDs. Devuelve cuántos resolvió."""
+    resueltos = 0
+    for eventos in eventos_por_casa.values():
+        for evento in eventos:
+            for lado in ("1", "2"):
+                if evento.get(f"participant{lado}Name"):
+                    continue
+                pid = evento.get(f"participant{lado}Id")
+                nombre = participantes.get(str(pid)) if pid is not None else None
+                if nombre:
+                    evento[f"participant{lado}Name"] = nombre
+                    resueltos += 1
+    return resueltos
+
+
+def _faltan_nombres(eventos_por_casa: dict[str, list[dict[str, Any]]]) -> bool:
+    return any(
+        not _nombres_evento(evento)[0] or not _nombres_evento(evento)[1]
+        for eventos in eventos_por_casa.values()
+        for evento in eventos
+    )
+
+
 def emparejar_evento(
     partido: dict[str, Any], eventos: list[dict[str, Any]]
 ) -> dict[str, Any] | None:
@@ -303,12 +364,20 @@ def enriquecer(
     eventos_por_casa: dict[str, list[dict[str, Any]]],
     ahora: datetime,
     comision: float = COMISION_EXCHANGE_DEFECTO,
+    ventana_horas: int = VENTANA_HORAS_DEFECTO,
 ) -> dict[str, int]:
     """Añade cuota_real a cada mercado cuando hay emparejamiento seguro."""
     capturada = ahora.strftime("%Y-%m-%dT%H:%M:%SZ")
+    limite = ahora + timedelta(hours=ventana_horas)
     con_cuota = 0
     sin_emparejar = 0
+    fuera_ventana = 0
     for partido in payload.get("partidos") or []:
+        fecha = _parse_fecha(partido.get("fecha_utc"))
+        if fecha is None or fecha < ahora or fecha > limite:
+            # Ni se pidieron cuotas para él: no cuenta como fallo de match.
+            fuera_ventana += 1
+            continue
         # Cuotas por casa para este partido (solo casas que emparejan).
         por_casa: dict[str, dict[str, dict[str, Any]]] = {}
         for casa, eventos in eventos_por_casa.items():
@@ -377,7 +446,11 @@ def enriquecer(
             con_cuota += 1
         else:
             sin_emparejar += 1
-    return {"partidos_con_cuota": con_cuota, "sin_emparejar": sin_emparejar}
+    return {
+        "partidos_con_cuota": con_cuota,
+        "sin_emparejar": sin_emparejar,
+        "fuera_ventana": fuera_ventana,
+    }
 
 
 def _eventos_de_respuesta(datos: Any) -> list[dict[str, Any]]:
@@ -415,25 +488,87 @@ def descargar_oddspapi(api_key: str) -> Callable[[str, list[int]], list[dict[str
     return fetcher
 
 
+def descargar_participantes(api_key: str) -> Callable[[], dict[str, str]]:
+    """Fetcher de /v4/participants (id -> nombre). Nunca registra la URL."""
+
+    def fetcher() -> dict[str, str]:
+        params = urllib.parse.urlencode(
+            {"sportId": SPORT_ID_FUTBOL, "language": "en", "apiKey": api_key}
+        )
+        peticion = urllib.request.Request(
+            f"{API_BASE}/participants?{params}",
+            headers={"Accept": "application/json", "User-Agent": "ElChivatoDelOver/1.5"},
+        )
+        with urllib.request.urlopen(peticion, timeout=30) as respuesta:
+            datos = json.loads(respuesta.read().decode("utf-8"))
+        return _participantes_de_respuesta(datos)
+
+    return fetcher
+
+
+def _muestra_diagnostico(eventos_por_casa: dict[str, list[dict[str, Any]]]) -> None:
+    """Si no emparejó nada, muestra hasta 3 eventos para ver qué llegó."""
+    vistos: set[str] = set()
+    mostrados = 0
+    for casa, eventos in eventos_por_casa.items():
+        for evento in eventos:
+            if mostrados >= 3:
+                return
+            clave = str(evento.get("fixtureId") or id(evento))
+            if clave in vistos:
+                continue
+            vistos.add(clave)
+            local, visitante = _nombres_evento(evento)
+            print(
+                "[CUOTAS] muestra {casa}: {local} vs {visitante} "
+                "(ids {id1}/{id2}) startTime={start} tournamentId={tid} "
+                "claves={claves}".format(
+                    casa=casa,
+                    local=local or "?",
+                    visitante=visitante or "?",
+                    id1=evento.get("participant1Id"),
+                    id2=evento.get("participant2Id"),
+                    start=evento.get("startTime"),
+                    tid=evento.get("tournamentId"),
+                    claves=",".join(sorted(evento)),
+                )
+            )
+            mostrados += 1
+
+
 def ejecutar(
     payload: dict[str, Any],
     api_key: str | None,
     fetcher: Callable[[str, list[int]], list[dict[str, Any]]] | None = None,
+    fetcher_participantes: Callable[[], dict[str, str]] | None = None,
     max_peticiones: int = MAX_PETICIONES_DEFECTO,
     ventana_horas: int = VENTANA_HORAS_DEFECTO,
     comision: float = COMISION_EXCHANGE_DEFECTO,
     casas: list[str] | None = None,
     ahora: datetime | None = None,
-    pausa_seg: float = 0.6,
+    pausa_seg: float = PAUSA_SEG_DEFECTO,
 ) -> dict[str, Any]:
-    """Punto de entrada testeable. Sin clave: cero llamadas, payload intacto."""
+    """Punto de entrada testeable. Sin clave: cero llamadas, payload intacto.
+
+    El presupuesto duro incluye la petición de /participants que resuelve
+    los nombres (odds-by-tournaments solo trae IDs): se reserva 1 y el
+    resto va a cuotas. Si los eventos ya trajeran nombres, esa petición
+    se ahorra y el total queda por debajo del presupuesto.
+    """
     ahora = ahora or datetime.now(timezone.utc)
     if not api_key:
-        return {"peticiones": 0, "partidos_con_cuota": 0, "sin_emparejar": 0, "omitido": True}
+        return {
+            "peticiones": 0,
+            "partidos_con_cuota": 0,
+            "sin_emparejar": 0,
+            "fuera_ventana": 0,
+            "omitido": True,
+        }
     fetcher = fetcher or descargar_oddspapi(api_key)
     casas = casas or CASAS_DEFECTO
     codigos = ligas_necesarias(payload.get("partidos") or [], ahora, ventana_horas)
-    plan = planificar_peticiones(codigos, casas, max_peticiones)
+    # Reserva de 1 petición para participants; mínimo útil: 2 en total.
+    plan = planificar_peticiones(codigos, casas, max(0, max_peticiones - 1))
     eventos_por_casa: dict[str, list[dict[str, Any]]] = {}
     cache: dict[tuple[str, tuple[int, ...]], list[dict[str, Any]]] = {}
     peticiones = 0
@@ -443,7 +578,7 @@ def ejecutar(
             eventos = cache[clave_cache]
         else:
             if peticiones and pausa_seg:
-                time.sleep(pausa_seg)  # rate limit del endpoint: 0,5 s
+                time.sleep(pausa_seg)
             try:
                 eventos = fetcher(casa, tournament_ids)
             except Exception as exc:  # sin clave en el mensaje: no hay URL
@@ -451,8 +586,31 @@ def ejecutar(
                 eventos = []
             peticiones += 1
             cache[clave_cache] = eventos
+            print(
+                f"[CUOTAS] {casa} ligas {tournament_ids}: {len(eventos)} eventos."
+            )
         eventos_por_casa.setdefault(casa, []).extend(eventos)
-    resumen = enriquecer(payload, eventos_por_casa, ahora, comision)
+    if eventos_por_casa and _faltan_nombres(eventos_por_casa):
+        if peticiones >= max_peticiones:
+            print("[CUOTAS] Sin presupuesto para /participants: eventos sin nombres.")
+        else:
+            if peticiones and pausa_seg:
+                time.sleep(pausa_seg)
+            fetcher_participantes = fetcher_participantes or descargar_participantes(api_key)
+            try:
+                participantes = fetcher_participantes()
+            except Exception as exc:
+                print(f"[CUOTAS] participants: error {type(exc).__name__}, sin nombres.")
+                participantes = {}
+            peticiones += 1
+            resueltos = resolver_nombres(eventos_por_casa, participantes)
+            print(
+                f"[CUOTAS] participants: {len(participantes)} nombres, "
+                f"{resueltos} lados resueltos."
+            )
+    resumen = enriquecer(payload, eventos_por_casa, ahora, comision, ventana_horas)
+    if resumen["partidos_con_cuota"] == 0:
+        _muestra_diagnostico(eventos_por_casa)
     payload["cuotas_reales"] = {
         "proveedor": "OddsPapi",
         "capturada_utc": ahora.strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -461,7 +619,6 @@ def ejecutar(
         **resumen,
     }
     return {"peticiones": peticiones, "omitido": False, **resumen}
-
 
 def main(argv: list[str] | None = None) -> int:
     argv = argv if argv is not None else sys.argv[1:]
@@ -486,7 +643,7 @@ def main(argv: list[str] | None = None) -> int:
     ruta.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(
         "[CUOTAS] {peticiones} peticiones, {partidos_con_cuota} partidos con cuota, "
-        "{sin_emparejar} sin emparejar.".format(**resumen)
+        "{sin_emparejar} sin emparejar, {fuera_ventana} fuera de ventana.".format(**resumen)
     )
     return 0
 
