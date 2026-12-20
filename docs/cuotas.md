@@ -26,9 +26,16 @@ Fuentes: [OddsPapi pricing](https://oddspapi.io/us/pricing),
 
 - `GET /v4/odds-by-tournaments`: una casa por llamada; hasta 5 ligas por
   llamada (3 si es exchange). Solo se piden ligas con partidos en 48 h.
-- Peor caso (9 ligas activas, 3 casas): 2 (Pinnacle) + 3 (Betfair) + 2
-  (bet365.es) = 7 peticiones/ejecución.
-- **Presupuesto duro: 4 peticiones/ejecución** (`CUOTAS_MAX_PETICIONES`).
+- Ese endpoint **no devuelve nombres de equipos**: solo `participant1Id`/
+  `participant2Id` (ningún `verbosity` los añade; el nivel 2 solo suma
+  `externalProviders`). Por eso se reserva **1 petición** para
+  `GET /v4/participants?sportId=10`, que mapea id → nombre. Sin esto, la
+  primera ejecución real emparejó 0 partidos.
+- **Presupuesto duro: 4 peticiones/ejecución en total**
+  (`CUOTAS_MAX_PETICIONES`), incluida la de participants. Quedan hasta 3
+  de cuotas: Pinnacle cubre todas las ligas activas (2 llamadas como
+  mucho), Betfair las ligas más cercanas (1 llamada, 3 ligas) y bet365.es
+  solo entra si hay pocas ligas activas y sobra presupuesto.
   A 2 ejecuciones/día: máximo ~240/mes, dentro de las 250 gratis.
   Prioridad: Pinnacle (referencia sharp) → Betfair → bet365.es, ligas por
   cercanía del primer partido.
@@ -42,10 +49,11 @@ Fuentes: [OddsPapi pricing](https://oddspapi.io/us/pricing),
 3. En GitHub: repo → **Settings → Secrets and variables → Actions →
    New repository secret** → nombre `ODDS_API_KEY`, valor tu clave.
 4. Lanzar el workflow a mano (Actions → Actualizar partidos Over →
-   Run workflow) y comprobar en el log la línea `[CUOTAS] …`.
-   La primera vez conviene verificar que los tournamentId de
-   `scripts/cuotas.py` coinciden con `GET /v4/tournaments?sportId=10`
-   y que los partidos emparejan (el resumen cuenta los no emparejados).
+   Run workflow) y comprobar en el log las líneas `[CUOTAS] …`: una por
+   petición con los eventos recibidos, la de `participants` con los lados
+   resueltos y el resumen final (con cuota / sin emparejar / fuera de
+   ventana). Si no empareja ninguno, el log muestra una muestra de hasta
+   3 eventos recibidos para diagnosticar.
 
 ## Qué guarda cada mercado (`cuota_real`)
 
