@@ -1,5 +1,5 @@
-const CACHE_ESTATICO = "chivato-over-static-v2";
-const CACHE_DATOS = "chivato-over-data-v2";
+const CACHE_ESTATICO = "chivato-over-static-v3";
+const CACHE_DATOS = "chivato-over-data-v3";
 
 const ASSETS_ESTATICOS = [
   "./",
