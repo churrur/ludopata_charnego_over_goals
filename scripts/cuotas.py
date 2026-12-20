@@ -80,6 +80,15 @@ SPORT_ID_FUTBOL = 10
 # Se pausa 1,1 s por margen (las llamadas rechazadas también gastan cuota).
 PAUSA_SEG_DEFECTO = 1.1
 COMISION_EXCHANGE_DEFECTO = 0.02  # 2% Betfair España (paquete básico)
+# Encogimiento hacia el mercado (fase 3): prob_ajustada = a*modelo+(1-a)*mercado.
+# Fase 2: log-loss Over2.5 a=1:0,6824 a=0,5:0,6724 a=0,25:0,6693 a=0:0,6675.
+# a=0,25 conserva señal sin creerse el desacuerdo entero con el precio.
+A_ENCOGIMIENTO_DEFECTO = 0.25
+# Ligas donde el modelo rindió peor en fase 2 (ROI MaxC EV>=5%: BL1 -14,4%,
+# FL1 -10,6%): aviso en tarjeta, no borrado. Decisión final de John.
+LIGAS_AVISO = {"BL1", "FL1"}
+# Umbral de señal en papel: EV ajustado (a=0,25) >= 2%.
+UMBRAL_SENAL_EV_AJUSTADO = 2.0
 
 # Alias mínimos para emparejar nombres cortos de la app con los del proveedor.
 ALIAS_EQUIPOS: dict[str, str] = {
@@ -164,6 +173,14 @@ def cuota_efectiva(cuota: float, es_exchange: bool, comision: float) -> float:
 
 def ev_pct(prob_modelo: float, cuota: float) -> float:
     return (prob_modelo * cuota - 1.0) * 100.0
+
+
+def prob_ajustada(prob_modelo: float, prob_mercado: float | None,
+                  a: float = A_ENCOGIMIENTO_DEFECTO) -> float | None:
+    """Probabilidad encogida hacia el mercado sin margen; None sin mercado."""
+    if prob_mercado is None:
+        return None
+    return a * prob_modelo + (1.0 - a) * prob_mercado
 
 
 def _parse_fecha(texto: str | None) -> datetime | None:
@@ -380,12 +397,14 @@ def enriquecer(
             continue
         # Cuotas por casa para este partido (solo casas que emparejan).
         por_casa: dict[str, dict[str, dict[str, Any]]] = {}
+        fixture_por_casa: dict[str, Any] = {}
         for casa, eventos in eventos_por_casa.items():
             evento = emparejar_evento(partido, eventos)
             if evento is not None:
                 cuotas = extraer_cuotas_evento(evento, casa)
                 if cuotas:
                     por_casa[casa] = cuotas
+                    fixture_por_casa[casa] = evento.get("fixtureId")
         if not por_casa:
             sin_emparejar += 1
             continue
@@ -426,6 +445,7 @@ def enriquecer(
                 }
                 if prob_mercado is None:
                     prob_mercado = prob_sharp
+            p_aj = prob_ajustada(prob_modelo, prob_mercado)
             mercado["cuota_real"] = {
                 "casa": NOMBRES_CASA.get(casa, casa),
                 "casa_slug": casa,
@@ -439,6 +459,11 @@ def enriquecer(
                 "prob_mercado_sin_margen_pct": round(prob_mercado * 100, 1) if prob_mercado else None,
                 "ev_pct": round(ev_pct(prob_modelo, datos["cuota_over"]), 1),
                 "ev_neto_pct": round(ev_pct(prob_modelo, efectiva), 1),
+                "prob_ajustada_pct": round(p_aj * 100, 1) if p_aj is not None else None,
+                "ev_ajustado_pct": round(ev_pct(p_aj, efectiva), 1) if p_aj is not None else None,
+                "factor_encogimiento_a": A_ENCOGIMIENTO_DEFECTO,
+                "fixture_id": fixture_por_casa.get(casa),
+                "aviso_liga": (partido.get("liga") or {}).get("codigo") in LIGAS_AVISO,
                 "referencia_sharp": referencia,
             }
             partido_con_cuota = True
@@ -620,6 +645,59 @@ def ejecutar(
     }
     return {"peticiones": peticiones, "omitido": False, **resumen}
 
+def registrar_senales(payload: dict[str, Any], ruta: Path,
+                      umbral: float = UMBRAL_SENAL_EV_AJUSTADO) -> int:
+    """Append-only: primera señal por fixture+mercado+casa con EV ajustado.
+
+    Registro derivado mínimo (una cuota por señal) para evaluar CLV en
+    papel; nunca payloads crudos. Ver docs/senales-clv.md.
+    """
+    existentes: set[str] = set()
+    if ruta.exists():
+        for linea in ruta.read_text(encoding="utf-8").splitlines():
+            try:
+                existentes.add(json.loads(linea)["signal_id"])
+            except Exception:
+                continue
+    nuevas = []
+    for partido in payload.get("partidos") or []:
+        for clave, mercado in (partido.get("mercados") or {}).items():
+            cr = mercado.get("cuota_real") if isinstance(mercado, dict) else None
+            if not cr or not cr.get("fixture_id"):
+                continue
+            if (cr.get("ev_ajustado_pct") or -999) < umbral:
+                continue
+            sid = f"{cr['fixture_id']}:{clave}:{cr['casa_slug']}"
+            if sid in existentes:
+                continue
+            existentes.add(sid)
+            nuevas.append({
+                "signal_id": sid,
+                "capturada_en": cr["capturada_utc"],
+                "fixture_id": cr["fixture_id"],
+                "liga": (partido.get("liga") or {}).get("codigo"),
+                "local": partido.get("local"), "visitante": partido.get("visitante"),
+                "kickoff": partido.get("fecha_utc"),
+                "mercado": clave, "market_id": MERCADOS_TOTALS.get(clave),
+                "bookmaker": cr["casa_slug"],
+                "cuota_capturada": cr["cuota_over"],
+                "cuota_efectiva": cr["cuota_efectiva_over"],
+                "prob_modelo_pct": mercado.get("prob_pct"),
+                "prob_mercado_sin_margen_pct": cr["prob_mercado_sin_margen_pct"],
+                "prob_ajustada_pct": cr["prob_ajustada_pct"],
+                "ev_bruto_pct": cr["ev_neto_pct"],
+                "ev_ajustado_pct": cr["ev_ajustado_pct"],
+                "umbral_ev_ajustado": umbral,
+                "estado": "pendiente", "cierre": None,
+            })
+    if nuevas:
+        ruta.parent.mkdir(parents=True, exist_ok=True)
+        with ruta.open("a", encoding="utf-8") as f:
+            for s in nuevas:
+                f.write(json.dumps(s, ensure_ascii=False) + "\n")
+    return len(nuevas)
+
+
 def main(argv: list[str] | None = None) -> int:
     argv = argv if argv is not None else sys.argv[1:]
     ruta = Path(argv[0]) if argv else Path("data/partidos_hoy.json")
@@ -641,6 +719,9 @@ def main(argv: list[str] | None = None) -> int:
         casas=casas or None,
     )
     ruta.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    n_senales = registrar_senales(payload, ruta.parent / "senales.jsonl")
+    if n_senales:
+        print(f"[CUOTAS] {n_senales} señales en papel registradas.")
     print(
         "[CUOTAS] {peticiones} peticiones, {partidos_con_cuota} partidos con cuota, "
         "{sin_emparejar} sin emparejar, {fuera_ventana} fuera de ventana.".format(**resumen)
