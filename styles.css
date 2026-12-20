@@ -457,7 +457,7 @@ button:focus-visible {
   border: 1px solid rgba(127, 142, 163, 0.35);
 }
 
-/* Equipos y xG */
+/* Equipos y goles esperados (λ) */
 .equipos-bloque {
   display: flex;
   align-items: center;
@@ -512,6 +512,13 @@ button:focus-visible {
 .xg-detalle {
   display: block;
   font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.fuente-modelo {
+  margin: 0;
+  font-size: 0.74rem;
+  font-weight: 700;
   color: var(--text-muted);
 }
 
@@ -630,6 +637,12 @@ button:focus-visible {
   border: 1px solid rgba(255, 107, 44, 0.5);
 }
 
+.ev-resultado--objetivo {
+  background: var(--neon-amber-soft);
+  color: #ffcf6b;
+  border: 1px solid rgba(255, 179, 0, 0.38);
+}
+
 /* Estado vacío */
 .estado-vacio {
   background: var(--surface);
@@ -684,6 +697,10 @@ button:focus-visible {
 
 .footer-colegueo strong {
   color: var(--neon-amber);
+}
+
+.footer-colegueo p + p {
+  margin-top: 8px;
 }
 
 /* Responsive Tablet & Desktop */
