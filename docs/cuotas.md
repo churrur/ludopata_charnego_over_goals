@@ -61,6 +61,25 @@ Configuración opcional por variables de entorno del workflow:
 `CUOTAS_MAX_PETICIONES`, `CUOTAS_VENTANA_HORAS`, `CUOTAS_BOOKMAKERS`
 (lista separada por comas), `CUOTAS_COMISION_EXCHANGE`.
 
+
+## Paso de workflow (pendiente de pegar a mano)
+
+La integración de GitHub usada para preparar esta rama no tiene permiso
+para editar archivos de `.github/workflows/` (403), así que este paso hay
+que añadirlo a mano en `.github/workflows/actualizar_partidos.yml`, justo
+después del paso «Ejecutar análisis Poisson de partidos» y antes del de
+commit:
+
+```yaml
+      - name: Enriquecer con cuotas reales (OddsPapi, opcional)
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python scripts/cuotas.py
+```
+
+Sin el secreto, el paso se salta limpio y no hace ninguna llamada. No
+cambia el cron (2/día) ni las llamadas a football-data.org.
+
 ## Límites y términos
 
 - Pinnacle en self-serve va con 30 s de delay (`pinnacle+30`); para
