@@ -31,6 +31,11 @@ jobs:
           FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
         run: python scripts/analizar_overs.py
 
+      - name: Enriquecer con cuotas reales (OddsPapi, opcional)
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python scripts/cuotas.py
+
       - name: Hacer commit y push si hay cambios en partidos_hoy.json
         run: |
           if git diff --quiet data/partidos_hoy.json && [ -z "$(git status --porcelain data/partidos_hoy.json)" ]; then
