@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-21T07:01:46Z",
+  "actualizado_utc": "2026-12-21T16:56:45Z",
   "cuotas_minimas": {
     "over_1_5": 1.4,
     "over_2_5": 1.7,
@@ -71,7 +71,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6945,
+          "prob": 0.6944,
           "prob_pct": 69.4,
           "cuota_justa": 1.44,
           "cuota_value": 1.51,
@@ -81,7 +81,7 @@
           "es_chiquicuota": true
         },
         "over_3_5": {
-          "prob": 0.4815,
+          "prob": 0.4814,
           "prob_pct": 48.1,
           "cuota_justa": 2.08,
           "cuota_value": 2.18,
@@ -112,7 +112,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.861,
+          "prob": 0.8609,
           "prob_pct": 86.1,
           "cuota_justa": 1.16,
           "cuota_value": 1.22,
@@ -122,7 +122,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6554,
+          "prob": 0.6553,
           "prob_pct": 65.5,
           "cuota_justa": 1.53,
           "cuota_value": 1.6,
@@ -132,7 +132,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.4361,
+          "prob": 0.436,
           "prob_pct": 43.6,
           "cuota_justa": 2.29,
           "cuota_value": 2.41,
@@ -163,7 +163,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8582,
+          "prob": 0.8581,
           "prob_pct": 85.8,
           "cuota_justa": 1.17,
           "cuota_value": 1.22,
@@ -175,17 +175,17 @@
             "casa": "Betfair Exchange",
             "casa_slug": "betfair-ex",
             "es_exchange": true,
-            "cuota_over": 1.18,
-            "cuota_under": 6.2,
-            "cuota_efectiva_over": 1.176,
+            "cuota_over": 1.19,
+            "cuota_under": 6.0,
+            "cuota_efectiva_over": 1.186,
             "comision_pct": 2.0,
-            "liquidez_eur": 843.53,
-            "capturada_utc": "2026-12-21T07:01:46Z",
-            "prob_mercado_sin_margen_pct": 84.0,
-            "ev_pct": 1.3,
-            "ev_neto_pct": 1.0,
-            "prob_ajustada_pct": 84.5,
-            "ev_ajustado_pct": -0.6,
+            "liquidez_eur": 3060.99,
+            "capturada_utc": "2026-12-21T16:56:45Z",
+            "prob_mercado_sin_margen_pct": 83.4,
+            "ev_pct": 2.1,
+            "ev_neto_pct": 1.8,
+            "prob_ajustada_pct": 84.0,
+            "ev_ajustado_pct": -0.3,
             "factor_encogimiento_a": 0.25,
             "fixture_id": "id1000001772221504",
             "aviso_liga": false,
@@ -193,7 +193,7 @@
           }
         },
         "over_2_5": {
-          "prob": 0.6505,
+          "prob": 0.6504,
           "prob_pct": 65.0,
           "cuota_justa": 1.54,
           "cuota_value": 1.61,
@@ -202,29 +202,29 @@
           "capada_por_minimo": true,
           "es_chiquicuota": false,
           "cuota_real": {
-            "casa": "Betfair Exchange",
-            "casa_slug": "betfair-ex",
-            "es_exchange": true,
-            "cuota_over": 1.57,
-            "cuota_under": 2.72,
-            "cuota_efectiva_over": 1.559,
-            "comision_pct": 2.0,
-            "liquidez_eur": 201.93,
-            "capturada_utc": "2026-12-21T07:01:46Z",
-            "prob_mercado_sin_margen_pct": 63.4,
-            "ev_pct": 2.1,
-            "ev_neto_pct": 1.4,
-            "prob_ajustada_pct": 63.8,
-            "ev_ajustado_pct": -0.5,
+            "casa": "Pinnacle",
+            "casa_slug": "pinnacle+30",
+            "es_exchange": false,
+            "cuota_over": 1.602,
+            "cuota_under": 2.45,
+            "cuota_efectiva_over": 1.602,
+            "comision_pct": 0,
+            "liquidez_eur": null,
+            "capturada_utc": "2026-12-21T16:56:45Z",
+            "prob_mercado_sin_margen_pct": 60.5,
+            "ev_pct": 4.2,
+            "ev_neto_pct": 4.2,
+            "prob_ajustada_pct": 61.6,
+            "ev_ajustado_pct": -1.3,
             "factor_encogimiento_a": 0.25,
             "fixture_id": "id1000001772221504",
             "aviso_liga": false,
             "referencia_sharp": {
               "casa": "Pinnacle",
               "casa_slug": "pinnacle+30",
-              "cuota_over": 1.543,
-              "cuota_under": 2.58,
-              "prob_mercado_sin_margen_pct": 62.6
+              "cuota_over": 1.602,
+              "cuota_under": 2.45,
+              "prob_mercado_sin_margen_pct": 60.5
             }
           }
         },
@@ -241,26 +241,26 @@
             "casa": "Betfair Exchange",
             "casa_slug": "betfair-ex",
             "es_exchange": true,
-            "cuota_over": 2.42,
-            "cuota_under": 1.69,
-            "cuota_efectiva_over": 2.392,
+            "cuota_over": 2.52,
+            "cuota_under": 1.64,
+            "cuota_efectiva_over": 2.49,
             "comision_pct": 2.0,
-            "liquidez_eur": 427.85,
-            "capturada_utc": "2026-12-21T07:01:46Z",
-            "prob_mercado_sin_margen_pct": 41.1,
-            "ev_pct": 4.2,
-            "ev_neto_pct": 3.0,
-            "prob_ajustada_pct": 41.6,
-            "ev_ajustado_pct": -0.5,
+            "liquidez_eur": 82.14,
+            "capturada_utc": "2026-12-21T16:56:45Z",
+            "prob_mercado_sin_margen_pct": 39.4,
+            "ev_pct": 8.5,
+            "ev_neto_pct": 7.2,
+            "prob_ajustada_pct": 40.3,
+            "ev_ajustado_pct": 0.4,
             "factor_encogimiento_a": 0.25,
             "fixture_id": "id1000001772221504",
             "aviso_liga": false,
             "referencia_sharp": {
               "casa": "Pinnacle",
               "casa_slug": "pinnacle+30",
-              "cuota_over": 2.31,
-              "cuota_under": 1.657,
-              "prob_mercado_sin_margen_pct": 41.8
+              "cuota_over": 2.46,
+              "cuota_under": 1.602,
+              "prob_mercado_sin_margen_pct": 39.4
             }
           }
         }
@@ -306,7 +306,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3933,
+          "prob": 0.3932,
           "prob_pct": 39.3,
           "cuota_justa": 2.54,
           "cuota_value": 2.67,
@@ -337,7 +337,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8221,
+          "prob": 0.822,
           "prob_pct": 82.2,
           "cuota_justa": 1.22,
           "cuota_value": 1.28,
@@ -388,7 +388,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.814,
+          "prob": 0.8139,
           "prob_pct": 81.4,
           "cuota_justa": 1.23,
           "cuota_value": 1.29,
@@ -400,17 +400,17 @@
             "casa": "Betfair Exchange",
             "casa_slug": "betfair-ex",
             "es_exchange": true,
-            "cuota_over": 1.1,
-            "cuota_under": 10.5,
-            "cuota_efectiva_over": 1.098,
+            "cuota_over": 1.07,
+            "cuota_under": 13.0,
+            "cuota_efectiva_over": 1.069,
             "comision_pct": 2.0,
-            "liquidez_eur": 3367.86,
-            "capturada_utc": "2026-12-21T07:01:46Z",
-            "prob_mercado_sin_margen_pct": 90.5,
-            "ev_pct": -10.5,
-            "ev_neto_pct": -10.6,
-            "prob_ajustada_pct": 88.2,
-            "ev_ajustado_pct": -3.1,
+            "liquidez_eur": 8241.29,
+            "capturada_utc": "2026-12-21T16:56:45Z",
+            "prob_mercado_sin_margen_pct": 92.4,
+            "ev_pct": -12.9,
+            "ev_neto_pct": -13.0,
+            "prob_ajustada_pct": 89.6,
+            "ev_ajustado_pct": -4.2,
             "factor_encogimiento_a": 0.25,
             "fixture_id": "id1000023872531084",
             "aviso_liga": false,
@@ -418,8 +418,8 @@
           }
         },
         "over_2_5": {
-          "prob": 0.5826,
-          "prob_pct": 58.3,
+          "prob": 0.5825,
+          "prob_pct": 58.2,
           "cuota_justa": 1.72,
           "cuota_value": 1.8,
           "cuota_minima": 1.7,
@@ -430,32 +430,32 @@
             "casa": "Betfair Exchange",
             "casa_slug": "betfair-ex",
             "es_exchange": true,
-            "cuota_over": 1.31,
-            "cuota_under": 4.12,
-            "cuota_efectiva_over": 1.304,
+            "cuota_over": 1.25,
+            "cuota_under": 4.7,
+            "cuota_efectiva_over": 1.245,
             "comision_pct": 2.0,
-            "liquidez_eur": 8.51,
-            "capturada_utc": "2026-12-21T07:01:46Z",
-            "prob_mercado_sin_margen_pct": 75.9,
-            "ev_pct": -23.7,
-            "ev_neto_pct": -24.0,
-            "prob_ajustada_pct": 71.5,
-            "ev_ajustado_pct": -6.8,
+            "liquidez_eur": 820.15,
+            "capturada_utc": "2026-12-21T16:56:45Z",
+            "prob_mercado_sin_margen_pct": 79.0,
+            "ev_pct": -27.2,
+            "ev_neto_pct": -27.5,
+            "prob_ajustada_pct": 73.8,
+            "ev_ajustado_pct": -8.1,
             "factor_encogimiento_a": 0.25,
             "fixture_id": "id1000023872531084",
             "aviso_liga": false,
             "referencia_sharp": {
               "casa": "Pinnacle",
               "casa_slug": "pinnacle+30",
-              "cuota_over": 1.272,
-              "cuota_under": 3.81,
-              "prob_mercado_sin_margen_pct": 75.0
+              "cuota_over": 1.191,
+              "cuota_under": 4.59,
+              "prob_mercado_sin_margen_pct": 79.4
             }
           }
         },
         "over_3_5": {
-          "prob": 0.3586,
-          "prob_pct": 35.9,
+          "prob": 0.3585,
+          "prob_pct": 35.8,
           "cuota_justa": 2.79,
           "cuota_value": 2.93,
           "cuota_minima": 2.2,
@@ -466,26 +466,26 @@
             "casa": "Betfair Exchange",
             "casa_slug": "betfair-ex",
             "es_exchange": true,
-            "cuota_over": 1.79,
-            "cuota_under": 2.25,
-            "cuota_efectiva_over": 1.774,
+            "cuota_over": 1.64,
+            "cuota_under": 2.54,
+            "cuota_efectiva_over": 1.627,
             "comision_pct": 2.0,
-            "liquidez_eur": 129.55,
-            "capturada_utc": "2026-12-21T07:01:46Z",
-            "prob_mercado_sin_margen_pct": 55.7,
-            "ev_pct": -35.8,
-            "ev_neto_pct": -36.4,
-            "prob_ajustada_pct": 50.7,
-            "ev_ajustado_pct": -10.0,
+            "liquidez_eur": 492.9,
+            "capturada_utc": "2026-12-21T16:56:45Z",
+            "prob_mercado_sin_margen_pct": 60.8,
+            "ev_pct": -41.2,
+            "ev_neto_pct": -41.7,
+            "prob_ajustada_pct": 54.5,
+            "ev_ajustado_pct": -11.3,
             "factor_encogimiento_a": 0.25,
             "fixture_id": "id1000023872531084",
             "aviso_liga": false,
             "referencia_sharp": {
               "casa": "Pinnacle",
               "casa_slug": "pinnacle+30",
-              "cuota_over": 1.74,
-              "cuota_under": 2.13,
-              "prob_mercado_sin_margen_pct": 55.0
+              "cuota_over": 1.537,
+              "cuota_under": 2.49,
+              "prob_mercado_sin_margen_pct": 61.8
             }
           }
         }
@@ -607,7 +607,7 @@
       "visitante": "Estoril Praia",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 2.03,
+        "local": 2.02,
         "visitante": 0.84,
         "total": 2.86
       },
@@ -626,30 +626,30 @@
             "casa_slug": "betfair-ex",
             "es_exchange": true,
             "cuota_over": 1.12,
-            "cuota_under": 7.8,
+            "cuota_under": 8.2,
             "cuota_efectiva_over": 1.118,
             "comision_pct": 2.0,
-            "liquidez_eur": 1921.02,
-            "capturada_utc": "2026-12-21T07:01:46Z",
-            "prob_mercado_sin_margen_pct": 87.4,
+            "liquidez_eur": 2119.4,
+            "capturada_utc": "2026-12-21T16:56:45Z",
+            "prob_mercado_sin_margen_pct": 88.0,
             "ev_pct": -11.5,
             "ev_neto_pct": -11.7,
-            "prob_ajustada_pct": 85.3,
-            "ev_ajustado_pct": -4.6,
+            "prob_ajustada_pct": 85.7,
+            "ev_ajustado_pct": -4.2,
             "factor_encogimiento_a": 0.25,
             "fixture_id": "id1000023872531088",
             "aviso_liga": false,
             "referencia_sharp": {
               "casa": "Pinnacle",
               "casa_slug": "pinnacle+30",
-              "cuota_over": 1.11,
-              "cuota_under": 6.63,
-              "prob_mercado_sin_margen_pct": 85.7
+              "cuota_over": 1.111,
+              "cuota_under": 6.79,
+              "prob_mercado_sin_margen_pct": 85.9
             }
           }
         },
         "over_2_5": {
-          "prob": 0.5458,
+          "prob": 0.5457,
           "prob_pct": 54.6,
           "cuota_justa": 1.83,
           "cuota_value": 1.92,
@@ -661,31 +661,31 @@
             "casa": "Betfair Exchange",
             "casa_slug": "betfair-ex",
             "es_exchange": true,
-            "cuota_over": 1.37,
-            "cuota_under": 3.32,
-            "cuota_efectiva_over": 1.363,
+            "cuota_over": 1.38,
+            "cuota_under": 3.43,
+            "cuota_efectiva_over": 1.372,
             "comision_pct": 2.0,
-            "liquidez_eur": 910.39,
-            "capturada_utc": "2026-12-21T07:01:46Z",
-            "prob_mercado_sin_margen_pct": 70.8,
-            "ev_pct": -25.2,
-            "ev_neto_pct": -25.6,
-            "prob_ajustada_pct": 66.7,
-            "ev_ajustado_pct": -9.1,
+            "liquidez_eur": 185.45,
+            "capturada_utc": "2026-12-21T16:56:45Z",
+            "prob_mercado_sin_margen_pct": 71.3,
+            "ev_pct": -24.7,
+            "ev_neto_pct": -25.1,
+            "prob_ajustada_pct": 67.1,
+            "ev_ajustado_pct": -7.9,
             "factor_encogimiento_a": 0.25,
             "fixture_id": "id1000023872531088",
             "aviso_liga": false,
             "referencia_sharp": {
               "casa": "Pinnacle",
               "casa_slug": "pinnacle+30",
-              "cuota_over": 1.354,
-              "cuota_under": 3.16,
-              "prob_mercado_sin_margen_pct": 70.0
+              "cuota_over": 1.359,
+              "cuota_under": 3.18,
+              "prob_mercado_sin_margen_pct": 70.1
             }
           }
         },
         "over_3_5": {
-          "prob": 0.3224,
+          "prob": 0.3223,
           "prob_pct": 32.2,
           "cuota_justa": 3.1,
           "cuota_value": 3.26,
@@ -694,29 +694,29 @@
           "capada_por_minimo": false,
           "es_chiquicuota": false,
           "cuota_real": {
-            "casa": "Pinnacle",
-            "casa_slug": "pinnacle+30",
-            "es_exchange": false,
-            "cuota_over": 1.952,
-            "cuota_under": 1.884,
-            "cuota_efectiva_over": 1.952,
-            "comision_pct": 0,
-            "liquidez_eur": null,
-            "capturada_utc": "2026-12-21T07:01:46Z",
-            "prob_mercado_sin_margen_pct": 49.1,
-            "ev_pct": -37.1,
-            "ev_neto_pct": -37.1,
-            "prob_ajustada_pct": 44.9,
-            "ev_ajustado_pct": -12.4,
+            "casa": "Betfair Exchange",
+            "casa_slug": "betfair-ex",
+            "es_exchange": true,
+            "cuota_over": 2.0,
+            "cuota_under": 1.97,
+            "cuota_efectiva_over": 1.98,
+            "comision_pct": 2.0,
+            "liquidez_eur": 4.77,
+            "capturada_utc": "2026-12-21T16:56:45Z",
+            "prob_mercado_sin_margen_pct": 49.6,
+            "ev_pct": -35.5,
+            "ev_neto_pct": -36.2,
+            "prob_ajustada_pct": 45.3,
+            "ev_ajustado_pct": -10.4,
             "factor_encogimiento_a": 0.25,
             "fixture_id": "id1000023872531088",
             "aviso_liga": false,
             "referencia_sharp": {
               "casa": "Pinnacle",
               "casa_slug": "pinnacle+30",
-              "cuota_over": 1.952,
-              "cuota_under": 1.884,
-              "prob_mercado_sin_margen_pct": 49.1
+              "cuota_over": 1.97,
+              "cuota_under": 1.877,
+              "prob_mercado_sin_margen_pct": 48.8
             }
           }
         }
@@ -844,7 +844,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7764,
+          "prob": 0.7765,
           "prob_pct": 77.6,
           "cuota_justa": 1.29,
           "cuota_value": 1.35,
@@ -1017,7 +1017,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2687,
+          "prob": 0.2686,
           "prob_pct": 26.9,
           "cuota_justa": 3.72,
           "cuota_value": 3.91,
@@ -1029,6 +1029,57 @@
       },
       "nivel": "trampa",
       "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
+    },
+    {
+      "id": 560705,
+      "liga": {
+        "codigo": "PL",
+        "nombre": "Premier League"
+      },
+      "fecha_utc": "2026-12-26T15:00:00Z",
+      "estado": "TIMED",
+      "local": "Everton",
+      "visitante": "Sunderland",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.51,
+        "visitante": 1.11,
+        "total": 2.62
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7493,
+          "prob_pct": 74.9,
+          "cuota_justa": 1.33,
+          "cuota_value": 1.4,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.4,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4858,
+          "prob_pct": 48.6,
+          "cuota_justa": 2.06,
+          "cuota_value": 2.16,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.16,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2677,
+          "prob_pct": 26.8,
+          "cuota_justa": 3.74,
+          "cuota_value": 3.92,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 3.92,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
     },
     {
       "id": 562034,
@@ -1082,57 +1133,6 @@
       "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
     },
     {
-      "id": 560705,
-      "liga": {
-        "codigo": "PL",
-        "nombre": "Premier League"
-      },
-      "fecha_utc": "2026-12-26T15:00:00Z",
-      "estado": "TIMED",
-      "local": "Everton",
-      "visitante": "Sunderland",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.51,
-        "visitante": 1.11,
-        "total": 2.62
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7493,
-          "prob_pct": 74.9,
-          "cuota_justa": 1.33,
-          "cuota_value": 1.4,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.4,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.4858,
-          "prob_pct": 48.6,
-          "cuota_justa": 2.06,
-          "cuota_value": 2.16,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 2.16,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.2676,
-          "prob_pct": 26.8,
-          "cuota_justa": 3.74,
-          "cuota_value": 3.92,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 3.92,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "trampa",
-      "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
-    },
-    {
       "id": 560708,
       "liga": {
         "codigo": "PL",
@@ -1170,7 +1170,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.263,
+          "prob": 0.2631,
           "prob_pct": 26.3,
           "cuota_justa": 3.8,
           "cuota_value": 3.99,
@@ -1221,7 +1221,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2625,
+          "prob": 0.2626,
           "prob_pct": 26.3,
           "cuota_justa": 3.81,
           "cuota_value": 4.0,
@@ -1425,7 +1425,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2505,
+          "prob": 0.2506,
           "prob_pct": 25.1,
           "cuota_justa": 3.99,
           "cuota_value": 4.19,
@@ -1468,31 +1468,31 @@
             "casa": "Betfair Exchange",
             "casa_slug": "betfair-ex",
             "es_exchange": true,
-            "cuota_over": 1.29,
-            "cuota_under": 4.22,
-            "cuota_efectiva_over": 1.284,
+            "cuota_over": 1.27,
+            "cuota_under": 4.6,
+            "cuota_efectiva_over": 1.265,
             "comision_pct": 2.0,
-            "liquidez_eur": 315.55,
-            "capturada_utc": "2026-12-21T07:01:46Z",
-            "prob_mercado_sin_margen_pct": 76.6,
-            "ev_pct": -5.9,
-            "ev_neto_pct": -6.3,
-            "prob_ajustada_pct": 75.7,
-            "ev_ajustado_pct": -2.8,
+            "liquidez_eur": 116.26,
+            "capturada_utc": "2026-12-21T16:56:45Z",
+            "prob_mercado_sin_margen_pct": 78.4,
+            "ev_pct": -7.4,
+            "ev_neto_pct": -7.8,
+            "prob_ajustada_pct": 77.0,
+            "ev_ajustado_pct": -2.6,
             "factor_encogimiento_a": 0.25,
             "fixture_id": "id1000023872531080",
             "aviso_liga": false,
             "referencia_sharp": {
               "casa": "Pinnacle",
               "casa_slug": "pinnacle+30",
-              "cuota_over": 1.271,
-              "cuota_under": 3.86,
-              "prob_mercado_sin_margen_pct": 75.2
+              "cuota_over": 1.243,
+              "cuota_under": 4.22,
+              "prob_mercado_sin_margen_pct": 77.2
             }
           }
         },
         "over_2_5": {
-          "prob": 0.4613,
+          "prob": 0.4612,
           "prob_pct": 46.1,
           "cuota_justa": 2.17,
           "cuota_value": 2.28,
@@ -1501,29 +1501,29 @@
           "capada_por_minimo": false,
           "es_chiquicuota": false,
           "cuota_real": {
-            "casa": "Betfair Exchange",
-            "casa_slug": "betfair-ex",
-            "es_exchange": true,
-            "cuota_over": 1.9,
-            "cuota_under": 2.08,
-            "cuota_efectiva_over": 1.882,
-            "comision_pct": 2.0,
-            "liquidez_eur": 1.33,
-            "capturada_utc": "2026-12-21T07:01:46Z",
-            "prob_mercado_sin_margen_pct": 52.3,
-            "ev_pct": -12.4,
-            "ev_neto_pct": -13.2,
-            "prob_ajustada_pct": 50.7,
-            "ev_ajustado_pct": -4.5,
+            "casa": "bet365.es",
+            "casa_slug": "bet365.es",
+            "es_exchange": false,
+            "cuota_over": 1.8,
+            "cuota_under": 2.0,
+            "cuota_efectiva_over": 1.8,
+            "comision_pct": 0,
+            "liquidez_eur": null,
+            "capturada_utc": "2026-12-21T16:56:45Z",
+            "prob_mercado_sin_margen_pct": 52.6,
+            "ev_pct": -17.0,
+            "ev_neto_pct": -17.0,
+            "prob_ajustada_pct": 51.0,
+            "ev_ajustado_pct": -8.2,
             "factor_encogimiento_a": 0.25,
             "fixture_id": "id1000023872531080",
             "aviso_liga": false,
             "referencia_sharp": {
               "casa": "Pinnacle",
               "casa_slug": "pinnacle+30",
-              "cuota_over": 1.854,
-              "cuota_under": 2.02,
-              "prob_mercado_sin_margen_pct": 52.1
+              "cuota_over": 1.751,
+              "cuota_under": 2.16,
+              "prob_mercado_sin_margen_pct": 55.2
             }
           }
         },
@@ -1540,26 +1540,26 @@
             "casa": "Betfair Exchange",
             "casa_slug": "betfair-ex",
             "es_exchange": true,
-            "cuota_over": 3.32,
-            "cuota_under": 1.42,
-            "cuota_efectiva_over": 3.274,
+            "cuota_over": 3.1,
+            "cuota_under": 1.46,
+            "cuota_efectiva_over": 3.058,
             "comision_pct": 2.0,
-            "liquidez_eur": 13.91,
-            "capturada_utc": "2026-12-21T07:01:46Z",
-            "prob_mercado_sin_margen_pct": 30.0,
-            "ev_pct": -18.1,
-            "ev_neto_pct": -19.2,
-            "prob_ajustada_pct": 28.6,
-            "ev_ajustado_pct": -6.3,
+            "liquidez_eur": 6.37,
+            "capturada_utc": "2026-12-21T16:56:45Z",
+            "prob_mercado_sin_margen_pct": 32.0,
+            "ev_pct": -23.5,
+            "ev_neto_pct": -24.6,
+            "prob_ajustada_pct": 30.2,
+            "ev_ajustado_pct": -7.7,
             "factor_encogimiento_a": 0.25,
             "fixture_id": "id1000023872531080",
             "aviso_liga": false,
             "referencia_sharp": {
               "casa": "Pinnacle",
               "casa_slug": "pinnacle+30",
-              "cuota_over": 3.11,
-              "cuota_under": 1.381,
-              "prob_mercado_sin_margen_pct": 30.8
+              "cuota_over": 2.9,
+              "cuota_under": 1.436,
+              "prob_mercado_sin_margen_pct": 33.1
             }
           }
         }
@@ -1585,7 +1585,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7195,
+          "prob": 0.7196,
           "prob_pct": 72.0,
           "cuota_justa": 1.39,
           "cuota_value": 1.46,
@@ -1595,7 +1595,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4471,
+          "prob": 0.4472,
           "prob_pct": 44.7,
           "cuota_justa": 2.24,
           "cuota_value": 2.35,
@@ -1605,7 +1605,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2349,
+          "prob": 0.235,
           "prob_pct": 23.5,
           "cuota_justa": 4.26,
           "cuota_value": 4.47,
@@ -1646,7 +1646,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4462,
+          "prob": 0.4463,
           "prob_pct": 44.6,
           "cuota_justa": 2.24,
           "cuota_value": 2.35,
@@ -1789,7 +1789,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.5758,
+          "prob": 0.5759,
           "prob_pct": 57.6,
           "cuota_justa": 1.74,
           "cuota_value": 1.82,
@@ -1799,7 +1799,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.2915,
+          "prob": 0.2916,
           "prob_pct": 29.2,
           "cuota_justa": 3.43,
           "cuota_value": 3.6,
@@ -1809,12 +1809,12 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.1223,
+          "prob": 0.1224,
           "prob_pct": 12.2,
-          "cuota_justa": 8.18,
-          "cuota_value": 8.59,
+          "cuota_justa": 8.17,
+          "cuota_value": 8.58,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 8.59,
+          "cuota_objetivo": 8.58,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -1825,7 +1825,7 @@
   ],
   "cuotas_reales": {
     "proveedor": "OddsPapi",
-    "capturada_utc": "2026-12-21T07:01:46Z",
+    "capturada_utc": "2026-12-21T16:56:45Z",
     "peticiones": 4,
     "casas": [
       "pinnacle+30",
