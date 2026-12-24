@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-24T07:01:42Z",
+  "actualizado_utc": "2026-12-24T14:54:58Z",
   "cuotas_minimas": {
     "over_1_5": 1.4,
     "over_2_5": 1.7,
@@ -71,7 +71,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.694,
+          "prob": 0.6939,
           "prob_pct": 69.4,
           "cuota_justa": 1.44,
           "cuota_value": 1.51,
@@ -81,7 +81,7 @@
           "es_chiquicuota": true
         },
         "over_3_5": {
-          "prob": 0.4809,
+          "prob": 0.4808,
           "prob_pct": 48.1,
           "cuota_justa": 2.08,
           "cuota_value": 2.18,
@@ -112,7 +112,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8648,
+          "prob": 0.8647,
           "prob_pct": 86.5,
           "cuota_justa": 1.16,
           "cuota_value": 1.21,
@@ -122,17 +122,17 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6625,
-          "prob_pct": 66.3,
+          "prob": 0.6624,
+          "prob_pct": 66.2,
           "cuota_justa": 1.51,
-          "cuota_value": 1.58,
+          "cuota_value": 1.59,
           "cuota_minima": 1.7,
           "cuota_objetivo": 1.7,
           "capada_por_minimo": true,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.4442,
+          "prob": 0.4441,
           "prob_pct": 44.4,
           "cuota_justa": 2.25,
           "cuota_value": 2.36,
@@ -173,7 +173,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6595,
+          "prob": 0.6594,
           "prob_pct": 65.9,
           "cuota_justa": 1.52,
           "cuota_value": 1.59,
@@ -214,7 +214,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.86,
+          "prob": 0.8599,
           "prob_pct": 86.0,
           "cuota_justa": 1.16,
           "cuota_value": 1.22,
@@ -234,7 +234,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.4343,
+          "prob": 0.4342,
           "prob_pct": 43.4,
           "cuota_justa": 2.3,
           "cuota_value": 2.42,
@@ -275,7 +275,7 @@
           "es_chiquicuota": true
         },
         "over_2_5": {
-          "prob": 0.6223,
+          "prob": 0.6222,
           "prob_pct": 62.2,
           "cuota_justa": 1.61,
           "cuota_value": 1.69,
@@ -336,7 +336,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3997,
+          "prob": 0.3996,
           "prob_pct": 40.0,
           "cuota_justa": 2.5,
           "cuota_value": 2.63,
@@ -387,7 +387,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3581,
+          "prob": 0.358,
           "prob_pct": 35.8,
           "cuota_justa": 2.79,
           "cuota_value": 2.93,
@@ -489,7 +489,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.3549,
+          "prob": 0.3548,
           "prob_pct": 35.5,
           "cuota_justa": 2.82,
           "cuota_value": 2.96,
@@ -530,7 +530,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5754,
+          "prob": 0.5753,
           "prob_pct": 57.5,
           "cuota_justa": 1.74,
           "cuota_value": 1.82,
@@ -582,7 +582,7 @@
         },
         "over_2_5": {
           "prob": 0.5725,
-          "prob_pct": 57.3,
+          "prob_pct": 57.2,
           "cuota_justa": 1.75,
           "cuota_value": 1.83,
           "cuota_minima": 1.7,
@@ -622,7 +622,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.8083,
+          "prob": 0.8082,
           "prob_pct": 80.8,
           "cuota_justa": 1.24,
           "cuota_value": 1.3,
@@ -667,14 +667,14 @@
       "visitante": "Sporting CP",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.72,
+        "local": 1.73,
         "visitante": 1.2,
-        "total": 2.91
+        "total": 2.93
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7995,
-          "prob_pct": 80.0,
+          "prob": 0.8019,
+          "prob_pct": 80.2,
           "cuota_justa": 1.25,
           "cuota_value": 1.31,
           "cuota_minima": 1.4,
@@ -683,22 +683,22 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.5567,
-          "prob_pct": 55.7,
-          "cuota_justa": 1.8,
-          "cuota_value": 1.89,
+          "prob": 0.5603,
+          "prob_pct": 56.0,
+          "cuota_justa": 1.78,
+          "cuota_value": 1.87,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 1.89,
+          "cuota_objetivo": 1.87,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.333,
-          "prob_pct": 33.3,
-          "cuota_justa": 3.0,
-          "cuota_value": 3.15,
+          "prob": 0.3364,
+          "prob_pct": 33.6,
+          "cuota_justa": 2.97,
+          "cuota_value": 3.12,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 3.15,
+          "cuota_objetivo": 3.12,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -1128,12 +1128,12 @@
       "xg": {
         "local": 1.95,
         "visitante": 0.74,
-        "total": 2.69
+        "total": 2.68
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7596,
-          "prob_pct": 76.0,
+          "prob": 0.7591,
+          "prob_pct": 75.9,
           "cuota_justa": 1.32,
           "cuota_value": 1.38,
           "cuota_minima": 1.4,
@@ -1142,8 +1142,8 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.503,
-          "prob_pct": 50.3,
+          "prob": 0.5023,
+          "prob_pct": 50.2,
           "cuota_justa": 1.99,
           "cuota_value": 2.09,
           "cuota_minima": 1.7,
@@ -1152,12 +1152,12 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2829,
-          "prob_pct": 28.3,
+          "prob": 0.2822,
+          "prob_pct": 28.2,
           "cuota_justa": 3.54,
-          "cuota_value": 3.71,
+          "cuota_value": 3.72,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 3.71,
+          "cuota_objetivo": 3.72,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -1229,7 +1229,7 @@
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
         "local": 1.18,
-        "visitante": 1.47,
+        "visitante": 1.46,
         "total": 2.64
       },
       "mercados": {
@@ -1244,7 +1244,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4917,
+          "prob": 0.4918,
           "prob_pct": 49.2,
           "cuota_justa": 2.03,
           "cuota_value": 2.14,
@@ -1305,7 +1305,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2726,
+          "prob": 0.2727,
           "prob_pct": 27.3,
           "cuota_justa": 3.67,
           "cuota_value": 3.85,
@@ -1438,7 +1438,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.749,
+          "prob": 0.7491,
           "prob_pct": 74.9,
           "cuota_justa": 1.34,
           "cuota_value": 1.4,
@@ -1458,7 +1458,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2673,
+          "prob": 0.2674,
           "prob_pct": 26.7,
           "cuota_justa": 3.74,
           "cuota_value": 3.93,
@@ -1550,7 +1550,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4761,
+          "prob": 0.4762,
           "prob_pct": 47.6,
           "cuota_justa": 2.1,
           "cuota_value": 2.21,
@@ -1652,7 +1652,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4736,
+          "prob": 0.4737,
           "prob_pct": 47.4,
           "cuota_justa": 2.11,
           "cuota_value": 2.22,
@@ -1703,7 +1703,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4732,
+          "prob": 0.4733,
           "prob_pct": 47.3,
           "cuota_justa": 2.11,
           "cuota_value": 2.22,
@@ -1754,7 +1754,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4689,
+          "prob": 0.469,
           "prob_pct": 46.9,
           "cuota_justa": 2.13,
           "cuota_value": 2.24,
@@ -1805,7 +1805,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4684,
+          "prob": 0.4685,
           "prob_pct": 46.8,
           "cuota_justa": 2.13,
           "cuota_value": 2.24,
@@ -1846,7 +1846,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7273,
+          "prob": 0.7274,
           "prob_pct": 72.7,
           "cuota_justa": 1.37,
           "cuota_value": 1.44,
@@ -1891,38 +1891,38 @@
       "visitante": "Famalicão",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.06,
+        "local": 1.07,
         "visitante": 1.41,
-        "total": 2.48
+        "total": 2.47
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7219,
-          "prob_pct": 72.2,
+          "prob": 0.7211,
+          "prob_pct": 72.1,
           "cuota_justa": 1.39,
-          "cuota_value": 1.45,
+          "cuota_value": 1.46,
           "cuota_minima": 1.4,
-          "cuota_objetivo": 1.45,
+          "cuota_objetivo": 1.46,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4503,
-          "prob_pct": 45.0,
-          "cuota_justa": 2.22,
-          "cuota_value": 2.33,
+          "prob": 0.4493,
+          "prob_pct": 44.9,
+          "cuota_justa": 2.23,
+          "cuota_value": 2.34,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.33,
+          "cuota_objetivo": 2.34,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2375,
-          "prob_pct": 23.8,
-          "cuota_justa": 4.21,
-          "cuota_value": 4.42,
+          "prob": 0.2367,
+          "prob_pct": 23.7,
+          "cuota_justa": 4.22,
+          "cuota_value": 4.44,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 4.42,
+          "cuota_objetivo": 4.44,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -1955,7 +1955,33 @@
           "cuota_minima": 1.4,
           "cuota_objetivo": 1.46,
           "capada_por_minimo": false,
-          "es_chiquicuota": false
+          "es_chiquicuota": false,
+          "cuota_real": {
+            "casa": "Betfair Exchange",
+            "casa_slug": "betfair-ex",
+            "es_exchange": true,
+            "cuota_over": 1.3,
+            "cuota_under": 4.12,
+            "cuota_efectiva_over": 1.294,
+            "comision_pct": 2.0,
+            "liquidez_eur": 3259.47,
+            "capturada_utc": "2026-12-24T14:54:58Z",
+            "prob_mercado_sin_margen_pct": 76.0,
+            "ev_pct": -6.4,
+            "ev_neto_pct": -6.8,
+            "prob_ajustada_pct": 75.0,
+            "ev_ajustado_pct": -2.9,
+            "factor_encogimiento_a": 0.25,
+            "fixture_id": "id1000001772221516",
+            "aviso_liga": false,
+            "referencia_sharp": {
+              "casa": "Pinnacle",
+              "casa_slug": "pinnacle+30",
+              "cuota_over": 1.273,
+              "cuota_under": 3.91,
+              "prob_mercado_sin_margen_pct": 75.4
+            }
+          }
         },
         "over_2_5": {
           "prob": 0.4476,
@@ -1965,7 +1991,33 @@
           "cuota_minima": 1.7,
           "cuota_objetivo": 2.35,
           "capada_por_minimo": false,
-          "es_chiquicuota": false
+          "es_chiquicuota": false,
+          "cuota_real": {
+            "casa": "Betfair Exchange",
+            "casa_slug": "betfair-ex",
+            "es_exchange": true,
+            "cuota_over": 1.94,
+            "cuota_under": 2.05,
+            "cuota_efectiva_over": 1.921,
+            "comision_pct": 2.0,
+            "liquidez_eur": 92.89,
+            "capturada_utc": "2026-12-24T14:54:58Z",
+            "prob_mercado_sin_margen_pct": 51.4,
+            "ev_pct": -13.2,
+            "ev_neto_pct": -14.0,
+            "prob_ajustada_pct": 49.7,
+            "ev_ajustado_pct": -4.5,
+            "factor_encogimiento_a": 0.25,
+            "fixture_id": "id1000001772221516",
+            "aviso_liga": false,
+            "referencia_sharp": {
+              "casa": "Pinnacle",
+              "casa_slug": "pinnacle+30",
+              "cuota_over": 1.892,
+              "cuota_under": 2.0,
+              "prob_mercado_sin_margen_pct": 51.4
+            }
+          }
         },
         "over_3_5": {
           "prob": 0.2353,
@@ -1975,11 +2027,88 @@
           "cuota_minima": 2.2,
           "cuota_objetivo": 4.46,
           "capada_por_minimo": false,
-          "es_chiquicuota": false
+          "es_chiquicuota": false,
+          "cuota_real": {
+            "casa": "Betfair Exchange",
+            "casa_slug": "betfair-ex",
+            "es_exchange": true,
+            "cuota_over": 3.35,
+            "cuota_under": 1.4,
+            "cuota_efectiva_over": 3.303,
+            "comision_pct": 2.0,
+            "liquidez_eur": 221.97,
+            "capturada_utc": "2026-12-24T14:54:58Z",
+            "prob_mercado_sin_margen_pct": 29.5,
+            "ev_pct": -21.2,
+            "ev_neto_pct": -22.3,
+            "prob_ajustada_pct": 28.0,
+            "ev_ajustado_pct": -7.6,
+            "factor_encogimiento_a": 0.25,
+            "fixture_id": "id1000001772221516",
+            "aviso_liga": false,
+            "referencia_sharp": {
+              "casa": "Pinnacle",
+              "casa_slug": "pinnacle+30",
+              "cuota_over": 3.15,
+              "cuota_under": 1.383,
+              "prob_mercado_sin_margen_pct": 30.5
+            }
+          }
         }
       },
       "nivel": "trampa",
       "veredicto": "Ni fu ni fa, huele a empate racano si se duermen arriba"
+    },
+    {
+      "id": 567400,
+      "liga": {
+        "codigo": "PPL",
+        "nombre": "Primeira Liga"
+      },
+      "fecha_utc": "2026-12-30T20:15:00Z",
+      "estado": "TIMED",
+      "local": "Estoril Praia",
+      "visitante": "Alverca",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.12,
+        "visitante": 1.34,
+        "total": 2.46
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7188,
+          "prob_pct": 71.9,
+          "cuota_justa": 1.39,
+          "cuota_value": 1.46,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.46,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4463,
+          "prob_pct": 44.6,
+          "cuota_justa": 2.24,
+          "cuota_value": 2.35,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.35,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2342,
+          "prob_pct": 23.4,
+          "cuota_justa": 4.27,
+          "cuota_value": 4.48,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 4.48,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
     },
     {
       "id": 567395,
@@ -1999,7 +2128,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7165,
+          "prob": 0.7157,
           "prob_pct": 71.6,
           "cuota_justa": 1.4,
           "cuota_value": 1.47,
@@ -2009,8 +2138,8 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4433,
-          "prob_pct": 44.3,
+          "prob": 0.4424,
+          "prob_pct": 44.2,
           "cuota_justa": 2.26,
           "cuota_value": 2.37,
           "cuota_minima": 1.7,
@@ -2019,12 +2148,12 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2318,
-          "prob_pct": 23.2,
-          "cuota_justa": 4.31,
-          "cuota_value": 4.53,
+          "prob": 0.2311,
+          "prob_pct": 23.1,
+          "cuota_justa": 4.33,
+          "cuota_value": 4.54,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 4.53,
+          "cuota_objetivo": 4.54,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -2050,7 +2179,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.7151,
+          "prob": 0.7152,
           "prob_pct": 71.5,
           "cuota_justa": 1.4,
           "cuota_value": 1.47,
@@ -2070,7 +2199,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2305,
+          "prob": 0.2306,
           "prob_pct": 23.1,
           "cuota_justa": 4.34,
           "cuota_value": 4.55,
@@ -2082,57 +2211,6 @@
       },
       "nivel": "trampa",
       "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
-    },
-    {
-      "id": 567400,
-      "liga": {
-        "codigo": "PPL",
-        "nombre": "Primeira Liga"
-      },
-      "fecha_utc": "2026-12-30T20:15:00Z",
-      "estado": "TIMED",
-      "local": "Estoril Praia",
-      "visitante": "Alverca",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.11,
-        "visitante": 1.33,
-        "total": 2.44
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7133,
-          "prob_pct": 71.3,
-          "cuota_justa": 1.4,
-          "cuota_value": 1.47,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.47,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.4395,
-          "prob_pct": 43.9,
-          "cuota_justa": 2.28,
-          "cuota_value": 2.39,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 2.39,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.2287,
-          "prob_pct": 22.9,
-          "cuota_justa": 4.37,
-          "cuota_value": 4.59,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 4.59,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "trampa",
-      "veredicto": "Aquí te la juegas a cara o cruz, cuidao con el sablazo del chiringuito"
     },
     {
       "id": 562027,
@@ -2172,7 +2250,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2279,
+          "prob": 0.228,
           "prob_pct": 22.8,
           "cuota_justa": 4.39,
           "cuota_value": 4.61,
@@ -2214,7 +2292,7 @@
         },
         "over_2_5": {
           "prob": 0.4375,
-          "prob_pct": 43.7,
+          "prob_pct": 43.8,
           "cuota_justa": 2.29,
           "cuota_value": 2.4,
           "cuota_minima": 1.7,
@@ -2264,7 +2342,7 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4367,
+          "prob": 0.4368,
           "prob_pct": 43.7,
           "cuota_justa": 2.29,
           "cuota_value": 2.4,
@@ -2280,6 +2358,57 @@
           "cuota_value": 4.64,
           "cuota_minima": 2.2,
           "cuota_objetivo": 4.64,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        }
+      },
+      "nivel": "trampa",
+      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
+    },
+    {
+      "id": 567399,
+      "liga": {
+        "codigo": "PPL",
+        "nombre": "Primeira Liga"
+      },
+      "fecha_utc": "2026-12-28T18:00:00Z",
+      "estado": "TIMED",
+      "local": "Marítimo",
+      "visitante": "Braga",
+      "fuente_modelo": "csv_xg_nativo+dixon_coles",
+      "xg": {
+        "local": 1.02,
+        "visitante": 1.4,
+        "total": 2.41
+      },
+      "mercados": {
+        "over_1_5": {
+          "prob": 0.7087,
+          "prob_pct": 70.9,
+          "cuota_justa": 1.41,
+          "cuota_value": 1.48,
+          "cuota_minima": 1.4,
+          "cuota_objetivo": 1.48,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_2_5": {
+          "prob": 0.4341,
+          "prob_pct": 43.4,
+          "cuota_justa": 2.3,
+          "cuota_value": 2.42,
+          "cuota_minima": 1.7,
+          "cuota_objetivo": 2.42,
+          "capada_por_minimo": false,
+          "es_chiquicuota": false
+        },
+        "over_3_5": {
+          "prob": 0.2243,
+          "prob_pct": 22.4,
+          "cuota_justa": 4.46,
+          "cuota_value": 4.68,
+          "cuota_minima": 2.2,
+          "cuota_objetivo": 4.68,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -2339,57 +2468,6 @@
       "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
     },
     {
-      "id": 567399,
-      "liga": {
-        "codigo": "PPL",
-        "nombre": "Primeira Liga"
-      },
-      "fecha_utc": "2026-12-28T18:00:00Z",
-      "estado": "TIMED",
-      "local": "Marítimo",
-      "visitante": "Braga",
-      "fuente_modelo": "csv_xg_nativo+dixon_coles",
-      "xg": {
-        "local": 1.01,
-        "visitante": 1.37,
-        "total": 2.38
-      },
-      "mercados": {
-        "over_1_5": {
-          "prob": 0.7009,
-          "prob_pct": 70.1,
-          "cuota_justa": 1.43,
-          "cuota_value": 1.5,
-          "cuota_minima": 1.4,
-          "cuota_objetivo": 1.5,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_2_5": {
-          "prob": 0.4246,
-          "prob_pct": 42.5,
-          "cuota_justa": 2.36,
-          "cuota_value": 2.47,
-          "cuota_minima": 1.7,
-          "cuota_objetivo": 2.47,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        },
-        "over_3_5": {
-          "prob": 0.2167,
-          "prob_pct": 21.7,
-          "cuota_justa": 4.61,
-          "cuota_value": 4.85,
-          "cuota_minima": 2.2,
-          "cuota_objetivo": 4.85,
-          "capada_por_minimo": false,
-          "es_chiquicuota": false
-        }
-      },
-      "nivel": "trampa",
-      "veredicto": "Partido trampa pa quedarte tieso: mitad callejón, mitad lotería"
-    },
-    {
       "id": 560719,
       "liga": {
         "codigo": "PL",
@@ -2407,7 +2485,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6869,
+          "prob": 0.687,
           "prob_pct": 68.7,
           "cuota_justa": 1.46,
           "cuota_value": 1.53,
@@ -2417,17 +2495,17 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.4077,
+          "prob": 0.4078,
           "prob_pct": 40.8,
           "cuota_justa": 2.45,
-          "cuota_value": 2.58,
+          "cuota_value": 2.57,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.58,
+          "cuota_objetivo": 2.57,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.2035,
+          "prob": 0.2036,
           "prob_pct": 20.4,
           "cuota_justa": 4.91,
           "cuota_value": 5.16,
@@ -2458,7 +2536,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6765,
+          "prob": 0.6766,
           "prob_pct": 67.7,
           "cuota_justa": 1.48,
           "cuota_value": 1.55,
@@ -2478,9 +2556,9 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.1943,
+          "prob": 0.1944,
           "prob_pct": 19.4,
-          "cuota_justa": 5.15,
+          "cuota_justa": 5.14,
           "cuota_value": 5.4,
           "cuota_minima": 2.2,
           "cuota_objetivo": 5.4,
@@ -2509,7 +2587,7 @@
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6592,
+          "prob": 0.6593,
           "prob_pct": 65.9,
           "cuota_justa": 1.52,
           "cuota_value": 1.59,
@@ -2529,7 +2607,7 @@
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.1801,
+          "prob": 0.1802,
           "prob_pct": 18.0,
           "cuota_justa": 5.55,
           "cuota_value": 5.83,
@@ -2554,14 +2632,14 @@
       "visitante": "Arouca",
       "fuente_modelo": "csv_xg_nativo+dixon_coles",
       "xg": {
-        "local": 1.14,
-        "visitante": 1.01,
-        "total": 2.16
+        "local": 1.15,
+        "visitante": 1.0,
+        "total": 2.15
       },
       "mercados": {
         "over_1_5": {
-          "prob": 0.6492,
-          "prob_pct": 64.9,
+          "prob": 0.6484,
+          "prob_pct": 64.8,
           "cuota_justa": 1.54,
           "cuota_value": 1.62,
           "cuota_minima": 1.4,
@@ -2570,22 +2648,22 @@
           "es_chiquicuota": false
         },
         "over_2_5": {
-          "prob": 0.3653,
-          "prob_pct": 36.5,
+          "prob": 0.3645,
+          "prob_pct": 36.4,
           "cuota_justa": 2.74,
-          "cuota_value": 2.87,
+          "cuota_value": 2.88,
           "cuota_minima": 1.7,
-          "cuota_objetivo": 2.87,
+          "cuota_objetivo": 2.88,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         },
         "over_3_5": {
-          "prob": 0.172,
-          "prob_pct": 17.2,
-          "cuota_justa": 5.82,
-          "cuota_value": 6.11,
+          "prob": 0.1714,
+          "prob_pct": 17.1,
+          "cuota_justa": 5.84,
+          "cuota_value": 6.13,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 6.11,
+          "cuota_objetivo": 6.13,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -2634,9 +2712,9 @@
           "prob": 0.127,
           "prob_pct": 12.7,
           "cuota_justa": 7.87,
-          "cuota_value": 8.27,
+          "cuota_value": 8.26,
           "cuota_minima": 2.2,
-          "cuota_objetivo": 8.27,
+          "cuota_objetivo": 8.26,
           "capada_por_minimo": false,
           "es_chiquicuota": false
         }
@@ -2647,15 +2725,15 @@
   ],
   "cuotas_reales": {
     "proveedor": "OddsPapi",
-    "capturada_utc": "2026-12-24T07:01:42Z",
-    "peticiones": 0,
+    "capturada_utc": "2026-12-24T14:54:58Z",
+    "peticiones": 4,
     "casas": [
       "pinnacle+30",
       "betfair-ex",
       "bet365.es"
     ],
-    "partidos_con_cuota": 0,
-    "sin_emparejar": 0,
-    "fuera_ventana": 51
+    "partidos_con_cuota": 1,
+    "sin_emparejar": 2,
+    "fuera_ventana": 48
   }
 }
