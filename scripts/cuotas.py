@@ -61,6 +61,20 @@ MERCADOS_TOTALS: dict[str, int] = {
     "over_3_5": 1012,
 }
 
+# Mercados del detector de movimientos en papel (scripts/movimientos.py).
+# Vienen en las mismas respuestas odds-by-tournaments ya descargadas:
+# extraerlos no cuesta ninguna petición extra. 1X2 = marketId 101 con
+# outcomes 101 (local), 102 (empate), 103 (visitante), según la doc de
+# mercados de OddsPapi. Solo se registra la selección Over del 2.5.
+MERCADOS_MOVIMIENTOS: dict[str, dict[str, Any]] = {
+    "over_2_5": {"market_id": 1010, "outcomes": {"over": 1010, "under": 1011},
+                 "selecciones": ["over"]},
+    "1x2": {"market_id": 101, "outcomes": {"local": 101, "empate": 102,
+                                           "visitante": 103},
+            "selecciones": ["local", "empate", "visitante"]},
+}
+CASA_EXCHANGE_MOVIMIENTOS = "betfair-ex"
+
 # Casas por orden de prioridad. pinnacle+30 es la referencia sharp (30 s de
 # delay en el plan self-serve); betfair-ex es el exchange (comisión);
 # bet365.es aporta una casa .es si queda presupuesto.
@@ -249,6 +263,8 @@ def _precio_outcome(
         "precio": float(precio),
         "cambiada_utc": datos.get("changedAt") or datos.get("bookmakerChangedAt"),
         "liquidez_eur": None,
+        "precio_lay": None,
+        "liquidez_lay_eur": None,
     }
     meta = datos.get("exchangeMeta") or {}
     # betfair-ex: availableToBack/availableToLay; polymarket/kalshi: back/lay.
@@ -259,6 +275,13 @@ def _precio_outcome(
             resultado["precio"] = float(mejor["price"])
         if isinstance(mejor.get("size"), (int, float)):
             resultado["liquidez_eur"] = float(mejor["size"])
+    niveles_lay = meta.get("availableToLay") or meta.get("lay") or []
+    if niveles_lay:
+        mejor_lay = niveles_lay[0]
+        if isinstance(mejor_lay.get("price"), (int, float)) and mejor_lay["price"] > 1.0:
+            resultado["precio_lay"] = float(mejor_lay["price"])
+        if isinstance(mejor_lay.get("size"), (int, float)):
+            resultado["liquidez_lay_eur"] = float(mejor_lay["size"])
     return resultado
 
 
@@ -282,6 +305,108 @@ def extraer_cuotas_evento(
             "cambiada_utc": over["cambiada_utc"],
         }
     return salida
+
+
+def _probs_sin_margen(precios: dict[str, float]) -> dict[str, float]:
+    """Normaliza las probabilidades implícitas de todos los outcomes."""
+    implicitas = {k: 1.0 / v for k, v in precios.items() if v > 1.0}
+    total = sum(implicitas.values())
+    if not implicitas or total <= 0:
+        return {}
+    return {k: v / total for k, v in implicitas.items()}
+
+
+def _precios_mercado(
+    evento: dict[str, Any] | None, casa: str, mercado: dict[str, Any]
+) -> dict[str, dict[str, Any]]:
+    """Precio por outcome de un mercado; {} si falta algún outcome."""
+    if evento is None:
+        return {}
+    bookmaker_odds = (evento.get("bookmakerOdds") or {}).get(casa) or {}
+    if bookmaker_odds.get("suspended") or bookmaker_odds.get("bookmakerIsActive") is False:
+        return {}
+    precios = {}
+    for nombre, outcome_id in mercado["outcomes"].items():
+        datos = _precio_outcome(bookmaker_odds, mercado["market_id"], outcome_id)
+        if datos is None:
+            return {}
+        precios[nombre] = datos
+    return precios
+
+
+def extraer_snapshots_movimientos(
+    payload: dict[str, Any],
+    eventos_por_casa: dict[str, list[dict[str, Any]]],
+    ahora: datetime,
+    ventana_horas: int = VENTANA_HORAS_DEFECTO,
+) -> list[dict[str, Any]]:
+    """Snapshots Betfair+Pinnacle para el detector en papel.
+
+    Solo lee eventos ya descargados en esta ejecución: cero peticiones
+    extra. Sin Betfair emparejado no hay snapshot (es el mercado de
+    entrada/salida simulada); Pinnacle puede faltar y entonces la
+    selección no podrá pasar el filtro sharp al confirmar.
+    """
+    capturada = ahora.strftime("%Y-%m-%dT%H:%M:%SZ")
+    limite = ahora + timedelta(hours=ventana_horas)
+    snapshots: list[dict[str, Any]] = []
+    for partido in payload.get("partidos") or []:
+        fecha = _parse_fecha(partido.get("fecha_utc"))
+        if fecha is None or fecha < ahora or fecha > limite:
+            continue
+        evento_betfair = emparejar_evento(
+            partido, eventos_por_casa.get(CASA_EXCHANGE_MOVIMIENTOS) or []
+        )
+        if evento_betfair is None:
+            continue
+        evento_sharp = emparejar_evento(
+            partido, eventos_por_casa.get(CASA_SHARP) or []
+        )
+        fixture_id = evento_betfair.get("fixtureId") or (
+            evento_sharp.get("fixtureId") if evento_sharp else None
+        )
+        if not fixture_id:
+            continue
+        for clave_mercado, mercado in MERCADOS_MOVIMIENTOS.items():
+            precios_betfair = _precios_mercado(
+                evento_betfair, CASA_EXCHANGE_MOVIMIENTOS, mercado
+            )
+            if not precios_betfair:
+                continue
+            probs_betfair = _probs_sin_margen(
+                {k: v["precio"] for k, v in precios_betfair.items()}
+            )
+            precios_sharp = _precios_mercado(evento_sharp, CASA_SHARP, mercado)
+            probs_sharp = _probs_sin_margen(
+                {k: v["precio"] for k, v in precios_sharp.items()}
+            ) if precios_sharp else {}
+            for seleccion in mercado["selecciones"]:
+                datos = precios_betfair[seleccion]
+                snapshots.append({
+                    "fixture_id": fixture_id,
+                    "liga": (partido.get("liga") or {}).get("codigo"),
+                    "local": partido.get("local"),
+                    "visitante": partido.get("visitante"),
+                    "kickoff": partido.get("fecha_utc"),
+                    "mercado": clave_mercado,
+                    "seleccion": seleccion,
+                    "market_id": mercado["market_id"],
+                    "outcome_id": mercado["outcomes"][seleccion],
+                    "capturada_utc": capturada,
+                    "betfair": {
+                        "back": datos["precio"],
+                        "back_size_eur": datos["liquidez_eur"],
+                        "lay": datos["precio_lay"],
+                        "lay_size_eur": datos["liquidez_lay_eur"],
+                        "prob_sin_margen": probs_betfair.get(seleccion),
+                    },
+                    "pinnacle": {
+                        "precio": precios_sharp[seleccion]["precio"]
+                        if seleccion in precios_sharp else None,
+                        "prob_sin_margen": probs_sharp.get(seleccion),
+                    },
+                })
+    return snapshots
 
 
 def _nombres_evento(evento: dict[str, Any]) -> tuple[str, str]:
@@ -634,6 +759,12 @@ def ejecutar(
                 f"{resueltos} lados resueltos."
             )
     resumen = enriquecer(payload, eventos_por_casa, ahora, comision, ventana_horas)
+    # Snapshots para el detector de movimientos en papel: se extraen de
+    # los eventos ya descargados, sin ninguna petición adicional. No se
+    # guardan en el payload público; main() los pasa a movimientos.py.
+    resumen["snapshot_movimientos"] = extraer_snapshots_movimientos(
+        payload, eventos_por_casa, ahora, ventana_horas
+    )
     if resumen["partidos_con_cuota"] == 0:
         _muestra_diagnostico(eventos_por_casa)
     payload["cuotas_reales"] = {
@@ -641,7 +772,7 @@ def ejecutar(
         "capturada_utc": ahora.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "peticiones": peticiones,
         "casas": casas,
-        **resumen,
+        **{k: v for k, v in resumen.items() if k != "snapshot_movimientos"},
     }
     return {"peticiones": peticiones, "omitido": False, **resumen}
 
@@ -698,12 +829,38 @@ def registrar_senales(payload: dict[str, Any], ruta: Path,
     return len(nuevas)
 
 
+def _procesar_movimientos(snapshots: list[dict[str, Any]], ruta: Path,
+                          comision: float) -> None:
+    """Detector en papel: local, sin red. Nunca tumba el enriquecimiento."""
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import movimientos
+
+        resumen = movimientos.procesar_en_disco(
+            snapshots,
+            ruta.parent / "movimientos_estado.json",
+            ruta.parent / "movimientos.jsonl",
+            datetime.now(timezone.utc),
+            comision=comision,
+        )
+        print(
+            "[MOVIMIENTOS] {snapshots} snapshots, {candidatos} candidatos, "
+            "{entradas} entradas, {cierres} cierres, {descartes} descartes; "
+            "{posiciones_abiertas} posiciones abiertas en papel.".format(**resumen)
+        )
+    except Exception as exc:
+        print(f"[MOVIMIENTOS] error {type(exc).__name__}: se sigue sin registro.")
+
+
 def main(argv: list[str] | None = None) -> int:
     argv = argv if argv is not None else sys.argv[1:]
     ruta = Path(argv[0]) if argv else Path("data/partidos_hoy.json")
     api_key = os.environ.get("ODDS_API_KEY", "").strip() or None
     if not api_key:
         print("[CUOTAS] Sin ODDS_API_KEY: se salta limpio, cero llamadas.")
+        # Solo cierre local por tiempo de posiciones en papel vencidas,
+        # con el último precio guardado. Cero llamadas de red.
+        _procesar_movimientos([], ruta, COMISION_EXCHANGE_DEFECTO)
         return 0
     if not ruta.exists():
         print(f"[CUOTAS] No existe {ruta}; nada que enriquecer.")
@@ -719,6 +876,11 @@ def main(argv: list[str] | None = None) -> int:
         casas=casas or None,
     )
     ruta.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    _procesar_movimientos(
+        resumen.pop("snapshot_movimientos", []),
+        ruta,
+        float(os.environ.get("CUOTAS_COMISION_EXCHANGE", COMISION_EXCHANGE_DEFECTO)),
+    )
     n_senales = registrar_senales(payload, ruta.parent / "senales.jsonl")
     if n_senales:
         print(f"[CUOTAS] {n_senales} señales en papel registradas.")
