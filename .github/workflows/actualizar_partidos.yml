@@ -44,13 +44,14 @@ jobs:
           if [ -f data/senales.jsonl ]; then
             git add data/senales.jsonl
           fi
-          if git diff --cached --quiet; then
-            echo "Sin cambios en data/partidos_hoy.json ni en data/senales.jsonl"
-            exit 0
-          fi
           for f in data/movimientos_estado.json data/movimientos.jsonl; do
           if [ -f "$f" ]; then git add "$f"; 
           fi
           done
+          if git diff --cached --quiet; then
+            echo "Sin cambios en data/partidos_hoy.json ni en data/senales.jsonl"
+            exit 0
+          fi
+          
           git commit -m "🤖 Actualización diaria de partidos"
           git push origin main
