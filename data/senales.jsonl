@@ -1,1 +1,2 @@
 
+{"signal_id": "id1000001772221522:over_3_5:betfair-ex", "capturada_en": "2026-12-26T07:01:50Z", "fixture_id": "id1000001772221522", "liga": "PL", "local": "Everton", "visitante": "Sunderland", "kickoff": "2026-12-26T15:00:00Z", "mercado": "over_3_5", "market_id": 1012, "bookmaker": "betfair-ex", "cuota_capturada": 4.57, "cuota_efectiva": 4.499, "prob_modelo_pct": 26.7, "prob_mercado_sin_margen_pct": 21.7, "prob_ajustada_pct": 23.0, "ev_bruto_pct": 20.3, "ev_ajustado_pct": 3.4, "umbral_ev_ajustado": 2.0, "estado": "pendiente", "cierre": null}
