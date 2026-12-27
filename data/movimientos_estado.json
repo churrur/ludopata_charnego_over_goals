@@ -1,282 +1,6 @@
 {
   "snapshots": [
     {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "over_2_5",
-      "seleccion": "over",
-      "market_id": 1010,
-      "outcome_id": 1010,
-      "capturada_utc": "2026-12-25T16:31:11Z",
-      "betfair": {
-        "back": 1.6,
-        "back_size_eur": 3.55,
-        "lay": 1.63,
-        "lay_size_eur": 170.96,
-        "prob_sin_margen": 0.6172248803827751
-      },
-      "pinnacle": {
-        "precio": 1.588,
-        "prob_sin_margen": 0.6077075098814229
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "local",
-      "market_id": 101,
-      "outcome_id": 101,
-      "capturada_utc": "2026-12-25T16:31:11Z",
-      "betfair": {
-        "back": 5.0,
-        "back_size_eur": 148.98,
-        "lay": 5.1,
-        "lay_size_eur": 647.08,
-        "prob_sin_margen": 0.19994863233594454
-      },
-      "pinnacle": {
-        "precio": 4.74,
-        "prob_sin_margen": 0.204135737009544
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "empate",
-      "market_id": 101,
-      "outcome_id": 102,
-      "capturada_utc": "2026-12-25T16:31:11Z",
-      "betfair": {
-        "back": 4.5,
-        "back_size_eur": 228.38,
-        "lay": 4.6,
-        "lay_size_eur": 1506.02,
-        "prob_sin_margen": 0.22216514703993834
-      },
-      "pinnacle": {
-        "precio": 4.4,
-        "prob_sin_margen": 0.21990986214209968
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "visitante",
-      "market_id": 101,
-      "outcome_id": 103,
-      "capturada_utc": "2026-12-25T16:31:11Z",
-      "betfair": {
-        "back": 1.73,
-        "back_size_eur": 162.58,
-        "lay": 1.74,
-        "lay_size_eur": 950.17,
-        "prob_sin_margen": 0.5778862206241172
-      },
-      "pinnacle": {
-        "precio": 1.68,
-        "prob_sin_margen": 0.5759544008483564
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "over_2_5",
-      "seleccion": "over",
-      "market_id": 1010,
-      "outcome_id": 1010,
-      "capturada_utc": "2026-12-25T18:42:40Z",
-      "betfair": {
-        "back": 1.6,
-        "back_size_eur": 1155.02,
-        "lay": 1.63,
-        "lay_size_eur": 170.96,
-        "prob_sin_margen": 0.6172248803827751
-      },
-      "pinnacle": {
-        "precio": 1.588,
-        "prob_sin_margen": 0.6077075098814229
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "local",
-      "market_id": 101,
-      "outcome_id": 101,
-      "capturada_utc": "2026-12-25T18:42:40Z",
-      "betfair": {
-        "back": 5.0,
-        "back_size_eur": 404.33,
-        "lay": 5.1,
-        "lay_size_eur": 12.97,
-        "prob_sin_margen": 0.1986062717770035
-      },
-      "pinnacle": {
-        "precio": 4.74,
-        "prob_sin_margen": 0.204135737009544
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "empate",
-      "market_id": 101,
-      "outcome_id": 102,
-      "capturada_utc": "2026-12-25T18:42:40Z",
-      "betfair": {
-        "back": 4.5,
-        "back_size_eur": 192.2,
-        "lay": 4.6,
-        "lay_size_eur": 1285.75,
-        "prob_sin_margen": 0.22067363530778164
-      },
-      "pinnacle": {
-        "precio": 4.4,
-        "prob_sin_margen": 0.21990986214209968
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "visitante",
-      "market_id": 101,
-      "outcome_id": 103,
-      "capturada_utc": "2026-12-25T18:42:40Z",
-      "betfair": {
-        "back": 1.71,
-        "back_size_eur": 88.26,
-        "lay": 1.72,
-        "lay_size_eur": 1530.83,
-        "prob_sin_margen": 0.5807200929152149
-      },
-      "pinnacle": {
-        "precio": 1.68,
-        "prob_sin_margen": 0.5759544008483564
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "over_2_5",
-      "seleccion": "over",
-      "market_id": 1010,
-      "outcome_id": 1010,
-      "capturada_utc": "2026-12-26T07:01:50Z",
-      "betfair": {
-        "back": 1.64,
-        "back_size_eur": 728.47,
-        "lay": 1.66,
-        "lay_size_eur": 104.14,
-        "prob_sin_margen": 0.6057692307692307
-      },
-      "pinnacle": {
-        "precio": 1.588,
-        "prob_sin_margen": 0.6077075098814229
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "local",
-      "market_id": 101,
-      "outcome_id": 101,
-      "capturada_utc": "2026-12-26T07:01:50Z",
-      "betfair": {
-        "back": 5.1,
-        "back_size_eur": 231.41,
-        "lay": 5.2,
-        "lay_size_eur": 479.32,
-        "prob_sin_margen": 0.1944939899185731
-      },
-      "pinnacle": {
-        "precio": 4.75,
-        "prob_sin_margen": 0.20379355977062197
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "empate",
-      "market_id": 101,
-      "outcome_id": 102,
-      "capturada_utc": "2026-12-26T07:01:50Z",
-      "betfair": {
-        "back": 4.4,
-        "back_size_eur": 577.88,
-        "lay": 4.5,
-        "lay_size_eur": 364.51,
-        "prob_sin_margen": 0.22543621558743698
-      },
-      "pinnacle": {
-        "precio": 4.4,
-        "prob_sin_margen": 0.22000441111601238
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "visitante",
-      "market_id": 101,
-      "outcome_id": 103,
-      "capturada_utc": "2026-12-26T07:01:50Z",
-      "betfair": {
-        "back": 1.71,
-        "back_size_eur": 609.85,
-        "lay": 1.72,
-        "lay_size_eur": 160.23,
-        "prob_sin_margen": 0.5800697944939899
-      },
-      "pinnacle": {
-        "precio": 1.68,
-        "prob_sin_margen": 0.5762020291133657
-      }
-    },
-    {
       "fixture_id": "id1000001772221520",
       "liga": "PL",
       "local": "Crystal Palace",
@@ -366,98 +90,6 @@
       "pinnacle": {
         "precio": 1.408,
         "prob_sin_margen": 0.686278848188246
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "over_2_5",
-      "seleccion": "over",
-      "market_id": 1010,
-      "outcome_id": 1010,
-      "capturada_utc": "2026-12-26T14:16:17Z",
-      "betfair": {
-        "back": 1.63,
-        "back_size_eur": 1627.54,
-        "lay": 1.65,
-        "lay_size_eur": 26.03,
-        "prob_sin_margen": 0.608173076923077
-      },
-      "pinnacle": {
-        "precio": 1.588,
-        "prob_sin_margen": 0.6077075098814229
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "local",
-      "market_id": 101,
-      "outcome_id": 101,
-      "capturada_utc": "2026-12-26T14:16:17Z",
-      "betfair": {
-        "back": 5.1,
-        "back_size_eur": 409.24,
-        "lay": 5.2,
-        "lay_size_eur": 570.79,
-        "prob_sin_margen": 0.19515214027849406
-      },
-      "pinnacle": {
-        "precio": 4.72,
-        "prob_sin_margen": 0.20500115911357206
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "empate",
-      "market_id": 101,
-      "outcome_id": 102,
-      "capturada_utc": "2026-12-26T14:16:17Z",
-      "betfair": {
-        "back": 4.4,
-        "back_size_eur": 1506.46,
-        "lay": 4.5,
-        "lay_size_eur": 1046.12,
-        "prob_sin_margen": 0.22619907168643627
-      },
-      "pinnacle": {
-        "precio": 4.39,
-        "prob_sin_margen": 0.22041126902415947
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "visitante",
-      "market_id": 101,
-      "outcome_id": 103,
-      "capturada_utc": "2026-12-26T14:16:17Z",
-      "betfair": {
-        "back": 1.72,
-        "back_size_eur": 456.47,
-        "lay": 1.73,
-        "lay_size_eur": 757.73,
-        "prob_sin_margen": 0.5786487880350696
-      },
-      "pinnacle": {
-        "precio": 1.684,
-        "prob_sin_margen": 0.5745875718622684
       }
     },
     {
@@ -553,98 +185,6 @@
       }
     },
     {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "over_2_5",
-      "seleccion": "over",
-      "market_id": 1010,
-      "outcome_id": 1010,
-      "capturada_utc": "2026-12-26T17:40:37Z",
-      "betfair": {
-        "back": 1.63,
-        "back_size_eur": 1625.59,
-        "lay": 1.65,
-        "lay_size_eur": 25.42,
-        "prob_sin_margen": 0.6109785202863962
-      },
-      "pinnacle": {
-        "precio": 1.588,
-        "prob_sin_margen": 0.6077075098814229
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "local",
-      "market_id": 101,
-      "outcome_id": 101,
-      "capturada_utc": "2026-12-26T17:40:37Z",
-      "betfair": {
-        "back": 5.1,
-        "back_size_eur": 304.4,
-        "lay": 5.2,
-        "lay_size_eur": 943.51,
-        "prob_sin_margen": 0.19480519480519484
-      },
-      "pinnacle": {
-        "precio": 4.74,
-        "prob_sin_margen": 0.204135737009544
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "empate",
-      "market_id": 101,
-      "outcome_id": 102,
-      "capturada_utc": "2026-12-26T17:40:37Z",
-      "betfair": {
-        "back": 4.5,
-        "back_size_eur": 439.43,
-        "lay": 4.6,
-        "lay_size_eur": 3158.42,
-        "prob_sin_margen": 0.22077922077922077
-      },
-      "pinnacle": {
-        "precio": 4.4,
-        "prob_sin_margen": 0.21990986214209968
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "visitante",
-      "market_id": 101,
-      "outcome_id": 103,
-      "capturada_utc": "2026-12-26T17:40:37Z",
-      "betfair": {
-        "back": 1.7,
-        "back_size_eur": 4381.44,
-        "lay": 1.71,
-        "lay_size_eur": 21.24,
-        "prob_sin_margen": 0.5844155844155845
-      },
-      "pinnacle": {
-        "precio": 1.68,
-        "prob_sin_margen": 0.5759544008483564
-      }
-    },
-    {
       "fixture_id": "id1000001772221520",
       "liga": "PL",
       "local": "Crystal Palace",
@@ -734,98 +274,6 @@
       "pinnacle": {
         "precio": 1.401,
         "prob_sin_margen": 0.6894047274166499
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "over_2_5",
-      "seleccion": "over",
-      "market_id": 1010,
-      "outcome_id": 1010,
-      "capturada_utc": "2026-12-27T07:02:09Z",
-      "betfair": {
-        "back": 1.7,
-        "back_size_eur": 132.7,
-        "lay": 1.71,
-        "lay_size_eur": 58.23,
-        "prob_sin_margen": 0.5853658536585367
-      },
-      "pinnacle": {
-        "precio": 1.675,
-        "prob_sin_margen": 0.5764854614412136
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "local",
-      "market_id": 101,
-      "outcome_id": 101,
-      "capturada_utc": "2026-12-27T07:02:09Z",
-      "betfair": {
-        "back": 5.4,
-        "back_size_eur": 1435.29,
-        "lay": 5.5,
-        "lay_size_eur": 1.7,
-        "prob_sin_margen": 0.18344987756544567
-      },
-      "pinnacle": {
-        "precio": 5.24,
-        "prob_sin_margen": 0.1844589841373948
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "empate",
-      "market_id": 101,
-      "outcome_id": 102,
-      "capturada_utc": "2026-12-27T07:02:09Z",
-      "betfair": {
-        "back": 4.3,
-        "back_size_eur": 2569.39,
-        "lay": 4.4,
-        "lay_size_eur": 1758.86,
-        "prob_sin_margen": 0.23037891601242017
-      },
-      "pinnacle": {
-        "precio": 4.24,
-        "prob_sin_margen": 0.2279634615282898
-      }
-    },
-    {
-      "fixture_id": "id1000001772221518",
-      "liga": "PL",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "mercado": "1x2",
-      "seleccion": "visitante",
-      "market_id": 101,
-      "outcome_id": 103,
-      "capturada_utc": "2026-12-27T07:02:09Z",
-      "betfair": {
-        "back": 1.69,
-        "back_size_eur": 4005.94,
-        "lay": 1.7,
-        "lay_size_eur": 1509.62,
-        "prob_sin_margen": 0.5861712064221342
-      },
-      "pinnacle": {
-        "precio": 1.645,
-        "prob_sin_margen": 0.5875775543343154
       }
     },
     {
@@ -1010,6 +458,98 @@
       "pinnacle": {
         "precio": 1.386,
         "prob_sin_margen": 0.6991313178443509
+      }
+    },
+    {
+      "fixture_id": "id1000001772221520",
+      "liga": "PL",
+      "local": "Crystal Palace",
+      "visitante": "Arsenal",
+      "kickoff": "2026-12-27T19:00:00Z",
+      "mercado": "over_2_5",
+      "seleccion": "over",
+      "market_id": 1010,
+      "outcome_id": 1010,
+      "capturada_utc": "2026-12-27T18:04:35Z",
+      "betfair": {
+        "back": 1.72,
+        "back_size_eur": 619.27,
+        "lay": 1.73,
+        "lay_size_eur": 1.32,
+        "prob_sin_margen": 0.5784313725490196
+      },
+      "pinnacle": {
+        "precio": 1.709,
+        "prob_sin_margen": 0.5661335364305661
+      }
+    },
+    {
+      "fixture_id": "id1000001772221520",
+      "liga": "PL",
+      "local": "Crystal Palace",
+      "visitante": "Arsenal",
+      "kickoff": "2026-12-27T19:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "local",
+      "market_id": 101,
+      "outcome_id": 101,
+      "capturada_utc": "2026-12-27T18:04:35Z",
+      "betfair": {
+        "back": 8.2,
+        "back_size_eur": 459.65,
+        "lay": 8.4,
+        "lay_size_eur": 179.83,
+        "prob_sin_margen": 0.12118713932399013
+      },
+      "pinnacle": {
+        "precio": 8.0,
+        "prob_sin_margen": 0.12188892337218053
+      }
+    },
+    {
+      "fixture_id": "id1000001772221520",
+      "liga": "PL",
+      "local": "Crystal Palace",
+      "visitante": "Arsenal",
+      "kickoff": "2026-12-27T19:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "empate",
+      "market_id": 101,
+      "outcome_id": 102,
+      "capturada_utc": "2026-12-27T18:04:35Z",
+      "betfair": {
+        "back": 4.9,
+        "back_size_eur": 1840.83,
+        "lay": 5.0,
+        "lay_size_eur": 231.33,
+        "prob_sin_margen": 0.20280296784830995
+      },
+      "pinnacle": {
+        "precio": 4.7,
+        "prob_sin_margen": 0.20747050786754132
+      }
+    },
+    {
+      "fixture_id": "id1000001772221520",
+      "liga": "PL",
+      "local": "Crystal Palace",
+      "visitante": "Arsenal",
+      "kickoff": "2026-12-27T19:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "visitante",
+      "market_id": 101,
+      "outcome_id": 103,
+      "capturada_utc": "2026-12-27T18:04:35Z",
+      "betfair": {
+        "back": 1.47,
+        "back_size_eur": 7801.0,
+        "lay": 1.48,
+        "lay_size_eur": 11402.55,
+        "prob_sin_margen": 0.6760098928276999
+      },
+      "pinnacle": {
+        "precio": 1.454,
+        "prob_sin_margen": 0.6706405687602781
       }
     }
   ],
