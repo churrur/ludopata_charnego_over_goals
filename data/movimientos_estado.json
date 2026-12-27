@@ -919,6 +919,98 @@
         "precio": 1.403,
         "prob_sin_margen": 0.6885371928471729
       }
+    },
+    {
+      "fixture_id": "id1000001772221520",
+      "liga": "PL",
+      "local": "Crystal Palace",
+      "visitante": "Arsenal",
+      "kickoff": "2026-12-27T19:00:00Z",
+      "mercado": "over_2_5",
+      "seleccion": "over",
+      "market_id": 1010,
+      "outcome_id": 1010,
+      "capturada_utc": "2026-12-27T14:40:23Z",
+      "betfair": {
+        "back": 1.64,
+        "back_size_eur": 4450.12,
+        "lay": 1.65,
+        "lay_size_eur": 1.2,
+        "prob_sin_margen": 0.6057692307692307
+      },
+      "pinnacle": {
+        "precio": 1.628,
+        "prob_sin_margen": 0.5958291956305859
+      }
+    },
+    {
+      "fixture_id": "id1000001772221520",
+      "liga": "PL",
+      "local": "Crystal Palace",
+      "visitante": "Arsenal",
+      "kickoff": "2026-12-27T19:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "local",
+      "market_id": 101,
+      "outcome_id": 101,
+      "capturada_utc": "2026-12-27T14:40:23Z",
+      "betfair": {
+        "back": 9.2,
+        "back_size_eur": 1225.4,
+        "lay": 9.4,
+        "lay_size_eur": 725.32,
+        "prob_sin_margen": 0.10798352720179177
+      },
+      "pinnacle": {
+        "precio": 8.86,
+        "prob_sin_margen": 0.1093674950939357
+      }
+    },
+    {
+      "fixture_id": "id1000001772221520",
+      "liga": "PL",
+      "local": "Crystal Palace",
+      "visitante": "Arsenal",
+      "kickoff": "2026-12-27T19:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "empate",
+      "market_id": 101,
+      "outcome_id": 102,
+      "capturada_utc": "2026-12-27T14:40:23Z",
+      "betfair": {
+        "back": 5.3,
+        "back_size_eur": 2632.1,
+        "lay": 5.4,
+        "lay_size_eur": 894.32,
+        "prob_sin_margen": 0.18744310382197818
+      },
+      "pinnacle": {
+        "precio": 5.06,
+        "prob_sin_margen": 0.1915011870617135
+      }
+    },
+    {
+      "fixture_id": "id1000001772221520",
+      "liga": "PL",
+      "local": "Crystal Palace",
+      "visitante": "Arsenal",
+      "kickoff": "2026-12-27T19:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "visitante",
+      "market_id": 101,
+      "outcome_id": 103,
+      "capturada_utc": "2026-12-27T14:40:23Z",
+      "betfair": {
+        "back": 1.41,
+        "back_size_eur": 12589.77,
+        "lay": 1.42,
+        "lay_size_eur": 13486.52,
+        "prob_sin_margen": 0.70457336897623
+      },
+      "pinnacle": {
+        "precio": 1.386,
+        "prob_sin_margen": 0.6991313178443509
+      }
     }
   ],
   "candidatos": [],
