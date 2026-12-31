@@ -1103,6 +1103,926 @@
         "precio": 4.11,
         "prob_sin_margen": 0.23565580801668942
       }
+    },
+    {
+      "fixture_id": "id1000002371945522",
+      "liga": "SA",
+      "local": "Roma",
+      "visitante": "Frosinone",
+      "kickoff": "2027-01-02T17:00:00Z",
+      "mercado": "over_2_5",
+      "seleccion": "over",
+      "market_id": 1010,
+      "outcome_id": 1010,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 1.24,
+        "back_size_eur": 1580.92,
+        "lay": 1.27,
+        "lay_size_eur": 921.97,
+        "prob_sin_margen": 0.7947019867549668
+      },
+      "pinnacle": {
+        "precio": null,
+        "prob_sin_margen": null
+      }
+    },
+    {
+      "fixture_id": "id1000002371945522",
+      "liga": "SA",
+      "local": "Roma",
+      "visitante": "Frosinone",
+      "kickoff": "2027-01-02T17:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "local",
+      "market_id": 101,
+      "outcome_id": 101,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 1.49,
+        "back_size_eur": 1483.17,
+        "lay": 1.5,
+        "lay_size_eur": 182.7,
+        "prob_sin_margen": 0.6679049034175334
+      },
+      "pinnacle": {
+        "precio": 1.458,
+        "prob_sin_margen": 0.6623101806692525
+      }
+    },
+    {
+      "fixture_id": "id1000002371945522",
+      "liga": "SA",
+      "local": "Roma",
+      "visitante": "Frosinone",
+      "kickoff": "2027-01-02T17:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "empate",
+      "market_id": 101,
+      "outcome_id": 102,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 5.8,
+        "back_size_eur": 156.92,
+        "lay": 6.0,
+        "lay_size_eur": 203.01,
+        "prob_sin_margen": 0.17158246656760773
+      },
+      "pinnacle": {
+        "precio": 5.65,
+        "prob_sin_margen": 0.17091119352491504
+      }
+    },
+    {
+      "fixture_id": "id1000002371945522",
+      "liga": "SA",
+      "local": "Roma",
+      "visitante": "Frosinone",
+      "kickoff": "2027-01-02T17:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "visitante",
+      "market_id": 101,
+      "outcome_id": 103,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 6.2,
+        "back_size_eur": 85.02,
+        "lay": 6.4,
+        "lay_size_eur": 190.34,
+        "prob_sin_margen": 0.16051263001485883
+      },
+      "pinnacle": {
+        "precio": 5.79,
+        "prob_sin_margen": 0.16677862580583247
+      }
+    },
+    {
+      "fixture_id": "id1000001772221560",
+      "liga": "PL",
+      "local": "Brentford",
+      "visitante": "Crystal Palace",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "mercado": "over_2_5",
+      "seleccion": "over",
+      "market_id": 1010,
+      "outcome_id": 1010,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 1.64,
+        "back_size_eur": 1025.0,
+        "lay": 1.66,
+        "lay_size_eur": 17.68,
+        "prob_sin_margen": 0.6057692307692307
+      },
+      "pinnacle": {
+        "precio": 1.578,
+        "prob_sin_margen": 0.612094395280236
+      }
+    },
+    {
+      "fixture_id": "id1000001772221560",
+      "liga": "PL",
+      "local": "Brentford",
+      "visitante": "Crystal Palace",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "local",
+      "market_id": 101,
+      "outcome_id": 101,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 1.66,
+        "back_size_eur": 1723.57,
+        "lay": 1.67,
+        "lay_size_eur": 505.49,
+        "prob_sin_margen": 0.5974781765276431
+      },
+      "pinnacle": {
+        "precio": 1.625,
+        "prob_sin_margen": 0.5952792841824271
+      }
+    },
+    {
+      "fixture_id": "id1000001772221560",
+      "liga": "PL",
+      "local": "Brentford",
+      "visitante": "Crystal Palace",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "empate",
+      "market_id": 101,
+      "outcome_id": 102,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 4.4,
+        "back_size_eur": 1180.46,
+        "lay": 4.5,
+        "lay_size_eur": 187.64,
+        "prob_sin_margen": 0.22541222114451986
+      },
+      "pinnacle": {
+        "precio": 4.46,
+        "prob_sin_margen": 0.21688987372117582
+      }
+    },
+    {
+      "fixture_id": "id1000001772221560",
+      "liga": "PL",
+      "local": "Brentford",
+      "visitante": "Crystal Palace",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "visitante",
+      "market_id": 101,
+      "outcome_id": 103,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 5.6,
+        "back_size_eur": 173.52,
+        "lay": 5.7,
+        "lay_size_eur": 115.35,
+        "prob_sin_margen": 0.17710960232783707
+      },
+      "pinnacle": {
+        "precio": 5.15,
+        "prob_sin_margen": 0.18783084209639692
+      }
+    },
+    {
+      "fixture_id": "id1000001772221556",
+      "liga": "PL",
+      "local": "Arsenal",
+      "visitante": "Ipswich Town",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "mercado": "over_2_5",
+      "seleccion": "over",
+      "market_id": 1010,
+      "outcome_id": 1010,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 1.47,
+        "back_size_eur": 3.61,
+        "lay": 1.48,
+        "lay_size_eur": 60.09,
+        "prob_sin_margen": 0.6769230769230768
+      },
+      "pinnacle": {
+        "precio": 1.416,
+        "prob_sin_margen": 0.6703910614525139
+      }
+    },
+    {
+      "fixture_id": "id1000001772221556",
+      "liga": "PL",
+      "local": "Arsenal",
+      "visitante": "Ipswich Town",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "local",
+      "market_id": 101,
+      "outcome_id": 101,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 1.18,
+        "back_size_eur": 29362.31,
+        "lay": 1.19,
+        "lay_size_eur": 12009.76,
+        "prob_sin_margen": 0.8422748745742851
+      },
+      "pinnacle": {
+        "precio": 1.175,
+        "prob_sin_margen": 0.8193007449696771
+      }
+    },
+    {
+      "fixture_id": "id1000001772221556",
+      "liga": "PL",
+      "local": "Arsenal",
+      "visitante": "Ipswich Town",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "empate",
+      "market_id": 101,
+      "outcome_id": 102,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 9.2,
+        "back_size_eur": 163.16,
+        "lay": 9.4,
+        "lay_size_eur": 197.5,
+        "prob_sin_margen": 0.1080309078258322
+      },
+      "pinnacle": {
+        "precio": 8.22,
+        "prob_sin_margen": 0.11711415758386504
+      }
+    },
+    {
+      "fixture_id": "id1000001772221556",
+      "liga": "PL",
+      "local": "Arsenal",
+      "visitante": "Ipswich Town",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "visitante",
+      "market_id": 101,
+      "outcome_id": 103,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 20.0,
+        "back_size_eur": 442.47,
+        "lay": 21.0,
+        "lay_size_eur": 17.41,
+        "prob_sin_margen": 0.049694217599882816
+      },
+      "pinnacle": {
+        "precio": 15.14,
+        "prob_sin_margen": 0.06358509744645777
+      }
+    },
+    {
+      "fixture_id": "id1000001772221558",
+      "liga": "PL",
+      "local": "Bournemouth",
+      "visitante": "Aston Villa",
+      "kickoff": "2027-01-02T17:30:00Z",
+      "mercado": "over_2_5",
+      "seleccion": "over",
+      "market_id": 1010,
+      "outcome_id": 1010,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 1.65,
+        "back_size_eur": 10.32,
+        "lay": 1.67,
+        "lay_size_eur": 253.5,
+        "prob_sin_margen": 0.6024096385542168
+      },
+      "pinnacle": {
+        "precio": 1.613,
+        "prob_sin_margen": 0.5990554312701963
+      }
+    },
+    {
+      "fixture_id": "id1000001772221558",
+      "liga": "PL",
+      "local": "Bournemouth",
+      "visitante": "Aston Villa",
+      "kickoff": "2027-01-02T17:30:00Z",
+      "mercado": "1x2",
+      "seleccion": "local",
+      "market_id": 101,
+      "outcome_id": 101,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 2.36,
+        "back_size_eur": 1415.54,
+        "lay": 2.38,
+        "lay_size_eur": 10.02,
+        "prob_sin_margen": 0.41975484606613456
+      },
+      "pinnacle": {
+        "precio": 2.31,
+        "prob_sin_margen": 0.41990924119872625
+      }
+    },
+    {
+      "fixture_id": "id1000001772221558",
+      "liga": "PL",
+      "local": "Bournemouth",
+      "visitante": "Aston Villa",
+      "kickoff": "2027-01-02T17:30:00Z",
+      "mercado": "1x2",
+      "seleccion": "empate",
+      "market_id": 101,
+      "outcome_id": 102,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 3.8,
+        "back_size_eur": 2225.54,
+        "lay": 3.85,
+        "lay_size_eur": 7547.4,
+        "prob_sin_margen": 0.2606898517673888
+      },
+      "pinnacle": {
+        "precio": 3.81,
+        "prob_sin_margen": 0.25459064230158995
+      }
+    },
+    {
+      "fixture_id": "id1000001772221558",
+      "liga": "PL",
+      "local": "Bournemouth",
+      "visitante": "Aston Villa",
+      "kickoff": "2027-01-02T17:30:00Z",
+      "mercado": "1x2",
+      "seleccion": "visitante",
+      "market_id": 101,
+      "outcome_id": 103,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 3.1,
+        "back_size_eur": 115.47,
+        "lay": 3.15,
+        "lay_size_eur": 813.19,
+        "prob_sin_margen": 0.3195553021664766
+      },
+      "pinnacle": {
+        "precio": 2.98,
+        "prob_sin_margen": 0.3255001164996838
+      }
+    },
+    {
+      "fixture_id": "id1000001772221568",
+      "liga": "PL",
+      "local": "Liverpool",
+      "visitante": "Coventry City",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "mercado": "over_2_5",
+      "seleccion": "over",
+      "market_id": 1010,
+      "outcome_id": 1010,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 1.37,
+        "back_size_eur": 158.64,
+        "lay": 1.38,
+        "lay_size_eur": 15.11,
+        "prob_sin_margen": 0.7259999999999999
+      },
+      "pinnacle": {
+        "precio": 1.336,
+        "prob_sin_margen": 0.7105719237435009
+      }
+    },
+    {
+      "fixture_id": "id1000001772221568",
+      "liga": "PL",
+      "local": "Liverpool",
+      "visitante": "Coventry City",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "local",
+      "market_id": 101,
+      "outcome_id": 101,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 1.27,
+        "back_size_eur": 211.93,
+        "lay": 1.28,
+        "lay_size_eur": 8409.08,
+        "prob_sin_margen": 0.7854092194305995
+      },
+      "pinnacle": {
+        "precio": 1.245,
+        "prob_sin_margen": 0.7714662231039028
+      }
+    },
+    {
+      "fixture_id": "id1000001772221568",
+      "liga": "PL",
+      "local": "Liverpool",
+      "visitante": "Coventry City",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "empate",
+      "market_id": 101,
+      "outcome_id": 102,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 7.4,
+        "back_size_eur": 375.31,
+        "lay": 7.6,
+        "lay_size_eur": 214.41,
+        "prob_sin_margen": 0.13479320387525154
+      },
+      "pinnacle": {
+        "precio": 6.99,
+        "prob_sin_margen": 0.13740707407215436
+      }
+    },
+    {
+      "fixture_id": "id1000001772221568",
+      "liga": "PL",
+      "local": "Liverpool",
+      "visitante": "Coventry City",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "visitante",
+      "market_id": 101,
+      "outcome_id": 103,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 12.5,
+        "back_size_eur": 124.95,
+        "lay": 13.0,
+        "lay_size_eur": 164.26,
+        "prob_sin_margen": 0.07979757669414891
+      },
+      "pinnacle": {
+        "precio": 10.54,
+        "prob_sin_margen": 0.09112670282394299
+      }
+    },
+    {
+      "fixture_id": "id1000001872340250",
+      "liga": "ELC",
+      "local": "Bristol City",
+      "visitante": "West Ham",
+      "kickoff": "2027-01-01T15:00:00Z",
+      "mercado": "over_2_5",
+      "seleccion": "over",
+      "market_id": 1010,
+      "outcome_id": 1010,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 1.93,
+        "back_size_eur": 175.87,
+        "lay": 1.98,
+        "lay_size_eur": 61.05,
+        "prob_sin_margen": 0.5113924050632912
+      },
+      "pinnacle": {
+        "precio": 1.854,
+        "prob_sin_margen": 0.5214248838409912
+      }
+    },
+    {
+      "fixture_id": "id1000001872340250",
+      "liga": "ELC",
+      "local": "Bristol City",
+      "visitante": "West Ham",
+      "kickoff": "2027-01-01T15:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "local",
+      "market_id": 101,
+      "outcome_id": 101,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 5.5,
+        "back_size_eur": 197.66,
+        "lay": 5.7,
+        "lay_size_eur": 115.83,
+        "prob_sin_margen": 0.179315667609982
+      },
+      "pinnacle": {
+        "precio": 5.03,
+        "prob_sin_margen": 0.19109629339086096
+      }
+    },
+    {
+      "fixture_id": "id1000001872340250",
+      "liga": "ELC",
+      "local": "Bristol City",
+      "visitante": "West Ham",
+      "kickoff": "2027-01-01T15:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "empate",
+      "market_id": 101,
+      "outcome_id": 102,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 4.1,
+        "back_size_eur": 128.54,
+        "lay": 4.2,
+        "lay_size_eur": 62.73,
+        "prob_sin_margen": 0.24054540776948807
+      },
+      "pinnacle": {
+        "precio": 4.06,
+        "prob_sin_margen": 0.2367523043734066
+      }
+    },
+    {
+      "fixture_id": "id1000001872340250",
+      "liga": "ELC",
+      "local": "Bristol City",
+      "visitante": "West Ham",
+      "kickoff": "2027-01-01T15:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "visitante",
+      "market_id": 101,
+      "outcome_id": 103,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 1.7,
+        "back_size_eur": 673.19,
+        "lay": 1.72,
+        "lay_size_eur": 70.95,
+        "prob_sin_margen": 0.58013892462053
+      },
+      "pinnacle": {
+        "precio": 1.68,
+        "prob_sin_margen": 0.5721514022357326
+      }
+    },
+    {
+      "fixture_id": "id1000000872478812",
+      "liga": "PD",
+      "local": "Levante",
+      "visitante": "Valencia",
+      "kickoff": "2027-01-02T15:15:00Z",
+      "mercado": "over_2_5",
+      "seleccion": "over",
+      "market_id": 1010,
+      "outcome_id": 1010,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 2.1,
+        "back_size_eur": 239.36,
+        "lay": 2.14,
+        "lay_size_eur": 2.4,
+        "prob_sin_margen": 0.47103274559193953
+      },
+      "pinnacle": {
+        "precio": 2.06,
+        "prob_sin_margen": 0.4708451066015926
+      }
+    },
+    {
+      "fixture_id": "id1000000872478812",
+      "liga": "PD",
+      "local": "Levante",
+      "visitante": "Valencia",
+      "kickoff": "2027-01-02T15:15:00Z",
+      "mercado": "1x2",
+      "seleccion": "local",
+      "market_id": 101,
+      "outcome_id": 101,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 2.74,
+        "back_size_eur": 11.67,
+        "lay": 2.8,
+        "lay_size_eur": 33.43,
+        "prob_sin_margen": 0.3615545843738851
+      },
+      "pinnacle": {
+        "precio": 2.69,
+        "prob_sin_margen": 0.3612035469537494
+      }
+    },
+    {
+      "fixture_id": "id1000000872478812",
+      "liga": "PD",
+      "local": "Levante",
+      "visitante": "Valencia",
+      "kickoff": "2027-01-02T15:15:00Z",
+      "mercado": "1x2",
+      "seleccion": "empate",
+      "market_id": 101,
+      "outcome_id": 102,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 3.45,
+        "back_size_eur": 199.14,
+        "lay": 3.5,
+        "lay_size_eur": 1122.52,
+        "prob_sin_margen": 0.2871476988940421
+      },
+      "pinnacle": {
+        "precio": 3.33,
+        "prob_sin_margen": 0.29178304543711286
+      }
+    },
+    {
+      "fixture_id": "id1000000872478812",
+      "liga": "PD",
+      "local": "Levante",
+      "visitante": "Valencia",
+      "kickoff": "2027-01-02T15:15:00Z",
+      "mercado": "1x2",
+      "seleccion": "visitante",
+      "market_id": 101,
+      "outcome_id": 103,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 2.82,
+        "back_size_eur": 42.06,
+        "lay": 2.9,
+        "lay_size_eur": 95.43,
+        "prob_sin_margen": 0.3512977167320728
+      },
+      "pinnacle": {
+        "precio": 2.8,
+        "prob_sin_margen": 0.3470134076091378
+      }
+    },
+    {
+      "fixture_id": "id1000001772221566",
+      "liga": "PL",
+      "local": "Leeds United",
+      "visitante": "Everton",
+      "kickoff": "2027-01-01T20:00:00Z",
+      "mercado": "over_2_5",
+      "seleccion": "over",
+      "market_id": 1010,
+      "outcome_id": 1010,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 2.19,
+        "back_size_eur": 9.09,
+        "lay": 2.2,
+        "lay_size_eur": 7.96,
+        "prob_sin_margen": 0.455223880597015
+      },
+      "pinnacle": {
+        "precio": 2.12,
+        "prob_sin_margen": 0.45654960266598305
+      }
+    },
+    {
+      "fixture_id": "id1000001772221566",
+      "liga": "PL",
+      "local": "Leeds United",
+      "visitante": "Everton",
+      "kickoff": "2027-01-01T20:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "local",
+      "market_id": 101,
+      "outcome_id": 101,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 1.88,
+        "back_size_eur": 683.97,
+        "lay": 1.89,
+        "lay_size_eur": 3972.26,
+        "prob_sin_margen": 0.5288015762633287
+      },
+      "pinnacle": {
+        "precio": 1.847,
+        "prob_sin_margen": 0.5245013114709244
+      }
+    },
+    {
+      "fixture_id": "id1000001772221566",
+      "liga": "PL",
+      "local": "Leeds United",
+      "visitante": "Everton",
+      "kickoff": "2027-01-01T20:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "empate",
+      "market_id": 101,
+      "outcome_id": 102,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 3.65,
+        "back_size_eur": 5551.53,
+        "lay": 3.7,
+        "lay_size_eur": 6222.16,
+        "prob_sin_margen": 0.2723690310616597
+      },
+      "pinnacle": {
+        "precio": 3.62,
+        "prob_sin_margen": 0.2676115807422092
+      }
+    },
+    {
+      "fixture_id": "id1000001772221566",
+      "liga": "PL",
+      "local": "Leeds United",
+      "visitante": "Everton",
+      "kickoff": "2027-01-01T20:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "visitante",
+      "market_id": 101,
+      "outcome_id": 103,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 5.0,
+        "back_size_eur": 2394.39,
+        "lay": 5.1,
+        "lay_size_eur": 1568.13,
+        "prob_sin_margen": 0.19882939267501162
+      },
+      "pinnacle": {
+        "precio": 4.66,
+        "prob_sin_margen": 0.20788710778686637
+      }
+    },
+    {
+      "fixture_id": "id1000002371945524",
+      "liga": "SA",
+      "local": "Torino",
+      "visitante": "Venezia FC",
+      "kickoff": "2027-01-02T14:00:00Z",
+      "mercado": "over_2_5",
+      "seleccion": "over",
+      "market_id": 1010,
+      "outcome_id": 1010,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 2.08,
+        "back_size_eur": 307.52,
+        "lay": 2.14,
+        "lay_size_eur": 2.28,
+        "prob_sin_margen": 0.4747474747474747
+      },
+      "pinnacle": {
+        "precio": 2.06,
+        "prob_sin_margen": 0.4717948717948718
+      }
+    },
+    {
+      "fixture_id": "id1000002371945524",
+      "liga": "SA",
+      "local": "Torino",
+      "visitante": "Venezia FC",
+      "kickoff": "2027-01-02T14:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "local",
+      "market_id": 101,
+      "outcome_id": 101,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 2.38,
+        "back_size_eur": 61.89,
+        "lay": 2.42,
+        "lay_size_eur": 97.59,
+        "prob_sin_margen": 0.41833166833166835
+      },
+      "pinnacle": {
+        "precio": 2.32,
+        "prob_sin_margen": 0.418089378920293
+      }
+    },
+    {
+      "fixture_id": "id1000002371945524",
+      "liga": "SA",
+      "local": "Torino",
+      "visitante": "Venezia FC",
+      "kickoff": "2027-01-02T14:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "empate",
+      "market_id": 101,
+      "outcome_id": 102,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 3.35,
+        "back_size_eur": 743.28,
+        "lay": 3.4,
+        "lay_size_eur": 948.05,
+        "prob_sin_margen": 0.2972027972027972
+      },
+      "pinnacle": {
+        "precio": 3.27,
+        "prob_sin_margen": 0.29662610369880116
+      }
+    },
+    {
+      "fixture_id": "id1000002371945524",
+      "liga": "SA",
+      "local": "Torino",
+      "visitante": "Venezia FC",
+      "kickoff": "2027-01-02T14:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "visitante",
+      "market_id": 101,
+      "outcome_id": 103,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 3.5,
+        "back_size_eur": 7.82,
+        "lay": 3.55,
+        "lay_size_eur": 13.03,
+        "prob_sin_margen": 0.28446553446553446
+      },
+      "pinnacle": {
+        "precio": 3.4,
+        "prob_sin_margen": 0.2852845173809058
+      }
+    },
+    {
+      "fixture_id": "id1000001772221574",
+      "liga": "PL",
+      "local": "Sunderland",
+      "visitante": "Hull City",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "mercado": "over_2_5",
+      "seleccion": "over",
+      "market_id": 1010,
+      "outcome_id": 1010,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 2.33,
+        "back_size_eur": 272.45,
+        "lay": 2.38,
+        "lay_size_eur": 60.1,
+        "prob_sin_margen": 0.4246913580246914
+      },
+      "pinnacle": {
+        "precio": 2.3,
+        "prob_sin_margen": 0.4200706001008573
+      }
+    },
+    {
+      "fixture_id": "id1000001772221574",
+      "liga": "PL",
+      "local": "Sunderland",
+      "visitante": "Hull City",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "local",
+      "market_id": 101,
+      "outcome_id": 101,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 2.06,
+        "back_size_eur": 420.04,
+        "lay": 2.08,
+        "lay_size_eur": 877.78,
+        "prob_sin_margen": 0.48165584415584417
+      },
+      "pinnacle": {
+        "precio": 2.02,
+        "prob_sin_margen": 0.47947790641019483
+      }
+    },
+    {
+      "fixture_id": "id1000001772221574",
+      "liga": "PL",
+      "local": "Sunderland",
+      "visitante": "Hull City",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "empate",
+      "market_id": 101,
+      "outcome_id": 102,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 3.45,
+        "back_size_eur": 838.36,
+        "lay": 3.5,
+        "lay_size_eur": 511.95,
+        "prob_sin_margen": 0.28759740259740263
+      },
+      "pinnacle": {
+        "precio": 3.4,
+        "prob_sin_margen": 0.2848662855731158
+      }
+    },
+    {
+      "fixture_id": "id1000001772221574",
+      "liga": "PL",
+      "local": "Sunderland",
+      "visitante": "Hull City",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "mercado": "1x2",
+      "seleccion": "visitante",
+      "market_id": 101,
+      "outcome_id": 103,
+      "capturada_utc": "2026-12-31T19:49:44Z",
+      "betfair": {
+        "back": 4.3,
+        "back_size_eur": 361.92,
+        "lay": 4.4,
+        "lay_size_eur": 189.37,
+        "prob_sin_margen": 0.23074675324675326
+      },
+      "pinnacle": {
+        "precio": 4.11,
+        "prob_sin_margen": 0.23565580801668942
+      }
     }
   ],
   "candidatos": [],
